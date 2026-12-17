@@ -143,7 +143,7 @@ def attach_card_images(result, deck_dir=DECK_DIR, *, allow_partial=False):
     if not missing and images and result.get("spread") in SPREADS:
         codes = [Path(image["path"]).stem + ("r" if image["rotation_degrees"] else "")
                  for _, image in images]
-        result["spread_url"] = ("https://tarot-notes.pages.dev/#v1/" +
+        result["spread_url"] = ("https://tarot-skill-vie.vercel.app/#v1/" +
                                 result["spread"] + "/" + ".".join(codes))
     if missing:
         result["visual_warning"] = "Thiếu ảnh lá bài hoặc lỗi kiểm tra, đã giữ nguyên kết quả rút. Liên quan: " + ", ".join(missing)

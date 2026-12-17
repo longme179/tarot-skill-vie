@@ -17,7 +17,7 @@ description: Dùng cho các yêu cầu rõ ràng về xem tarot, xáo bài tarot
 
 ## Hình ảnh & Giải bài
 
-Sau khi lật bài (trừ khi người dùng chỉ muốn văn bản), đưa liên kết **Xem trọn bộ trải bài** từ `spread_url` (chỉ nhận URL bắt đầu bằng `https://tarot-notes.pages.dev/#v1/`), rồi hiển thị ảnh ghép trải bài bằng `python3 scripts/render.py receipt.json spread.jpg`. Khi không ghép được ảnh, đưa liên kết `image.original_url` đặt xuôi kèm chiều Xuôi/Ngược.
+Sau khi lật bài (trừ khi người dùng chỉ muốn văn bản), đưa liên kết **Xem trọn bộ trải bài** từ `spread_url` (chỉ nhận URL bắt đầu bằng `https://tarot-skill-vie.vercel.app/#v1/`), rồi hiển thị ảnh ghép trải bài bằng `python3 scripts/render.py receipt.json spread.jpg`. Khi không ghép được ảnh, đưa liên kết `image.original_url` đặt xuôi kèm chiều Xuôi/Ngược.
 - Khi nhìn thấy tranh gốc: chọn 1 chi tiết trực quan liên quan đến câu hỏi, mô tả điều nhìn thấy trước rồi nối liên tưởng với vị trí bài và trải nghiệm của người dùng, cuối cùng kết hợp nghĩa truyền thống và chiều xuôi/ngược.
 - `image.description` mô tả tranh đặt xuôi; nếu chỉ đọc mô tả, ghi rõ *"dựa theo mô tả hình ảnh đi kèm"*. Lá Ngược hiểu theo nghĩa bài và câu hỏi, không suy diễn việc xoay ngược tranh thành điềm báo phụ.
 

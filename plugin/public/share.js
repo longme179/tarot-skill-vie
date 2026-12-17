@@ -413,7 +413,7 @@ export async function makePoster(receipt, question = "") {
     );
   });
   label("N H Ậ T   K Ý   T A R O T   ·   T A R O T   N O T E S", mid, H - 94, 33, ink);
-  label("tarot-notes.pages.dev", mid, H - 49, 28, quiet, latin);
+  label(globalThis.location?.host || "tarot-skill-vie.vercel.app", mid, H - 49, 28, quiet, latin);
   try {
     return await new Promise((resolve, reject) =>
       canvas.toBlob(

@@ -1,8 +1,8 @@
 # Nhật Ký Tarot · Tài liệu phát triển Web & MCP
 
-[Mở bản Web](https://tarot-notes.pages.dev/) · [Chọn cách sử dụng](../README.md) · [Bản quyền minh họa](../assets/deck-v0.1/ARTWORK.md)
+[Mở bản Web](https://tarot-skill-vie.vercel.app/) · [Chọn cách sử dụng](../README.md) · [Bản quyền minh họa](../assets/deck-v0.1/ARTWORK.md)
 
-Ứng dụng web và MCP từ xa dùng chung một trang Cloudflare Pages. Trang web có thể dùng trực tiếp. Plugin ChatGPT hiện có script đóng gói và kiểm chứng, chưa đưa lên kho ứng dụng.
+Ứng dụng web và MCP từ xa hiện được triển khai trên **Vercel** (`vercel.json` + `api/mcp.mjs`), đồng thời vẫn giữ nguyên script đóng gói cho Cloudflare Pages và Plugin ChatGPT. Bản tiếng Việt do **Kim Hoàng Long** duy trì, fork từ [daman-ovo-0404/tarot-skill](https://github.com/daman-ovo-0404/tarot-skill).
 
 | Đường dẫn | Công dụng |
 | --- | --- |
@@ -40,10 +40,10 @@ Khi tự triển khai lần đầu, thêm biến môi trường bí mật `TAROT
 
 ## Kết nối MCP & Tái lập
 
-Địa chỉ dịch vụ: `https://tarot-notes.pages.dev/mcp` (hỗ trợ HTTP POST ẩn danh). Liệt kê 3 công cụ:
+Địa chỉ dịch vụ: `https://tarot-skill-vie.vercel.app/mcp` (hỗ trợ HTTP POST ẩn danh). Liệt kê 3 công cụ:
 
 ```bash
-curl -fsS https://tarot-notes.pages.dev/mcp \
+curl -fsS https://tarot-skill-vie.vercel.app/mcp \
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json, text/event-stream' \
   --data '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'
@@ -53,7 +53,7 @@ curl -fsS https://tarot-notes.pages.dev/mcp \
 
 ```bash
 python3 -m pip install "Pillow>=9.1"
-ORIGIN="https://tarot-notes.pages.dev"
+ORIGIN="https://tarot-skill-vie.vercel.app"
 python3 package_plugin.py "$ORIGIN"
 python3 verify.py "$ORIGIN/mcp"
 ```

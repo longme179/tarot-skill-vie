@@ -1640,3 +1640,18 @@ textarea {
     display: none;
   }
 }
+.site-credit {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--sub);
+  opacity: 0.78;
+  padding: 4px 16px calc(14px + var(--bottom));
+}
+.site-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+}
+.site-credit a:hover {
+  color: var(--gold);
+}

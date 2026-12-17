@@ -56,7 +56,7 @@ python3 scripts/self_draw.py replay --spread three --seed "<seed gốc>" --time-
 
 ## Hiển thị mặt bài trước, đọc hình ảnh sau
 
-Sau khi lật bài (trừ khi người dùng chỉ muốn văn bản), trước tiên đưa liên kết **Xem trọn bộ trải bài** dùng nguyên `spread_url` trong kết quả (chỉ chấp nhận URL bắt đầu bằng `https://tarot-notes.pages.dev/#v1/`), rồi hiển thị ảnh ghép. Liên kết chỉ mã hóa trải bài, mã ảnh và chiều xuôi/ngược — không thêm câu hỏi, seed, phiên hay thông tin cá nhân.
+Sau khi lật bài (trừ khi người dùng chỉ muốn văn bản), trước tiên đưa liên kết **Xem trọn bộ trải bài** dùng nguyên `spread_url` trong kết quả (chỉ chấp nhận URL bắt đầu bằng `https://tarot-skill-vie.vercel.app/#v1/`), rồi hiển thị ảnh ghép. Liên kết chỉ mã hóa trải bài, mã ảnh và chiều xuôi/ngược — không thêm câu hỏi, seed, phiên hay thông tin cá nhân.
 
 Rút bài tự động, `reveal`, `replay` mặc định dùng `--deck visual`. Không hiển thị mặt bài ở bước `prepare`. Sau khi rút xong, trong cùng một lượt trả lời hãy hiển thị trọn bộ bài trước rồi mới giải.
 

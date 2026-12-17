@@ -576,7 +576,7 @@ function proof() {
         .filter((x) => x[1])
         .map(([k, v]) => "<p>" + k + "<code>" + esc(v) + "</code></p>")
         .join("") +
-      '<a href="https://github.com/daman-ovo-0404/tarot-skill#readme" target="_blank" rel="noopener">Xem thuật toán rút bài</a>',
+      '<a href="https://github.com/longme179/tarot-skill-vie#readme" target="_blank" rel="noopener">Xem thuật toán rút bài</a>',
   );
 }
 function records() {
@@ -749,11 +749,11 @@ const pages = {
   ],
   terms: [
     "Điều khoản sử dụng",
-    "<p>Nhật Ký Tarot phục vụ giải trí, sáng tạo và tự chiêm nghiệm. Lá bài không tiên đoán tương lai và không thay thế ý kiến chuyên môn. Phiên tự chọn số có hiệu lực 1 giờ.</p><p>Mã nguồn phát hành theo giấy phép MIT. Bộ tranh minh họa chỉ được cấp phép hiển thị và phân phối kèm ứng dụng và plugin này.</p>",
+    "<p>Nhật Ký Tarot phục vụ giải trí, sáng tạo và tự chiêm nghiệm. Lá bài không tiên đoán tương lai và không thay thế ý kiến chuyên môn. Phiên tự chọn số có hiệu lực 1 giờ.</p><p>Bản tiếng Việt do Kim Hoàng Long biên dịch và duy trì, fork từ dự án gốc daman-ovo-0404/tarot-skill. Mã nguồn phát hành theo giấy phép MIT; bộ tranh minh họa chỉ được cấp phép hiển thị và phân phối kèm ứng dụng và plugin này.</p>",
   ],
   support: [
     "Hỗ trợ & Liên hệ",
-    '<p>Dự án gốc do daman-ovo-0404 duy trì. Bạn có thể báo lỗi tại <a href="https://github.com/daman-ovo-0404/tarot-skill/issues" target="_blank" rel="noopener">trang Issues trên GitHub</a> (nhớ xóa thông tin cá nhân trước khi đăng).</p>',
+    '<p>Bản tiếng Việt do <strong>Kim Hoàng Long</strong> duy trì tại <a href="https://github.com/longme179/tarot-skill-vie" target="_blank" rel="noopener">longme179/tarot-skill-vie</a> (fork từ dự án gốc <a href="https://github.com/daman-ovo-0404/tarot-skill" target="_blank" rel="noopener">daman-ovo-0404/tarot-skill</a>). Bạn có thể báo lỗi tại <a href="https://github.com/longme179/tarot-skill-vie/issues" target="_blank" rel="noopener">trang Issues trên GitHub</a> (nhớ xóa thông tin cá nhân trước khi đăng).</p>',
   ],
 };
 function listSpreads() {

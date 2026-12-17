@@ -104,7 +104,7 @@ class VisualDeckTests(unittest.TestCase):
                     visual = draw.attach_card_images(draw.draw_cards(spread, seed=seed, time_factor=factor, mode=mode))
                     self.assertEqual(visual.pop("deck"), "deck-v0.1")
                     url = visual.pop("spread_url")
-                    self.assertTrue(url.startswith("https://tarot-notes.pages.dev/#v1/" + spread + "/"))
+                    self.assertTrue(url.startswith("https://tarot-skill-vie.vercel.app/#v1/" + spread + "/"))
                     self.assertEqual(len(url.split("/")[-1].split(".")), len(plain["cards"]))
                     for c in visual["cards"]:
                         image = c.pop("image")

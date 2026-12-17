@@ -5,7 +5,7 @@ base=sys.argv[1].rstrip('/')
 if not re.fullmatch(r'https://[a-z0-9-]+(?:\.[a-z0-9-]+)+',base):
     sys.exit('Supply the actual HTTPS origin')
 site='https://github.com/longme179/tarot-skill-vie'
-dev='longme179'
+dev='Kim Hoàng Long'
 cases=[
 ('Rút giúp tôi một lá bài tarot, trò chuyện về sáng tác hôm nay.','single','Return one card, orientation and reflective prompt.'),
 ('Rút hộ tôi trải Ba Lá để xem nhịp độ công việc gần đây.','three','Show three cards in past, present and future order.'),
