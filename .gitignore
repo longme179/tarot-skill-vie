@@ -10,3 +10,4 @@ __pycache__/
 .dev.vars
 /receipt.json
 /spread.jpg
+api/_worker.mjs

@@ -1,0 +1,7 @@
+{
+  "buildCommand": "python3 plugin/build_pages.py && cp plugin/build/_worker.js api/_worker.mjs",
+  "outputDirectory": "plugin/public",
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/mcp" }
+  ]
+}
