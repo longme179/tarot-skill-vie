@@ -7,10 +7,9 @@
   --sub: #384646;
   --line: #84624459;
   --song:
-    "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun",
-    serif;
+    Georgia, "Noto Serif", "Times New Roman", "Songti SC", serif;
   --sans:
-    -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei",
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans",
     sans-serif;
   --top: clamp(60px, 7.5svh, 82px);
   --safe: env(safe-area-inset-top, 0px);

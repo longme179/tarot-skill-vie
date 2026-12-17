@@ -36,8 +36,8 @@ class VisualDeckTests(unittest.TestCase):
             self.assertEqual(visual, draw.attach_card_images(plain))
             if mode == "uniform":
                 moon = visual["cards"][0]
-                self.assertEqual((moon["card"], moon["orientation"]), ("月亮", "正位"))
-                self.assertIn("灯笼", moon["image"]["description"])
+                self.assertEqual((moon["card"], moon["orientation"]), ("Mặt Trăng", "Xuôi"))
+                self.assertIn("đèn lồng", moon["image"]["description"])
 
     def test_partial_deck_preserves_unaffected_images(self):
         original = draw.draw_cards("three", "", 123, "night")
@@ -54,8 +54,8 @@ class VisualDeckTests(unittest.TestCase):
             self.assertEqual(original, result)
             draw.attach_card_images(result, deck, allow_partial=True)
             warning = result.pop("visual_warning")
-            self.assertIn("太阳", warning)
-            self.assertIn("星币七", warning)
+            self.assertIn("Mặt Trời", warning)
+            self.assertIn("7 Tiền", warning)
             self.assertEqual(result.pop("deck"), "deck-v0.1")
             self.assertTrue(result["cards"][0].pop("image")["description"])
             self.assertEqual(original, result)
@@ -109,7 +109,7 @@ class VisualDeckTests(unittest.TestCase):
                     for c in visual["cards"]:
                         image = c.pop("image")
                         self.assertTrue(Path(image["path"]).is_file())
-                        self.assertEqual(image["rotation_degrees"], 180 if c["orientation"] == "逆位" else 0)
+                        self.assertEqual(image["rotation_degrees"], 180 if c["orientation"] == "Ngược" else 0)
                     self.assertEqual(plain, visual)
 
 

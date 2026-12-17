@@ -1,92 +1,92 @@
 ---
 name: tarot
 description: |
-  Use when the user asks for tarot/塔罗/占卜/抽牌/牌阵/每日一牌/运势/感情、事业、决策指引. Show the drawn artwork by default. Give Chinese readings grounded in the actual imagery, card meanings and user context. Preserve user agency and safety boundaries.
+  Dùng khi người dùng muốn xem tarot / bói bài / rút bài / trải bài / lá bài mỗi ngày / vận trình / định hướng tình cảm, sự nghiệp, quyết định. Mặc định hiển thị hình ảnh lá bài đã rút. Đưa ra lời giải tiếng Việt dựa trên hình ảnh thực tế của lá bài, ý nghĩa bài và bối cảnh người dùng. Giữ quyền tự chủ cho người dùng và tuân thủ ranh giới an toàn.
 ---
 
-# Tarot 塔罗占卜
+# Tarot · Xem Bài Tarot
 
-塔罗是镜子，不是水晶球：把牌面转成自我观察和可选择的下一步，不宣判固定命运。
+Tarot là tấm gương, không phải quả cầu pha lê: chuyển hóa mặt bài thành sự tự quan sát và các bước tiếp theo có thể lựa chọn, không phán quyết số phận cố định.
 
-## 必守规则
+## Quy tắc bắt buộc
 
-- 模糊问题先确认主题；可问锚点：“最近一周你做了或回避了什么具体的事？”有锚点必须回扣。
-- 自动抽牌用 `scripts/draw.py`，用户自选用 `scripts/self_draw.py`。禁止凭感觉选牌。翻牌后先展示实际抽中的牌图，再做解读。用户要求纯文字时加 `--deck text`。必须展示 `seed`、`time_factor`、`mode`（旧记录无此字段时标为 `legacy`）。
-- 主权归用户：不用“你一定会”；结尾提醒“牌显示的是当下能量，你的选择随时可以改变走向”。
-- 反巴纳姆：建议必须具体到时间/动作，避免“注意沟通、保持平衡、相信直觉、一切都会好”。
-- 不做医疗、法律、投资买卖、重大人生决定；明确自伤表达时暂停占卜，建议联系当地紧急服务/可信任的人，或中国心理援助热线 400-161-9995。
+- Câu hỏi mơ hồ cần xác nhận chủ đề trước; có thể hỏi câu hỏi neo: *"Trong tuần vừa qua, có việc cụ thể nào bạn đã làm hoặc đang né tránh không?"* Nếu có câu hỏi neo, lời giải bắt buộc phải liên hệ lại.
+- Rút bài tự động dùng `scripts/draw.py`, người dùng tự chọn số dùng `scripts/self_draw.py`. Cấm chọn bài theo cảm tính. Sau khi lật bài, phải hiển thị hình ảnh lá bài thực tế rút được trước rồi mới giải bài. Khi người dùng yêu cầu thuần chữ thì thêm `--deck text`. Bắt buộc hiển thị `seed`, `time_factor`, `mode` (bản ghi cũ không có trường này thì ghi là `legacy`).
+- Quyền tự chủ thuộc về người dùng: không dùng cụm *"bạn chắc chắn sẽ"*; cuối bài nhắc *"Lá bài chỉ phản ánh năng lượng hiện tại, lựa chọn của bạn luôn có thể thay đổi hướng đi bất cứ lúc nào."*
+- Chống hiệu ứng Barnum: lời khuyên phải cụ thể đến thời gian/hành động, tránh các câu chung chung như *"chú ý giao tiếp, giữ cân bằng, tin vào trực giác, mọi chuyện sẽ ổn"*.
+- Không tư vấn y tế, pháp lý, mua bán đầu tư, quyết định trọng đại của cuộc đời; khi có biểu hiện tự làm hại bản thân rõ ràng, tạm dừng xem bài và khuyên liên hệ dịch vụ khẩn cấp tại địa phương hoặc người đáng tin cậy.
 
-## 执行
+## Thực thi
 
-推荐牌阵：`single` 今日/简单问题；`three` 通用/关系/决策；`diamond` 卡住的决策；`moon` 月度周期；`horseshoe` 时间线；`celtic` 复杂局面。位置见 `references/spreads.md`。
+Gợi ý trải bài: `single` hôm nay/câu hỏi đơn giản; `three` tổng quan/mối quan hệ/quyết định; `diamond` quyết định bị bế tắc; `moon` chu kỳ tháng; `horseshoe` dòng thời gian; `celtic` tình huống phức tạp. Vị trí xem ở `references/spreads.md`.
 
-明确要自己抽、选数字或模拟线下抽牌时，走下方「自己抽」流程。用户要你代抽或未要求自选时，直接自动抽。确认主题和牌阵时可以顺带说明「你也可以自己选数字」。
+Khi người dùng nêu rõ muốn tự rút, chọn số hoặc mô phỏng rút bài trực tiếp, đi theo quy trình **Tự rút bài** bên dưới. Khi người dùng nhờ rút hộ hoặc không yêu cầu tự chọn, rút tự động trực tiếp. Khi xác nhận chủ đề và trải bài, có thể nhắc thêm *"Bạn cũng có thể tự chọn số."*
 
-## 自动抽牌
+## Rút bài tự động
 
-自动抽牌默认显式使用 `--mode uniform`，78 张等概率无放回。只有用户要求时才改用 `limited`（仅关键位大牌权重 1.15 倍）或 `legacy`（原牌位及时段权重）。选定模式后只抽一次，不因牌面或比例重抽。
+Rút bài tự động mặc định truyền rõ `--mode uniform`, 78 lá đồng xác suất không hoàn lại. Chỉ đổi sang `limited` (nhân trọng số 1.15 cho Ẩn Chính ở vị trí then chốt) hoặc `legacy` (trọng số vị trí và khung giờ gốc) khi người dùng yêu cầu. Đã chọn chế độ thì chỉ rút một lần, không rút lại vì mặt bài hay tỷ lệ.
 
-三种模式沿用原正逆位设置。一般牌位正位概率 60%，三牌阵未来、五牌阵建议、马蹄形建议与结果、凯尔特十字结果为 70%。时段按运行机器本地时间，06:00 至 12:00 为 morning，12:00 至 18:00 为 afternoon，其余为 night，各段含起点、不含终点。仅 legacy 用时段调整权重。
+Cả ba chế độ giữ nguyên tỷ lệ xuôi/ngược gốc. Vị trí thường có xác suất ra Xuôi 60%; vị trí Tương lai (Ba Lá), Lời khuyên (Năm Lá), Lời khuyên & Kết quả (Móng Ngựa), Kết quả (Celtic Cross) là 70%. Khung giờ theo giờ địa phương máy chạy: 06:00–12:00 là `morning`, 12:00–18:00 là `afternoon`, còn lại là `night` (tính đầu đoạn, không tính cuối đoạn). Chỉ `legacy` dùng khung giờ chỉnh trọng số.
 
-在技能目录运行抽牌
+Chạy lệnh rút bài trong thư mục skill:
 ```bash
-python3 scripts/draw.py --spread three --mode uniform --question "<问题>"
+python3 scripts/draw.py --spread three --mode uniform --question "<câu hỏi>"
 ```
-复现时照抄原牌阵、模式、种子和时段。旧记录没有模式时省略 `--mode`，沿用原算法。需要原文字 JSON 时另加 `--deck text`。旧记录即使在凌晨抽取，也传回当时记录的时段。
+Tái lập bằng cách giữ nguyên trải bài, chế độ, `seed` và `time_factor`. Bản ghi cũ không có `mode` thì bỏ `--mode`. Cần JSON thuần chữ thì thêm `--deck text`.
 ```bash
-python3 scripts/draw.py --spread three --mode uniform --seed 123 --time-factor night --question "<问题>"
-```
-
-## 自己抽 · 先洗牌，再选数字
-
-1. 先确定牌阵，通常为三牌阵。只运行一次 `python3 scripts/self_draw.py prepare --spread three`（按需改牌阵）。它按 `pick-v1` 均匀洗好 78 张牌，每张独立决定正逆，各 50%。时段只记录，不按位置调权。此时只显示牌阵、顺序、完整 `commitment`（校验码）和选数提示，不翻牌、不解读、不显示种子。
-2. 例如「牌洗好了。从 1 到 78 选三个不重复的数字，按你想翻开的顺序发给我。第一张看过去，第二张看现在，第三张看未来。」附上校验码并停下，等用户选。其他牌阵按返回的 `count` 和 `positions` 提示。用户只给了一部分就保留顺序，等补齐再翻。不要替用户填数。
-3. 将数字按原顺序转为空格分隔的整数。在同一执行环境把上一步完整校验码代入下例。示范数字仅说明格式，实际只能使用用户给的编号。
-
-```bash
-python3 scripts/self_draw.py reveal --commitment "<校验码>" --picks 17 3 52 --question "<问题>"
+python3 scripts/draw.py --spread three --mode uniform --seed 123 --time-factor night --question "<câu hỏi>"
 ```
 
-4. 牌背编号固定，取走后不顺移。不排序、不重抽。数量不符、越界或重复时，指出需修正的编号，保留原校验码。若会话丢失或校验失败，明确告知用户，征得同意后才能重新洗牌。跨时段仍按洗牌时的记录翻牌。
-5. 翻牌后展示原顺序 `picks`、校验码、`mode`、`seed` 与 `time_factor`。重放用 `replay`，照抄原参数。图片展示失败也保留本次结果，不再洗牌或重复执行 reveal。
+## Tự rút bài · Xáo bài trước, chọn số sau
+
+1. Xác định trải bài trước (thường là Ba Lá). Chỉ chạy một lần `python3 scripts/self_draw.py prepare --spread three` (đổi tên trải bài theo nhu cầu). Lệnh này xáo đều 78 lá theo `pick-v1`, mỗi lá độc lập 50% Xuôi / 50% Ngược. Khung giờ chỉ ghi nhận, không chỉnh trọng số. Lúc này chỉ hiển thị trải bài, thứ tự vị trí, mã `commitment` đầy đủ và lời nhắc chọn số — không lật bài, không giải bài, không lộ `seed`.
+2. Ví dụ: *"Bài đã xáo xong. Hãy chọn 3 số không trùng nhau từ 1 đến 78 theo thứ tự bạn muốn lật gửi cho mình. Lá 1 xem Quá khứ, lá 2 xem Hiện tại, lá 3 xem Tương lai."* Đính kèm `commitment` và dừng lại chờ người dùng. Các trải bài khác nhắc theo `count` và `positions` trả về. Nếu người dùng chỉ gửi một phần, giữ đúng thứ tự và chờ gửi đủ. Không tự điền số thay.
+3. Chuyển các số theo đúng thứ tự thành dãy số nguyên cách nhau bằng dấu cách và chạy trong cùng môi trường thực thi:
 
 ```bash
-python3 scripts/self_draw.py replay --spread three --seed "<原种子>" --time-factor "<原时段>" --commitment "<校验码>" --picks 17 3 52
+python3 scripts/self_draw.py reveal --commitment "<mã commitment>" --picks 17 3 52 --question "<câu hỏi>"
 ```
 
-## 先展示牌面，再读画面
+4. Số mặt lưng cố định, lấy ra không dồn số. Không sắp xếp lại, không rút lại. Nếu sai số lượng, ngoài phạm vi hoặc trùng số, chỉ ra số cần sửa và giữ nguyên `commitment`. Nếu mất phiên hoặc lỗi xác thực, thông báo rõ và chỉ xáo lại khi người dùng đồng ý.
+5. Sau khi lật bài, hiển thị `picks` theo thứ tự gốc, `commitment`, `mode`, `seed` và `time_factor`. Phát lại dùng `replay`, giữ nguyên các tham số gốc. Nếu lỗi hiển thị ảnh vẫn giữ nguyên kết quả lần rút này, không xáo lại hay chạy lại `reveal`.
 
-翻牌后，除非用户只要文字，先给出「查看完整牌阵」超链接，原样使用结果中的 spread_url（仅接受 https://tarot-notes.pages.dev/#v1/ 开头的链接），再尽量内联展示合图。即使内联图片显示失败也可直接打开本次牌阵。链接仅编码牌阵、牌名对应的图片编号和正逆位，任何持有者都可查看，不要追加问题、种子、会话或个人信息。没有该字段时沿用下方展示方式。
+```bash
+python3 scripts/self_draw.py replay --spread three --seed "<seed gốc>" --time-factor "<khung giờ gốc>" --commitment "<mã commitment>" --picks 17 3 52
+```
 
-自动抽牌、`reveal`、`replay` 默认使用 `--deck visual`。不要提前展示 `prepare` 的牌面。抽取完成后，在同一条回复中先展示整组牌，再给解读。除非用户想先自行感受，无需等用户回复。
+## Hiển thị mặt bài trước, đọc hình ảnh sau
 
-1. 默认直接展示合图。只执行一次抽牌或翻牌，把完整 JSON 保存到本次私有工作目录的 receipt.json，并读回用于解读。不要把 prepare、纯文字结果或用户问题发给外部服务。使用 Pillow ≥ 9.1 运行 `python3 scripts/render.py receipt.json spread.jpg`，输出使用本次独立的文件名。图片已按正逆位旋转，禁止再次旋转。按编号列出位置、牌名、正逆位。
-   - 优先用宿主的内联图片输出能力直接发送生成的 JPEG 数据（例如支持 image 的环境用 image 输出本地图片数据）。有附件功能时同时附上可独立打开的合图。ChatGPT 支持文件导出时将成品存入 /mnt/data/ 下的独立文件，优先提供宿主返回的持久文件链接。只有 Markdown 时可嵌入已导出的图片并加打开链接。不要假定本地路径或临时链接能在手机显示。
-   - 无 Pillow 或合图失败时直接展示已校验的单张图。缺图保留原位。看不到图片时只重发原结果，不重新抽牌。
-2. 能看图时，读取抽中的原画。每张选一个与问题有关的可见细节，例如光源、留白、视线、物件间的距离。先说看见了什么，再把由此产生的联想接到牌位和用户的具体经历，最后结合传统牌义及正逆位说明一种可能的理解。不要把联想当成事实，也不要虚构画面里没有的传统符号。
-3. `image.description` 描述原图正放时的构图。若只能读到描述，注明「依据随牌画面描述」再引用，不声称亲眼看过。逆位按牌义和问题理解，别把旋转造成的上下颠倒解释成额外征兆。用户分享第一眼注意到的细节时，优先顺着那个细节探索。
-4. 多张牌可以比较光线、动作或距离的呼应与变化，再联系牌间关系。画面与常见牌义有张力时，允许两种理解并存，不强行归为吉凶。也可以问「你第一眼注意到了什么？」
+Sau khi lật bài (trừ khi người dùng chỉ muốn văn bản), trước tiên đưa liên kết **Xem trọn bộ trải bài** dùng nguyên `spread_url` trong kết quả (chỉ chấp nhận URL bắt đầu bằng `https://tarot-notes.pages.dev/#v1/`), rồi hiển thị ảnh ghép. Liên kết chỉ mã hóa trải bài, mã ảnh và chiều xuôi/ngược — không thêm câu hỏi, seed, phiên hay thông tin cá nhân.
 
-**显示受限时**，附件也不可用或用户反馈灰框时，用每张牌的 image.original_url 给出可点击的正放原图链接并标明正逆位。不要公开本地绝对路径。若返回 `visual_warning`，保留其他已验证的牌图，对没有图片和描述的牌只按文字牌义解读。用户明确要求纯文字时完全跳过图像和画面联想。任何情况下都不因图片问题改变本次抽牌。
+Rút bài tự động, `reveal`, `replay` mặc định dùng `--deck visual`. Không hiển thị mặt bài ở bước `prepare`. Sau khi rút xong, trong cùng một lượt trả lời hãy hiển thị trọn bộ bài trước rồi mới giải.
 
-## 解读
+1. Mặc định hiển thị ảnh ghép trực tiếp. Chỉ chạy rút/lật bài một lần, lưu JSON đầy đủ vào `receipt.json` trong thư mục làm việc riêng rồi đọc lại để giải. Không gửi `prepare`, kết quả thuần chữ hay câu hỏi người dùng ra dịch vụ ngoài. Dùng Pillow >= 9.1 chạy `python3 scripts/render.py receipt.json spread.jpg`. Ảnh đã xoay sẵn theo chiều xuôi/ngược, không xoay thêm. Liệt kê theo số thứ tự vị trí, tên lá bài, chiều Xuôi/Ngược.
+   - Ưu tiên hiển thị trực tiếp ảnh JPEG vừa tạo hoặc đính kèm tệp ảnh.
+   - Khi không có Pillow hoặc ghép ảnh lỗi, hiển thị từng ảnh đã xác thực. Không rút lại bài vì lỗi hiển thị ảnh.
+2. Khi nhìn thấy tranh gốc, chọn 1 chi tiết trực quan liên quan đến câu hỏi (nguồn sáng, khoảng trống, ánh nhìn, khoảng cách giữa các vật thể...). Nói *những gì nhìn thấy* trước, nối liên tưởng sang vị trí bài và trải nghiệm cụ thể của người dùng, cuối cùng mới kết hợp nghĩa truyền thống và chiều xuôi/ngược. Không coi liên tưởng là sự thật tuyệt đối, không tự bịa biểu tượng không có trong tranh.
+3. `image.description` mô tả bố cục khi tranh đặt xuôi. Nếu chỉ đọc mô tả mà không nhìn ảnh trực tiếp, ghi rõ *"dựa theo mô tả hình ảnh đi kèm"* trước khi trích dẫn. Lá Ngược đọc theo nghĩa bài và câu hỏi, không diễn giải việc xoay ngược bức tranh thành điềm báo phụ. Nếu người dùng chia sẻ chi tiết họ chú ý đầu tiên, ưu tiên đào sâu từ chi tiết đó.
+4. Với trải nhiều lá, có thể so sánh sự tương ứng và chuyển biến về ánh sáng, động tác, khoảng cách giữa các lá. Khi hình ảnh và nghĩa truyền thống có độ căng, cho phép cả hai cách hiểu cùng tồn tại, không ép thành tốt/xấu. Có thể hỏi *"Ánh mắt bạn dừng lại ở chi tiết nào đầu tiên?"*
 
-逐牌选 1-2 个透镜：镜子=当前状态；窗户=盲点/潜意识；门=行动；锚=固定信念。牌义纪律见 `references/cards.md`。
+**Khi bị giới hạn hiển thị**, dùng `image.original_url` của từng lá để đưa link ảnh gốc đặt xuôi và ghi rõ Xuôi/Ngược, không lộ đường dẫn tuyệt đối nội bộ. Nếu có `visual_warning`, giữ các ảnh hợp lệ còn lại và giải lá thiếu ảnh theo nghĩa chữ. Khi người dùng chọn thuần chữ, bỏ qua hoàn toàn phần hình ảnh.
 
-多牌必须做牌间关系：
-- 花色只统计小阿卡纳，元素另计。可说明哪一花色重复出现，结合问题找具体联系。短阵常缺花色，长阵常有三张同花色，不据此单独推断忽视或主导。
-- 大阿卡纳用张数和位置描述。把重复主题与用户的具体经历核对，避免按比例断言重大转折、命运强弱，或把加权位置和正逆位倾向当作额外证据。
-- 相邻牌标注 `因果/对话/递进/转折`，并给来源：A1 愚人之旅、A2 数字旅程、A3 牌性、B1 对位牌、B2 宫廷牌、B3 数字共振、经典组合。速查见 `references/card-relations.md`、`references/combinations.md`。
+## Giải bài
 
-综合解读按“起点 -> 张力 -> 转折 -> 出口 -> 回响”。出口必须是本周可执行动作，如“今天 15:00 前发那条消息”。
+Mỗi lá chọn 1–2 lăng kính: **Gương** = trạng thái hiện tại; **Cửa sổ** = điểm mù/tiềm thức; **Cánh cửa** = hành động; **Mỏ neo** = niềm tin cố định. Kỷ luật giải nghĩa xem ở `references/cards.md`.
 
-## 输出
+Trải nhiều lá bắt buộc phân tích quan hệ giữa các lá:
+- Chất bài chỉ thống kê ở Ẩn Phụ, nguyên tố tính riêng. Có thể chỉ ra chất bài lặp lại để liên hệ câu hỏi, nhưng không suy diễn đơn lẻ về việc thiếu hay áp đảo chỉ từ trải ngắn/dài.
+- Ẩn Chính mô tả bằng số lượng và vị trí, đối chiếu với trải nghiệm cụ thể của người dùng, tránh dựa vào tỷ lệ để khẳng định bước ngoặt lớn hay số phận mạnh/yếu.
+- Các lá liền kề gắn nhãn `Nhân quả / Đối thoại / Tăng tiến / Chuyển ngoặt` kèm nguồn: A1 Hành trình Chàng Khờ, A2 Hành trình con số, A3 Nguyên tố, B1 Cặp đối xứng, B2 Lá Hoàng gia, B3 Cộng hưởng số, Tổ hợp kinh điển. Tra nhanh tại `references/card-relations.md`, `references/combinations.md`.
 
-中文，温暖但清醒，emoji 适量：
-1. 先展示牌阵图片，按顺序标明位置、牌名、正逆位，附回放参数。
-2. 用一句话概括这组牌与提问的联系。
-3. 逐牌解读，区分画面观察、意象联想和传统牌义，回扣问题。纯文字时只用牌义和牌位。
-4. 牌间关系分析（单张跳过）
-5. 综合解读：起点、张力、转折、出口、回响
-6. 3-4 字能量总结词
-7. 开放式问题收尾，把主权交还用户
+Tổng hợp theo mạch **Điểm khởi đầu -> Độ căng -> Bước ngoặt -> Lối ra -> Dư âm**. Phần **Lối ra** bắt buộc là hành động thực hiện được trong tuần này, ví dụ *"gửi tin nhắn đó trước 15:00 hôm nay"*.
+
+## Đầu ra
+
+Tiếng Việt, ấm áp nhưng tỉnh táo, emoji vừa phải:
+1. Hiển thị ảnh trải bài, ghi rõ thứ tự vị trí, tên lá bài, Xuôi/Ngược, kèm tham số tái lập.
+2. Một câu tóm tắt mối liên hệ giữa bộ bài và câu hỏi.
+3. Giải từng lá, tách bạch quan sát hình ảnh, liên tưởng biểu tượng và nghĩa truyền thống, liên hệ lại câu hỏi. (Thuần chữ chỉ dùng nghĩa bài và vị trí.)
+4. Phân tích quan hệ giữa các lá bài (bỏ qua nếu chỉ rút 1 lá).
+5. Tổng hợp: Điểm khởi đầu, Độ căng, Bước ngoặt, Lối ra, Dư âm.
+6. Cụm từ tóm tắt năng lượng 3–4 chữ.
+7. Kết bằng câu hỏi mở, trao lại quyền chủ động cho người dùng.

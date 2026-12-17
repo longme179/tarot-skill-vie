@@ -1,7 +1,7 @@
-# 牌间关系
+# Quan hệ giữa các lá bài
 
-模型：因果、对话、递进、转折。
+Mô hình: Nhân quả, Đối thoại, Tăng tiến, Chuyển ngoặt.
 
-来源：A1 大阿卡纳愚人之旅，上升=推进，倒序=补课，同阶段=强化，跨幕=跨度大。A2 同花色数字旅程，小到大=推进，大到小=重启，围绕 5=危机。A3 牌性：火风互助，水土互助，火水蒸发，风土僵化，火土需落地，水风易情绪化思考。B1 大牌编号和为 21=镜像张力。B2 宫廷牌=角色，另一张=事件。B3 同数字不同花色=阶段共振。
+Nguồn: A1 Hành trình Ẩn Chính — tăng dần = tiến triển, lùi lại = học lại bài học cũ, cùng giai đoạn = củng cố, nhảy màn = bước nhảy lớn. A2 Hành trình số cùng chất — nhỏ đến lớn = tiến triển, lớn về nhỏ = khởi động lại, xoay quanh số 5 = khủng hoảng. A3 Nguyên tố — Lửa–Khí tương trợ, Nước–Đất tương trợ, Lửa–Nước triệt tiêu/bốc hơi, Khí–Đất cứng nhắc, Lửa–Đất cần hiện thực hóa, Nước–Khí dễ suy nghĩ cảm tính. B1 Tổng số hai lá Ẩn Chính bằng 21 = độ căng phản chiếu. B2 Lá Hoàng gia = nhân vật/vai trò, lá còn lại = sự kiện. B3 Cùng số khác chất = cộng hưởng giai đoạn.
 
-只输出结论，不写“不适用/跳过/不匹配”。
+Chỉ xuất ra kết luận, không viết "không áp dụng / bỏ qua / không khớp".

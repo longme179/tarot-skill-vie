@@ -11,9 +11,9 @@ def tool(name, title, text, fields):
                 inputSchema=dict(type='object',properties=fields,required=list(fields),additionalProperties=False),
                 annotations=dict(readOnlyHint=True,destructiveHint=False,openWorldHint=False))
 TOOLS = [
-    tool('tarot_prepare','洗牌','Shuffle a fixed tarot spread for user-selected slots. Wait for the user before revealing.',dict(spread=SP)),
-    tool('tarot_reveal','翻牌','Reveal the requested distinct slots in order from an existing shuffle. Send its session and commitment unchanged.',dict(session=SESSION,commitment=HEX,picks=PICKS)),
-    tool('tarot_draw','代抽','Automatically draw an illustrated spread only when the user wants a tarot reading without choosing slots.',dict(spread=SP))]
+    tool('tarot_prepare','Xáo bài','Shuffle a fixed tarot spread for user-selected slots. Wait for the user before revealing.',dict(spread=SP)),
+    tool('tarot_reveal','Lật bài','Reveal the requested distinct slots in order from an existing shuffle. Send its session and commitment unchanged.',dict(session=SESSION,commitment=HEX,picks=PICKS)),
+    tool('tarot_draw','Rút hộ','Automatically draw an illustrated spread only when the user wants a tarot reading without choosing slots.',dict(spread=SP))]
 FIELDS={t['name']:set(t['inputSchema']['required']) for t in TOOLS}
 
 def session_data(session, secret):
@@ -49,7 +49,7 @@ def run(name,args,secret,base):
     for c in r['cards']:
         path,desc=ART[c['card']]
         c['image']=dict(original_url=base+'/deck/'+path,description=desc,
-                        rotation_degrees=180 if c['orientation']=='逆位' else 0)
+                        rotation_degrees=180 if c['orientation']=='Ngược' else 0)
     return r
 
 def rpc(msg,secret,base):

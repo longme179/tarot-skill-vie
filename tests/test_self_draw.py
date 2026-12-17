@@ -16,11 +16,11 @@ import self_draw as pick
 
 class PickTests(unittest.TestCase):
     def test_replay_fixture_and_order(self):
-        token = "45b779c7b4f1ead7984bf6a2ab766427e870a10eee3fa2d1dd1591dbc8e51c7f"
+        token = "c99f9b60881461cc91b93828afe511fcea2bb1bc9916e61a2be0db2f6d99a660"
         result = pick.reveal("three", 123, "night", token, [17, 3, 52])
         cards = result["cards"]
         self.assertEqual([(c["card"], c["orientation"]) for c in cards],
-                         [("圣杯骑士", "逆位"), ("权杖八", "正位"), ("星币八", "正位")])
+                         [("Kỵ Sĩ Cốc", "Ngược"), ("8 Gậy", "Xuôi"), ("8 Tiền", "Xuôi")])
         other = pick.reveal("three", 123, "night", token, [52, 17, 3])
         for before, after in zip([cards[2], cards[0], cards[1]], other["cards"]):
             self.assertEqual(before["card"], after["card"])
@@ -44,7 +44,7 @@ class PickTests(unittest.TestCase):
                 self.assertEqual(visual.pop("deck"), "deck-v0.1")
                 self.assertIn("/#v1/" + spread + "/", visual.pop("spread_url"))
                 for c in visual["cards"]:
-                    self.assertEqual(c.pop("image")["rotation_degrees"], 180 if c["orientation"] == "逆位" else 0)
+                    self.assertEqual(c.pop("image")["rotation_degrees"], 180 if c["orientation"] == "Ngược" else 0)
                 self.assertEqual(text, visual)
 
     def test_reject_invalid_picks_and_changed_deck(self):
@@ -57,7 +57,7 @@ class PickTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "mismatch"):
                 pick.reveal(s, seed, factor, token, [1, 2, 3])
         name, orientation = deck[-1]  # Even an unselected card must be committed.
-        deck[-1] = (name, "逆位" if orientation == "正位" else "正位")
+        deck[-1] = (name, "Ngược" if orientation == "Xuôi" else "Xuôi")
         with patch.object(pick, "shuffled_deck", return_value=deck), self.assertRaisesRegex(ValueError, "mismatch"):
             pick.reveal("three", 3, "morning", token, [1, 2, 3])
 
@@ -105,7 +105,7 @@ class PickTests(unittest.TestCase):
             for j, i in enumerate(slots):
                 name, face = deck[i]
                 majors[j] += name in pick.draw.MAJORS
-                upright[j] += face == "正位"
+                upright[j] += face == "Xuôi"
         for counts, p in ((majors, 22/78), (upright, 0.5)):
             for count in counts:
                 self.assertLessEqual(abs(count - trials*p), 5*sqrt(trials*p*(1-p)) + 1)

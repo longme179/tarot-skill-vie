@@ -14,7 +14,7 @@ const esc = (v) =>
         x
       ],
   );
-const pretty = (name) => name.replace("Ace", "首牌");
+const pretty = (name) => name;
 const pathFor = (c) =>
   /^deck\/[a-z]+-\d{2}\.jpg$/.test(c.image.original_url)
     ? c.image.original_url
@@ -24,36 +24,36 @@ const topic = $("#question"),
   dlg = $("dialog"),
   panel = $("#content");
 const spreads = [
-  ["single", "单张牌", "当前指引", "给今天一个观察的角度"],
+  ["single", "Một Lá", "Chỉ dẫn hiện tại", "Góc nhìn để quan sát ngày hôm nay"],
   [
     "three",
-    "三牌阵",
-    "过去　·　现在　·　未来",
-    "看一件事如何走到今天，又可能怎样发展",
+    "Ba Lá",
+    "Quá khứ · Hiện tại · Tương lai",
+    "Xem một sự việc đi tới hôm nay ra sao và có thể phát triển thế nào",
   ],
   [
     "moon",
-    "月亮牌阵",
-    "新月　·　上弦　·　满月　·　下弦",
-    "从意图到行动，回看一个月的变化",
+    "Trăng Khuyết",
+    "Trăng non · Thượng huyền · Trăng tròn · Hạ huyền",
+    "Từ ý định đến hành động, nhìn lại chuyển biến trong một tháng",
   ],
   [
     "diamond",
-    "五牌阵",
-    "核心　·　根源　·　阻力　·　潜力　·　建议",
-    "找出卡住你的地方和可以动手的第一步",
+    "Năm Lá",
+    "Cốt lõi · Gốc rễ · Trở lực · Tiềm năng · Lời khuyên",
+    "Tìm ra chỗ đang vướng mắc và bước đầu tiên có thể bắt tay vào làm",
   ],
   [
     "horseshoe",
-    "马蹄形",
-    "七张牌，沿时间看清转变",
-    "沿时间线梳理内外影响和下一步",
+    "Móng Ngựa",
+    "Bảy lá bài, nhìn rõ chuyển biến theo dòng thời gian",
+    "Gỡ rối tác động trong ngoài và bước tiếp theo theo dòng thời gian",
   ],
   [
     "celtic",
-    "凯尔特十字",
-    "十张牌，看见局面与内心",
-    "把复杂处境拆开，看看环境、期待和顾虑",
+    "Celtic Cross",
+    "Mười lá bài, soi rõ cục diện và nội tâm",
+    "Bóc tách tình huống phức tạp để thấy rõ bối cảnh, kỳ vọng và nỗi lo",
   ],
 ];
 const HISTORY = "tarot-notes:saved:1";
@@ -207,7 +207,7 @@ function select(i) {
     })
     .join("");
   pulseLight();
-  fan.setAttribute("aria-label", title + "，点击更换牌阵");
+  fan.setAttribute("aria-label", title + ", bấm để đổi trải bài");
 }
 function startOver(clear = false) {
   if (location.hash.startsWith("#v1/")) history.replaceState(null, "", location.pathname);
@@ -223,12 +223,12 @@ function home() {
   if (screen === "home") return;
   if (screen === "choose" || (screen === "result" && !saved())) {
     show(
-      "返回首页？",
+      "Quay về trang chủ?",
       "<p>" +
         (screen === "choose"
-          ? "离开后这次洗牌和已选数字将不会保留。"
-          : "这次抽牌还没有收藏，离开后将无法找回。") +
-        '</p><div class="row"><button class="outline" data-do="close">留下</button><button data-do="leave" class="cta">返回首页</button></div>',
+          ? "Nếu rời đi, lần xáo bài và các số đã chọn sẽ không được giữ lại."
+          : "Lần rút bài này chưa được lưu, rời đi sẽ không thể tìm lại.") +
+        '</p><div class="row"><button class="outline" data-do="close">Ở lại</button><button data-do="leave" class="cta">Về trang chủ</button></div>',
     );
   } else startOver(true);
 }
@@ -239,7 +239,7 @@ async function begin(auto) {
   picks = [];
   opened.clear();
   const label = byAction("prepare").querySelector("span");
-  label.textContent = auto ? "正在抽牌…" : "正在洗牌…";
+  label.textContent = auto ? "Đang rút bài…" : "Đang xáo bài…";
   fan.classList.add("loading");
   pulseLight();
   topic.readOnly = true;
@@ -261,9 +261,9 @@ async function begin(auto) {
       (_, i) =>
         '<button data-do="pick" data-n="' +
         (i + 1) +
-        '" aria-label="第 ' +
+        '" aria-label="Lá số ' +
         (i + 1) +
-        ' 张">' +
+        '">' +
         (i + 1) +
         "</button>",
     ).join("");
@@ -271,7 +271,7 @@ async function begin(auto) {
       el.style.setProperty("--delay", Math.floor(i / 8) * 21 + "ms"),
     );
     $(".check").textContent =
-      (data.local ? "本地洗牌" : "洗牌校验码") +
+      (data.local ? "Xáo bài cục bộ" : "Mã xác thực xáo bài") +
       " · " +
       data.commitment.slice(0, 12) +
       "…";
@@ -280,7 +280,7 @@ async function begin(auto) {
   } catch (e) {
     notice(e.message);
   } finally {
-    label.textContent = "开始洗牌";
+    label.textContent = "Bắt đầu xáo bài";
     fan.classList.remove("loading");
     topic.readOnly = false;
     busy = false;
@@ -291,12 +291,12 @@ function updatePicks() {
     max = prepared.count;
   $("#step").textContent =
     n === max
-      ? "已选齐 " + n + " 张，确认后依次翻牌"
-      : "从 1 到 78 选 " +
+      ? "Đã chọn đủ " + n + " lá, xác nhận để lật lần lượt"
+      : "Chọn từ 1 đến 78: " +
         max +
-        " 张，下一张看「" +
+        " lá, lá tiếp theo xem \"" +
         prepared.positions[n] +
-        "」";
+        '"';
   const slots = $("#slots");
   slots.dataset.size = max;
   slots.toggleAttribute("data-many", max > 5);
@@ -306,14 +306,14 @@ function updatePicks() {
       const attr = value
         ? 'data-do="pick" data-n="' +
           value +
-          '" aria-label="取消 ' +
+          '" aria-label="Bỏ chọn ' +
           esc(pos) +
           " " +
           value +
           '"'
         : 'disabled aria-label="' +
           esc(pos) +
-          ' 待选" class="' +
+          ' chưa chọn" class="' +
           (n === i ? "next" : "") +
           '"';
       return (
@@ -336,7 +336,7 @@ function updatePicks() {
   }
   const confirm = byAction("reveal");
   confirm.disabled = n !== max;
-  confirm.textContent = "确认选牌　" + n + " / " + max;
+  confirm.textContent = "Xác nhận chọn bài  " + n + " / " + max;
   if (n === max)
     requestAnimationFrame(() => {
       if (confirm.getBoundingClientRect().bottom > innerHeight - 8)
@@ -350,10 +350,10 @@ function updatePicks() {
 }
 function inputPicks() {
   show(
-    "按顺序输入数字",
-    "<p>输入 " +
+    "Nhập số theo thứ tự",
+    "<p>Nhập " +
       prepared.count +
-      ' 个不同的数字，范围为 1 至 78。可用空格、逗号或斜杠分隔。</p><form id="manual"><input type="text" class="manual-field" maxlength="100" autocomplete="off" aria-label="选牌数字" placeholder="例如 17 / 3 / 52"><p class="error" role="alert"></p><button class="cta">选好数字</button></form>',
+      ' số khác nhau từ 1 đến 78. Có thể ngăn cách bằng dấu cách, dấu phẩy hoặc dấu gạch chéo.</p><form id="manual"><input type="text" class="manual-field" maxlength="100" autocomplete="off" aria-label="Số chọn bài" placeholder="Ví dụ: 17 / 3 / 52"><p class="error" role="alert"></p><button class="cta">Xong</button></form>',
   );
   const field = $(".manual-field");
   field.value = picks.join(" / ");
@@ -367,15 +367,15 @@ function inputPicks() {
       v = raw.map(Number);
     let err = "";
     if (raw.some((x) => !/^\d{1,2}$/.test(x)) || v.some((x) => x < 1 || x > 78))
-      err = "每个数字都应是 1 到 78 之间的整数。";
-    else if (new Set(v).size !== v.length) err = "数字不能重复，请换一个号码。";
+      err = "Mỗi số phải là số nguyên từ 1 đến 78.";
+    else if (new Set(v).size !== v.length) err = "Các số không được trùng nhau, hãy đổi số khác.";
     else if (v.length !== prepared.count)
       err =
-        "这个牌阵需要 " +
+        "Trải bài này cần " +
         prepared.count +
-        " 个数字，当前是 " +
+        " số, hiện tại là " +
         v.length +
-        " 个。";
+        " số.";
     if (err) {
       $(".error").textContent = err;
       return;
@@ -389,7 +389,7 @@ async function confirm() {
   busy = true;
   const b = byAction("reveal");
   b.disabled = true;
-  b.textContent = "正在排牌…";
+  b.textContent = "Đang xếp bài…";
   try {
     const data = await reveal(prepared, picks);
     result(data);
@@ -452,7 +452,7 @@ function result(data, historyEntry) {
           (el) => el.getBoundingClientRect(),
         );
   receipt = data;
-  $("#result [data-do=proof]").textContent = data.mode === "snapshot" ? "链接说明" : "抽牌凭证";
+  $("#result [data-do=proof]").textContent = data.mode === "snapshot" ? "Thông tin liên kết" : "Chứng thực rút bài";
   stamp = historyEntry?.time || Date.now();
   opened.clear();
   question = historyEntry?.question ?? question;
@@ -465,28 +465,28 @@ function result(data, historyEntry) {
       (c, i) =>
         '<button class="tarot" data-do="flip" data-n="' +
         i +
-        '" aria-label="翻开第 ' +
+        '" aria-label="Lật lá thứ ' +
         (i + 1) +
-        " 张，" +
+        ", " +
         esc(c.position) +
         '"><b>' +
         esc(c.position) +
         '</b><div class="tile"><img src="back.webp" alt=""><span class="' +
-        (c.orientation === "逆位" ? "rev" : "") +
+        (c.orientation === "Ngược" ? "rev" : "") +
         '"><img src="' +
         pathFor(c) +
         '" alt=""></span></div><em>' +
-        (data.picks ? "第 " + data.picks[i] + " 张" : "点击翻牌") +
+        (data.picks ? "Số " + data.picks[i] : "Chạm để lật") +
         "</em></button>",
     )
     .join("");
   for (const img of $$(".tile span img"))
     img.onerror = () => {
-      img.parentNode.textContent = "牌图暂不可用";
+      img.parentNode.textContent = "Tạm thời không có ảnh bài";
     };
   $("#flipall").hidden = false;
   $("#after").hidden = true;
-  $("#reveal-info").textContent = "轻点牌背翻开，再点牌面查看牌义";
+  $("#reveal-info").textContent = "Chạm vào mặt lưng để lật bài, chạm lại vào mặt bài để xem ý nghĩa";
   go("result");
   dealFrom(origins);
   if (historyEntry) data.cards.forEach((_, i) => flip(i, true));
@@ -504,7 +504,7 @@ function flip(i, restored = false) {
     pulseLight();
   b.setAttribute(
     "aria-label",
-    "查看" + c.position + "，" + c.card + c.orientation,
+    "Xem " + c.position + ", " + c.card + " (" + c.orientation + ")",
   );
   b.querySelector("em").innerHTML =
     esc(pretty(c.card)) + " <small>" + esc(c.orientation) + "</small>";
@@ -512,7 +512,7 @@ function flip(i, restored = false) {
     document.body.classList.add("unveiled");
     $("#flipall").hidden = true;
     $("#after").hidden = false;
-    $("#reveal-info").textContent = (receipt.mode === "snapshot" ? "已还原牌阵 · " : "") + "轻点任意牌面，查看画面与牌义";
+    $("#reveal-info").textContent = (receipt.mode === "snapshot" ? "Đã khôi phục trải bài · " : "") + "Chạm vào bất kỳ lá nào để xem hình ảnh và ý nghĩa";
     refreshSave();
   }
 }
@@ -526,7 +526,7 @@ function detail(i) {
       '" src="' +
       pathFor(c) +
       '" ' +
-      (c.orientation === "逆位" ? 'style="transform:rotate(180deg)"' : "") +
+      (c.orientation === "Ngược" ? 'style="transform:rotate(180deg)"' : "") +
       '><p class="key">' +
       esc(c.position) +
       "　|　" +
@@ -535,48 +535,48 @@ function detail(i) {
       esc(m.text) +
       '</p><p class="reflect">' +
       esc(m.question) +
-      "</p><details><summary>画面描述（正放）</summary><p>" +
+      "</p><details><summary>Mô tả hình ảnh (đặt xuôi)</summary><p>" +
       esc(c.image.description) +
       "</p></details>" +
       (opened.size > 1
         ? '<div class="row"><button class="link" data-do="detail-prev" data-n="' +
           i +
-          '">上一张</button>　<button class="link" data-do="detail-next" data-n="' +
+          '">Lá trước</button>  <button class="link" data-do="detail-next" data-n="' +
           i +
-          '">下一张</button></div>'
+          '">Lá tiếp</button></div>'
         : ""),
   );
 }
 function proof() {
   const r = screen === "choose" ? prepared : receipt;
   if (r.mode === "snapshot")
-    return show("链接说明", "<p>这里显示链接中的牌序和正逆位。没有重新洗牌，也没有原始抽牌凭证。链接可以编辑，请勿将它用作抽牌证明。</p>");
+    return show("Thông tin liên kết", "<p>Trang này hiển thị thứ tự và chiều Xuôi/Ngược được mã hóa trong liên kết. Không xáo bài lại và không có chứng thực rút bài gốc. Liên kết có thể chỉnh sửa nên không dùng làm bằng chứng rút bài.</p>");
   const items = [
-    ["牌阵", r.spread],
-    ["模式", r.mode],
-    ["时段（北京时间）", r.time_factor],
-    ["选牌顺序", r.picks?.join(" / ")],
-    ["种子", r.seed],
-    ["洗牌校验码", r.commitment],
+    ["Trải bài", r.spread],
+    ["Chế độ", r.mode],
+    ["Khung giờ", r.time_factor],
+    ["Thứ tự chọn số", r.picks?.join(" / ")],
+    ["Seed", r.seed],
+    ["Mã xác thực (Commitment)", r.commitment],
   ];
   show(
-    "抽牌凭证",
+    "Chứng thực rút bài",
     "<p>" +
       (r.local
-        ? "本次使用本机随机数和同一套抽牌算法。"
-        : "本次由塔罗手记云端抽牌服务生成。") +
+        ? "Lần này sử dụng số ngẫu nhiên cục bộ trên máy cùng thuật toán rút bài chuẩn."
+        : "Lần này được tạo bởi dịch vụ rút bài trực tuyến Nhật Ký Tarot.") +
       (r.mode === "pick-v1"
-        ? "洗牌时已固定牌序与正逆位。" +
+        ? "Thứ tự và chiều Xuôi/Ngược đã được cố định ngay lúc xáo bài. " +
           (r.seed
-            ? "可用原版脚本核对结果。"
-            : "请在一小时内选完，翻牌后公开种子。")
-        : "代抽采用等概率无放回抽取，正位概率按牌位为 60% 或 70%。") +
+            ? "Có thể dùng script gốc để kiểm chứng lại kết quả."
+            : "Vui lòng chọn xong trong vòng 1 giờ, seed sẽ hiển thị sau khi lật bài.")
+        : "Rút tự động chọn đồng xác suất không hoàn lại, xác suất ra Xuôi theo vị trí là 60% hoặc 70%.") +
       "</p>" +
       items
         .filter((x) => x[1])
         .map(([k, v]) => "<p>" + k + "<code>" + esc(v) + "</code></p>")
         .join("") +
-      '<a href="https://github.com/daman-ovo-0404/tarot-skill#readme" target="_blank" rel="noopener">查看抽牌算法</a>',
+      '<a href="https://github.com/daman-ovo-0404/tarot-skill#readme" target="_blank" rel="noopener">Xem thuật toán rút bài</a>',
   );
 }
 function records() {
@@ -593,13 +593,13 @@ const sameReading = (other) =>
     : other.seed === receipt.seed;
 const saved = () => records().some((r) => sameReading(r.receipt));
 function refreshSave() {
-  byAction("save").textContent = saved() ? "取消收藏" : "收藏到记录";
+  byAction("save").textContent = saved() ? "Bỏ lưu" : "Lưu vào lịch sử";
 }
 function changeSaved() {
   const list = records(),
     remove = saved();
   if (!remove && list.length >= 50) {
-    notice("最多可收藏 50 组，请先移除旧记录。");
+    notice("Lưu tối đa 50 ván bài, vui lòng xóa bớt bản ghi cũ.");
     return;
   }
   try {
@@ -612,19 +612,19 @@ function changeSaved() {
       ),
     );
     refreshSave();
-    notice(remove ? "已从本机移除" : "已将问题与牌阵收藏到本机");
+    notice(remove ? "Đã xóa khỏi máy" : "Đã lưu câu hỏi và trải bài vào máy");
   } catch {
-    notice("无法写入本机存储，请先保存海报。");
+    notice("Không thể ghi vào bộ nhớ trình duyệt, hãy lưu ảnh poster trước.");
   }
 }
 function historyView() {
   const list = records();
   show(
-    "抽牌记录",
+    "Lịch sử rút bài",
     "<p>" +
       (list.length
-        ? "仅保存在当前浏览器，点击记录重温牌阵。"
-        : "还没有收藏。翻开所有牌后，点「收藏到记录」即可保留问题和牌阵。记录仅保存在当前浏览器。") +
+        ? "Chỉ lưu trong trình duyệt hiện tại, bấm vào từng mục để xem lại."
+        : "Chưa có bản lưu nào. Sau khi lật hết bài, bấm \"Lưu vào lịch sử\" để giữ lại câu hỏi và trải bài trên trình duyệt này.") +
       "</p>" +
       list
         .map(
@@ -638,7 +638,7 @@ function historyView() {
             "</b><small>" +
             esc(r.spread_name) +
             " · " +
-            new Date(time).toLocaleString("zh-CN", {
+            new Date(time).toLocaleString("vi-VN", {
               month: "numeric",
               day: "numeric",
               year: "numeric",
@@ -657,19 +657,19 @@ function restore(n) {
   if (!item) return;
   if (screen === "choose" || (screen === "result" && !saved())) {
     show(
-      "打开收藏？",
-      '<p>打开收藏将离开当前未保存的牌局。</p><div class="row"><button class="outline" data-do="close">留下</button><button class="cta" data-do="replace" data-n="' +
+      "Mở bản đã lưu?",
+      '<p>Mở bản đã lưu sẽ rời khỏi ván bài hiện tại chưa lưu.</p><div class="row"><button class="outline" data-do="close">Ở lại</button><button class="cta" data-do="replace" data-n="' +
         n +
-        '">打开收藏</button></div>',
+        '">Mở bản lưu</button></div>',
     );
   } else result(item.receipt, item);
 }
 function prompt() {
   show(
-    "交给 ChatGPT 解读",
-    '<p>预览并复制这段文字，粘贴到你想继续的对话里。你可以先修改或删掉问题。</p><textarea id="reading" aria-label="解读文字" spellcheck="false"></textarea><div class="row"><button class="cta" data-do="copy">' +
+    "Nhờ AI giải bài",
+    '<p>Xem trước và sao chép đoạn văn bản này để dán vào cuộc trò chuyện AI của bạn. Bạn có thể sửa hoặc xóa câu hỏi trước khi sao chép.</p><textarea id="reading" aria-label="Nội dung giải bài" spellcheck="false"></textarea><div class="row"><button class="cta" data-do="copy">' +
       icon("copy") +
-      '复制解读文字</button><a class="outline" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">打开 ChatGPT ↗</a></div><p id="copied" role="status"></p>',
+      'Sao chép nội dung</button><a class="outline" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Mở Gemini ↗</a></div><p id="copied" role="status"></p>',
   );
   $("#reading").value = readingPrompt(receipt, question);
 }
@@ -688,15 +688,15 @@ async function copy() {
   }
   if ($("#copied"))
     $("#copied").textContent = ok
-      ? "已复制。可以切回刚才的对话，粘贴后发送。"
-      : "请长按文字，全选并复制。";
+      ? "Đã sao chép. Bạn có thể quay lại cuộc trò chuyện, dán và gửi."
+      : "Vui lòng nhấn giữ đoạn chữ, chọn tất cả rồi sao chép.";
 }
 function poster() {
   show(
-    "保存牌阵",
+    "Lưu ảnh trải bài",
     '<div id="render"></div>' +
       (question
-        ? '<label><input type="checkbox" id="include">海报包含我的问题</label>'
+        ? '<label><input type="checkbox" id="include">Hiển thị câu hỏi trên ảnh poster</label>'
         : "") +
       '<div class="row" id="downloads"></div>',
   );
@@ -705,7 +705,7 @@ function poster() {
 }
 async function paint() {
   const id = ++posterCount;
-  $("#render").textContent = "正在生成海报…";
+  $("#render").textContent = "Đang tạo ảnh poster…";
   $("#downloads").innerHTML = "";
   try {
     const blob = await makePoster(
@@ -717,9 +717,9 @@ async function paint() {
     posterURL = URL.createObjectURL(blob);
     posterBlob = blob;
     $("#render").innerHTML =
-      '<img id="poster-image" alt="牌阵海报，长按可保存" src="' +
+      '<img id="poster-image" alt="Ảnh poster trải bài, nhấn giữ để lưu" src="' +
       posterURL +
-      '"><div>也可以长按图片保存</div>';
+      '"><div>Bạn cũng có thể nhấn giữ ảnh để lưu</div>';
     $("#downloads").innerHTML =
       '<a class="cta" href="' +
       posterURL +
@@ -727,38 +727,38 @@ async function paint() {
       stamp +
       '.jpg">' +
       icon("download") +
-      "下载图片</a>" +
+      "Tải ảnh xuống</a>" +
       (navigator.canShare?.({ files: [file()] })
-        ? '<button class="outline" data-do="share">分享图片</button>'
+        ? '<button class="outline" data-do="share">Chia sẻ ảnh</button>'
         : "");
   } catch (e) {
     if (id === posterCount && $("#render"))
-      $("#render").textContent = "合图失败，请检查网络后重试。原牌阵已保留。";
+      $("#render").textContent = "Ghép ảnh thất bại, vui lòng kiểm tra kết nối và thử lại. Trải bài gốc vẫn được giữ nguyên.";
   }
 }
 const file = () =>
   new File([posterBlob], "Tarot-" + stamp + ".jpg", { type: "image/jpeg" });
 const pages = {
   help: [
-    "使用帮助",
-    '<h3>选一个牌阵</h3><p>左右切换，或点牌背看全部六种牌阵。你可以把问题写下来，也可以只在心里想一想。</p><h3>自己选，或交给牌组</h3><p>点「开始洗牌」，从 1 到 78 选不重复的数字。顺序对应每个牌位，点已选号码可取消。也可以直接点「帮我代抽」。</p><h3>从牌图开始看</h3><p>轻点翻牌，再点一次看牌义。翻完后可保存海报，或复制问题、牌位和画面描述，到 ChatGPT 继续聊。页面不会自动发送你的问题。</p><p>仅供娱乐和自我反思，重要决定请结合现实情况。</p><div class="row"><button class="link" data-do="privacy">隐私</button><button class="link" data-do="terms">条款</button><button class="link" data-do="support">支持</button></div>',
+    "Hướng dẫn sử dụng",
+    '<h3>Chọn một trải bài</h3><p>Chuyển trái/phải hoặc bấm vào mặt lưng bài để xem đủ 6 trải bài. Bạn có thể viết câu hỏi ra hoặc chỉ nghĩ trong đầu.</p><h3>Tự chọn số hoặc rút tự động</h3><p>Bấm "Bắt đầu xáo bài" rồi chọn các số không trùng nhau từ 1 đến 78 theo thứ tự vị trí, bấm lại số đã chọn để hủy. Hoặc bấm ngay "Rút giúp tôi".</p><h3>Bắt đầu từ hình ảnh lá bài</h3><p>Chạm để lật bài, chạm lần nữa để xem ý nghĩa. Sau khi lật xong bạn có thể lưu ảnh poster hoặc sao chép nội dung để nhờ AI giải tiếp. Trang web không tự động gửi câu hỏi của bạn đi đâu.</p><p>Chỉ phục vụ giải trí và tự chiêm nghiệm, các quyết định quan trọng cần cân nhắc thực tế.</p><div class="row"><button class="link" data-do="privacy">Riêng tư</button><button class="link" data-do="terms">Điều khoản</button><button class="link" data-do="support">Hỗ trợ</button></div>',
   ],
   privacy: [
-    "隐私说明",
-    '<p>洗牌服务仅接收牌阵类型、随机会话编号、校验码及选牌数字。问题只在当前页面处理。服务端在请求期间处理参数，不保存请求正文，不设用户数据库，不向广告商提供数据。会话编号一小时后失效。请不要分享未翻牌的会话编号。</p><p>点「收藏到记录」后，问题和牌阵会保存在这台设备的浏览器中，直到你取消收藏或清除网站数据。下载的海报默认不带问题。选用复制解读文字时，问题会进入剪贴板，你可以在复制前删除它。</p><p>Cloudflare 提供计算和图片托管，可能处理 IP 地址及请求元数据，按其<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">隐私政策</a>保留网络安全日志。你主动发给 ChatGPT 的内容按 <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI 政策</a>处理。</p><button class="link" data-do="support">隐私联系</button>',
+    "Chính sách riêng tư",
+    '<p>Dịch vụ xáo bài chỉ nhận loại trải bài, mã phiên ngẫu nhiên, mã xác thực và các số chọn bài. Câu hỏi chỉ xử lý ngay trên trang này. Khi chạy cục bộ trên máy, mọi thứ đều diễn ra ngay trong trình duyệt của bạn.</p><p>Khi bấm "Lưu vào lịch sử", câu hỏi và trải bài chỉ lưu trong trình duyệt trên thiết bị này cho đến khi bạn xóa. Ảnh poster tải xuống mặc định không kèm câu hỏi.</p><button class="link" data-do="support">Liên hệ hỗ trợ</button>',
   ],
   terms: [
-    "使用条款",
-    "<p>塔罗手记供娱乐、创作和自我反思使用。牌面无法预测结果，也不能代替专业意见。自选牌局一小时后失效，超时后请自行决定是否重新洗牌。</p><p>代码按 MIT 许可发布。牌图仅获授权随本应用及插件分发和展示，其他权利保留。</p>",
+    "Điều khoản sử dụng",
+    "<p>Nhật Ký Tarot phục vụ giải trí, sáng tạo và tự chiêm nghiệm. Lá bài không tiên đoán tương lai và không thay thế ý kiến chuyên môn. Phiên tự chọn số có hiệu lực 1 giờ.</p><p>Mã nguồn phát hành theo giấy phép MIT. Bộ tranh minh họa chỉ được cấp phép hiển thị và phân phối kèm ứng dụng và plugin này.</p>",
   ],
   support: [
-    "支持与隐私联系",
-    '<p>塔罗手记由 daman-ovo-0404 维护。请在 <a href="https://github.com/daman-ovo-0404/tarot-skill/issues" target="_blank" rel="noopener">GitHub 项目反馈页</a>提交问题。页面公开可见，请删除聊天内容、会话编号及个人信息。</p>',
+    "Hỗ trợ & Liên hệ",
+    '<p>Dự án gốc do daman-ovo-0404 duy trì. Bạn có thể báo lỗi tại <a href="https://github.com/daman-ovo-0404/tarot-skill/issues" target="_blank" rel="noopener">trang Issues trên GitHub</a> (nhớ xóa thông tin cá nhân trước khi đăng).</p>',
   ],
 };
 function listSpreads() {
   show(
-    "选择牌阵",
+    "Chọn trải bài",
     spreads
       .map(
         ([, name, , desc], i) =>
@@ -786,9 +786,9 @@ async function toggleAudio() {
     b.setAttribute("aria-pressed", String(sound));
     b.querySelector("small").textContent = sound ? "on" : "off";
     chime(2);
-    notice(sound ? "已开启翻牌音效" : "已关闭音效");
+    notice(sound ? "Đã bật âm thanh lật bài" : "Đã tắt âm thanh");
   } catch {
-    notice("当前浏览器无法播放音效");
+    notice("Trình duyệt hiện tại không phát được âm thanh");
   }
 }
 const actions = {
@@ -809,7 +809,7 @@ const actions = {
   pick: (n) => {
     if (picks.includes(n)) picks = picks.filter((i) => i !== n);
     else if (picks.length < prepared.count) picks.push(n);
-    else return notice("已选齐，先点一个号码取消选择。");
+    else return notice("Đã chọn đủ số, hãy bấm vào một số đã chọn để hủy trước.");
     updatePicks();
     if (picks.includes(n)) placeNumber(n);
   },
@@ -830,9 +830,9 @@ const actions = {
     const link = location.origin + "/" + spreadHash(receipt);
     try {
       await navigator.clipboard.writeText(link);
-      notice("已复制牌阵链接，不含问题。持有链接的人可以查看牌面。");
+      notice("Đã sao chép liên kết trải bài (không kèm câu hỏi). Người có liên kết có thể xem mặt bài.");
     } catch {
-      show("复制牌阵链接", '<p>长按复制。链接不含问题，持有链接的人可以查看牌面。</p><textarea readonly>' + esc(link) + '</textarea>');
+      show("Sao chép liên kết trải bài", '<p>Nhấn giữ để sao chép. Liên kết không kèm câu hỏi, người có liên kết có thể xem mặt bài.</p><textarea readonly>' + esc(link) + '</textarea>');
     }
   },
   save: changeSaved,
@@ -854,7 +854,7 @@ const actions = {
       await navigator.share({ files: [file()] });
     } catch (e) {
       if (e.name !== "AbortError")
-        $("#render div").textContent = "请改用下载图片。";
+        $("#render div").textContent = "Vui lòng dùng nút Tải ảnh xuống.";
     }
   },
 };
@@ -925,12 +925,12 @@ function onHash() {
   const target = location.hash.slice(1);
   if (target.startsWith("v1/")) {
     if (busy || screen === "choose" || (screen === "result" && receipt.mode !== "snapshot" && !saved()))
-      return notice("已保留当前牌局。请在新标签页打开牌阵链接。");
+      return notice("Đã giữ nguyên ván bài hiện tại. Vui lòng mở liên kết trải bài ở thẻ mới.");
     try {
       const data = readSpread(location.hash);
       result(data, {question: ""});
     } catch {
-      show("无法还原牌阵", "<p>请检查链接是否完整。没有重新抽牌。</p>");
+      show("Không thể khôi phục trải bài", "<p>Vui lòng kiểm tra xem liên kết có bị thiếu không. Bài không bị rút lại.</p>");
     }
     return;
   }

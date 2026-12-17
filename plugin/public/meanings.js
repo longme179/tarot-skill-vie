@@ -1,345 +1,350 @@
-
 function wands() {
   return {
-    '权杖Ace': [
-      ['灵感 · 启动', '有个念头让你忽然想动手。趁着那股兴奋还在，留下一张草图或一段录音，给它一个能继续长大的起点。', '如果今晚只有十分钟，你最想把哪个念头变成实物？'],
-      ['迟滞 · 蓄力', '开头那股劲迟迟没来，也许是最近太累，也许是第一步定得太大。把目标缩小一点，看看好奇心还在不在。', '上一次想到这件事还有点兴奋，是什么时候？']
+    'Át Gậy': [
+      ['Cảm hứng · Khởi động', 'Có một ý tưởng khiến bạn chợt muốn bắt tay vào làm ngay. Nhân lúc sự hào hứng còn đó, hãy phác thảo một bản nháp hoặc ghi âm lại để tạo điểm khởi đầu cho nó lớn lên.', 'Nếu tối nay chỉ có 10 phút, bạn muốn biến ý tưởng nào thành thứ có thể cầm nắm được?'],
+      ['Chậm nhịp · Tích lực', 'Ngọn lửa ban đầu mãi chưa tới, có thể vì gần đây bạn quá mệt hoặc bước đầu tiên đặt ra quá lớn. Hãy thu nhỏ mục tiêu lại một chút xem sự tò mò còn ở đó không.', 'Lần gần nhất nghĩ về việc này mà bạn còn thấy háo hức là khi nào?']
     ],
-    '权杖二': [
-      ['远望 · 选择', '熟悉的日子有它的好处，远处也有吸引你的生活。想象两条路上各自普通的一个星期二，差别会清晰些。', '在你向往的那种生活里，你会怎样度过一个工作日的傍晚？'],
-      ['犹豫 · 求稳', '计划改了好几轮，心里或许还舍不得眼下的安稳。给自己留一条回头路，有时反而更容易迈步。', '哪一步可以先试两周，再决定要不要继续？']
+    '2 Gậy': [
+      ['Tầm nhìn · Lựa chọn', 'Cuộc sống quen thuộc có cái hay của nó, còn phương xa cũng có điều thu hút bạn. Hãy thử hình dung một ngày thứ Ba bình thường trên mỗi con đường, sự khác biệt sẽ rõ ràng hơn.', 'Trong cuộc sống mà bạn hằng mong muốn, bạn sẽ trải qua một buổi chiều ngày thường như thế nào?'],
+      ['Do dự · Cầu an', 'Kế hoạch đã sửa đi sửa lại nhiều lần, có lẽ trong lòng bạn vẫn chưa nỡ rời bỏ sự ổn định hiện tại. Tự chừa cho mình một lối lui đôi khi lại giúp bạn dễ bước tiếp hơn.', 'Bước nào bạn có thể thử trong hai tuần rồi mới quyết định có đi tiếp hay không?']
     ],
-    '权杖三': [
-      ['拓展 · 远行', '先前投出去的努力正等着回音。等待的空当，也适合把目光移到熟人圈外，听听另一种做法。', '你想把手头的成果拿给哪位圈外人看看？'],
-      ['延误 · 调整预期', '原以为很快就有的回应迟迟没来。等待也有成本，尤其是你为此一直空着日程的时候。', '如果到下周仍然没有回音，你想怎样安排空出来的时间？']
+    '3 Gậy': [
+      ['Mở rộng · Vươn xa', 'Những nỗ lực bạn gieo trước đó đang chờ hồi âm. Trong lúc chờ đợi, đây cũng là dịp tốt để nhìn ra ngoài vòng quen biết cũ và lắng nghe một cách làm khác.', 'Bạn muốn đưa thành quả hiện tại cho ai bên ngoài vòng quen thuộc xem thử?'],
+      ['Trì hoãn · Điều chỉnh kỳ vọng', 'Phản hồi tưởng sẽ đến sớm lại mãi bặt vô âm tín. Sự chờ đợi cũng có cái giá của nó, nhất là khi bạn cứ để trống lịch trình vì nó.', 'Nếu sang tuần sau vẫn chưa có hồi âm, bạn định sắp xếp khoảng thời gian trống đó thế nào?']
     ],
-    '权杖四': [
-      ['归属 · 庆祝', '一段忙碌告一段落，终于有机会和陪你走过来的人坐下来。简单吃顿饭，也能让这份喜悦有个落脚处。', '这个小小的里程碑，你最想和谁一起庆祝？'],
-      ['疏离 · 安顿', '一场本该开心的聚会，可能让你一直忙着照顾别人的感受。你也值得拥有能放松下来、自在说话的位置。', '最近在哪个地方，你一进门就能松一口气？']
+    '4 Gậy': [
+      ['Thuộc về · Ăn mừng', 'Một chặng bận rộn đã tạm khép lại, cuối cùng bạn cũng có dịp ngồi xuống cùng những người đã đồng hành. Chỉ cần một bữa ăn giản dị cũng đủ để niềm vui này có nơi neo đậu.', 'Cột mốc nhỏ này bạn muốn ăn mừng cùng ai nhất?'],
+      ['Lạc lõng · An trú', 'Một buổi tụ họp đáng lẽ phải vui lại có thể khiến bạn bận rộn chăm sóc cảm xúc của người khác. Bạn cũng xứng đáng có một vị trí để thả lỏng và nói chuyện tự nhiên.', 'Gần đây có nơi nào mà vừa bước vào cửa bạn đã có thể thở phào nhẹ nhõm không?']
     ],
-    '权杖五': [
-      ['碰撞 · 切磋', '大家都很有主意，难免抢着说话。分歧里也许藏着一条你没考虑过的线索，值得单独听一听。', '最近那场争论里，哪句反对意见让你回去后又想了一遍？'],
-      ['避让 · 休战', '表面平静下来，有些不同意见却可能被悄悄咽了回去。等火气散了，再看看哪些事还值得谈。', '如果能单独聊五分钟，你最想补上当时没说的哪句话？']
+    '5 Gậy': [
+      ['Va chạm · Cọ xát', 'Ai cũng có chính kiến nên khó tránh khỏi tranh nhau nói. Trong sự bất đồng có thể ẩn chứa một manh mối bạn chưa từng nghĩ tới, rất đáng nghe riêng một lần.', 'Trong cuộc tranh luận gần đây, ý kiến phản đối nào khiến bạn về nhà vẫn nghĩ lại?'],
+      ['Né tránh · Tạm ngưng', 'Bề ngoài đã yên ắng nhưng vài bất đồng có thể chỉ bị nuốt ngược vào trong. Đợi cơn nóng giận dịu xuống, hãy xem chuyện gì vẫn đáng để nói tiếp.', 'Nếu được trò chuyện riêng năm phút, bạn muốn nói thêm câu nào lúc đó chưa kịp nói?']
     ],
-    '权杖六': [
-      ['认可 · 自信', '被别人看见的喜悦值得好好收下。回头认一认，你做过哪些具体的努力，才走到今天这一步。', '最近一次收到称赞时，你心里最为自己哪一点骄傲？'],
-      ['失落 · 外界评价', '盼了很久的肯定没有出现，容易让人连自己的进步也看轻。翻翻早期留下的记录，也许能看见差别。', '把这次的表现和半年前放在一起，你已经能做到什么了？']
+    '6 Gậy': [
+      ['Ghi nhận · Tự tin', 'Niềm vui khi được người khác nhìn thấy rất đáng để đón nhận trọn vẹn. Hãy nhìn lại xem bạn đã làm những việc cụ thể nào để đi tới bước hôm nay.', 'Lần gần nhất nhận được lời khen, điều gì ở bản thân khiến bạn tự hào nhất?'],
+      ['Hụt hẫng · Đánh giá bên ngoài', 'Sự công nhận mong đợi mãi không đến dễ khiến bạn xem nhẹ cả tiến bộ của chính mình. Hãy mở lại những ghi chép cũ để thấy sự khác biệt.', 'Đặt kết quả lần này cạnh bản thân nửa năm trước, bạn đã làm được thêm điều gì?']
     ],
-    '权杖七': [
-      ['坚持 · 立场', '面对好几种质疑，逐一回应很耗力气。挑出真正关系到你底线的那一件，留足精力把它说清楚。', '下一次有人提出同样要求时，你想守住哪条界限？'],
-      ['疲于应对 · 取舍', '长时间为自己的选择辩护，可能让你连最初想做的事都顾不上。偶尔退出一场争论，也能保留自己的立场。', '这周有哪些质疑，你可以暂时不回应？']
+    '7 Gậy': [
+      ['Kiên định · Lập trường', 'Đối mặt nhiều lời chất vấn cùng lúc, đáp trả từng thứ rất tốn sức. Hãy chọn đúng điều chạm đến ranh giới cốt lõi của bạn để dành đủ năng lượng nói cho rõ.', 'Lần tới khi có người đưa ra yêu cầu tương tự, bạn muốn giữ vững ranh giới nào?'],
+      ['Mệt mỏi · Chọn lọc', 'Biện hộ cho lựa chọn của mình quá lâu có thể khiến bạn không còn sức làm điều mình thực sự muốn. Đôi khi rút khỏi một cuộc tranh cãi cũng là cách bảo vệ lập trường.', 'Tuần này có lời chất vấn nào bạn có thể tạm thời không cần đáp lại?']
     ],
-    '权杖八': [
-      ['提速 · 传讯', '消息接连到来，几件原本搁着的事有了动静。此时一句清楚的答复，就可能让等待的人接着往下做。', '哪一条消息只差你确认一个时间或地点？'],
-      ['错拍 · 沟通受阻', '事情催得越急，越容易漏看一句关键的话。若彼此以为对方早已明白，进度就可能卡在细节里。', '你和对方最后一次确认的日期，是同一天吗？']
+    '8 Gậy': [
+      ['Tăng tốc · Tin tức', 'Tin tức nối tiếp nhau đến, vài việc vốn bị gác lại nay bắt đầu chuyển động. Lúc này chỉ một câu trả lời rõ ràng của bạn cũng giúp người đang chờ tiếp tục công việc.', 'Tin nhắn nào chỉ còn chờ bạn chốt một khung giờ hoặc địa điểm?'],
+      ['Lệch nhịp · Nghẽn giao tiếp', 'Việc càng bị giục gấp càng dễ bỏ sót một câu quan trọng. Nếu cả hai đều tưởng đối phương đã hiểu, tiến độ rất dễ mắc kẹt ở chi tiết nhỏ.', 'Ngày hẹn gần nhất bạn và đối phương xác nhận có thực sự là cùng một ngày không?']
     ],
-    '权杖九': [
-      ['韧性 · 戒备', '一路撑到这里，旧经验让你对风险格外敏感。给最担心的情况留个预案，也给自己留一点喘息的时间。', '在最后这一段，你希望谁能替你照看哪件事？'],
-      ['透支 · 放下戒心', '习惯随时准备应对意外，连安静的时候也很难歇下来。曾经帮过你的防备，今天或许可以稍微放松一点。', '你还在为哪件已经过去的事反复做准备？']
+    '9 Gậy': [
+      ['Bền bỉ · Cảnh giác', 'Cầm cự đến chặng này, kinh nghiệm cũ khiến bạn đặc biệt nhạy cảm với rủi ro. Hãy chuẩn bị phương án dự phòng cho điều bạn lo nhất, và chừa cho mình chút thời gian thở.', 'Ở chặng cuối này, bạn mong ai có thể san sẻ hoặc để mắt giúp việc gì?'],
+      ['Kiệt sức · Hạ phòng bị', 'Quen luôn sẵn sàng ứng phó bất trắc khiến ngay cả lúc yên bình bạn cũng khó nghỉ ngơi. Sự phòng bị từng giúp bạn, hôm nay có lẽ có thể nới lỏng một chút.', 'Bạn vẫn đang lặp đi lặp lại việc chuẩn bị cho chuyện nào thực ra đã qua rồi?']
     ],
-    '权杖十': [
-      ['重担 · 责任', '一件件顺手接下的小事，累积起来也会占满一天。把它们列在一起，才看得见你究竟扛了多少。', '今天的待办里，哪一件从来没人问过你愿不愿意接？'],
-      ['卸重 · 分担', '把任务交出去之后，心里也许还惦记着每个细节。说好交付标准和碰头时间，能让这次交接更踏实。', '哪一件事你愿意连同决定怎么做的权利一起交出去？']
+    '10 Gậy': [
+      ['Gánh nặng · Trách nhiệm', 'Từng việc nhỏ tiện tay nhận thêm, gom lại cũng đủ kín đặc cả ngày. Viết hết chúng ra một danh sách, bạn mới thấy mình đang gánh nhiều đến mức nào.', 'Trong danh sách việc hôm nay, việc nào chưa từng có ai hỏi xem bạn có muốn nhận không?'],
+      ['San sẻ · Buông bớt', 'Giao việc ra rồi nhưng trong lòng có thể vẫn canh cánh từng chi tiết. Nói rõ tiêu chuẩn bàn giao và thời điểm kiểm tra sẽ giúp bạn yên tâm hơn.', 'Việc nào bạn sẵn sàng giao luôn cả quyền quyết định cách làm cho người khác?']
     ],
-    '权杖侍从': [
-      ['好奇 · 尝鲜', '刚接触一个新领域时，问出看似简单的问题也很有趣。允许自己当一回新手，享受第一次动手的笨拙。', '最近有什么东西，让你忍不住搜了入门教程？'],
-      ['分心 · 浅尝', '新鲜的点子一个接一个，做了一半的小尝试也越积越多。回头看看，有没有一个仍让你惦记着结尾。', '收藏夹里哪项计划，值得你今天亲手试一次？']
+    'Tiểu Đồng Gậy': [
+      ['Tò mò · Thử mới', 'Khi mới chạm vào một lĩnh vực lạ, đặt những câu hỏi tưởng chừng ngô nghê cũng rất thú vị. Hãy cho phép mình làm người mới và tận hưởng sự vụng về lần đầu.', 'Gần đây có thứ gì khiến bạn không nhịn được mà phải tìm hướng dẫn nhập môn?'],
+      ['Phân tâm · Thử qua loa', 'Ý tưởng mới nối tiếp nhau xuất hiện, còn những thử nghiệm dang dở thì ngày càng chất đống. Nhìn lại xem có việc nào vẫn khiến bạn tò mò cái kết không.', 'Trong mục lưu trữ của bạn, kế hoạch nào xứng đáng được tự tay thử một lần ngay hôm nay?']
     ],
-    '权杖骑士': [
-      ['冒险 · 冲劲', '一想到出发就坐不住，这股劲很适合打破僵局。动身前确认好去向和同行人的节奏，热情也能走得更远。', '你最想趁着这股冲劲，主动发出哪一份邀请？'],
-      ['冒进 · 反复', '兴头上答应得很快，等到真要兑现时，时间却排不开了。给下一次点头留出一晚考虑的余地。', '最近答应的哪件事，还没在日历里找到位置？']
+    'Kỵ Sĩ Gậy': [
+      ['Phiêu lưu · Xông xáo', 'Nghĩ tới việc lên đường là không ngồi yên được, nguồn năng lượng này rất hợp để phá vỡ thế bế tắc. Trước khi đi, hãy chốt rõ hướng đi và nhịp của người đồng hành.', 'Nhân đà hào hứng này, bạn muốn chủ động gửi đi lời mời nào nhất?'],
+      ['Vội vã · Lập lờ', 'Lúc cao hứng nhận lời rất nhanh, đến lúc thực hiện lại chẳng còn chỗ trống trong lịch. Hãy tự cho mình một đêm suy nghĩ trước lần gật đầu tiếp theo.', 'Việc nào bạn vừa nhận lời gần đây mà vẫn chưa xếp được chỗ trên lịch?']
     ],
-    '权杖皇后': [
-      ['自在 · 感染力', '当你兴致勃勃地讲起热爱的事，旁人也容易被点亮。大方展示自己的喜好，会给相似的人一个靠近的机会。', '最近聊到哪个话题时，你发现自己越说越起劲？'],
-      ['自我怀疑 · 比较', '看见别人轻松占据目光，心里也许有些酸涩。顺着那份在意找下去，可能会碰见自己也想表达的愿望。', '最近让你羡慕的那个人，做了哪件你也想尝试的事？']
+    'Hoàng Hậu Gậy': [
+      ['Tự tại · Truyền cảm hứng', 'Khi bạn say sưa kể về điều mình yêu thích, người xung quanh cũng dễ được thắp sáng theo. Cứ thoải mái thể hiện sở thích của mình để những người đồng điệu dễ tìm thấy bạn.', 'Gần đây khi nói về chủ đề nào, bạn nhận ra mình càng nói càng hào hứng?'],
+      ['Tự ti · So sánh', 'Thấy người khác dễ dàng thu hút ánh nhìn có thể khiến lòng hơi chùng xuống. Lần theo sự để tâm đó, biết đâu bạn sẽ chạm tới điều chính mình cũng muốn thể hiện.', 'Người khiến bạn hơi ghen tị gần đây đã làm điều gì mà bạn cũng muốn thử?']
     ],
-    '权杖国王': [
-      ['远见 · 带领', '你心里或许已经有了大致方向。把想做成的事讲得具体些，同行的人才有机会用各自擅长的方式出力。', '如果只用一句话，你会怎样向新伙伴描述共同的目标？'],
-      ['强势 · 急于求成', '当你对方向很有把握，别人的迟疑可能听起来格外刺耳。留一点安静的时间，看看谁还没能把话说完。', '最近一次定计划时，谁的顾虑还没被认真听过？']
+    'Quốc Vương Gậy': [
+      ['Tầm nhìn · Dẫn dắt', 'Trong lòng bạn có lẽ đã hình dung được hướng đi lớn. Hãy diễn đạt điều muốn làm thật cụ thể để người đồng hành biết cách góp sức bằng thế mạnh của họ.', 'Nếu chỉ dùng một câu, bạn sẽ mô tả mục tiêu chung với người bạn mới thế nào?'],
+      ['Áp đặt · Nóng vội', 'Khi bạn quá chắc chắn về hướng đi, sự chần chừ của người khác dễ nghe chói tai. Hãy dành một khoảng lặng xem còn ai chưa kịp nói hết ý không.', 'Lần chốt kế hoạch gần nhất, băn khoăn của ai vẫn chưa được lắng nghe kỹ?']
     ]
   };
 }
 
 function cups() {
   return {
-    '圣杯Ace': [
-      ['心动 · 敞开', '一首歌、一次偶遇，忽然让心里有了涟漪。先给这份新鲜的喜欢留一点位置，晚些再想它会走到哪里。', '最近哪一个瞬间，让你有了想和人分享的冲动？'],
-      ['情绪满溢 · 自我关照', '有时连一句普通的问候都让人想哭。心里攒了太多感受，或许需要一段不用照顾任何人情绪的时间。', '如果能给自己留半个安静的小时，你会怎么过？']
+    'Át Cốc': [
+      ['Rung động · Mở lòng', 'Một bài hát hay một cuộc gặp tình cờ chợt làm lòng gợn sóng. Hãy chừa chỗ cho cảm xúc mới mẻ này trước, chuyện nó đi về đâu để sau hãy tính.', 'Khoảnh khắc nào gần đây khiến bạn bỗng muốn chia sẻ ngay với ai đó?'],
+      ['Quá tải cảm xúc · Tự chăm sóc', 'Có lúc chỉ một lời hỏi thăm bình thường cũng đủ khiến mắt cay. Trong lòng đã chất chứa quá nhiều cảm xúc, có lẽ bạn cần một khoảng thời gian không phải chăm lo cảm xúc cho ai.', 'Nếu được dành riêng nửa tiếng yên tĩnh cho mình, bạn sẽ làm gì?']
     ],
-    '圣杯二': [
-      ['相悦 · 回应', '你试着说了一句真心话，对方也愿意多说一点自己的事。亲近感就在这样有来有往的交谈里慢慢生长。', '上次你感到彼此靠近时，两个人分别做了什么？'],
-      ['错拍 · 失衡', '一个人急着要个说法，另一个人想先安静一会儿。彼此对亲密和距离的期待，可能还没机会说清楚。', '下次见面时，你最想和对方商量哪一件小事？']
+    '2 Cốc': [
+      ['Đồng điệu · Đáp lại', 'Bạn thử nói một câu thật lòng và đối phương cũng sẵn sàng chia sẻ thêm về họ. Sự gần gũi lớn dần lên từ những cuộc trò chuyện có đi có lại như thế.', 'Lần trước bạn cảm thấy hai người xích lại gần nhau, mỗi bên đã làm gì?'],
+      ['Lệch nhịp · Mất cân bằng', 'Một người nóng lòng cần câu trả lời, người kia lại muốn yên tĩnh một lúc. Kỳ vọng của hai bên về sự thân mật và khoảng cách có lẽ chưa có dịp nói rõ.', 'Lần gặp tới, việc nhỏ nào bạn muốn bàn rõ với đối phương nhất?']
     ],
-    '圣杯三': [
-      ['相聚 · 共享喜悦', '有些好消息讲给熟悉的人听，快乐就又多了一份。能在彼此得意的时候真心喝彩，也是友谊珍贵的地方。', '最近有哪件小小的好事，值得约上朋友一起庆祝？'],
-      ['勉强合群 · 圈外感', '聚会时跟着大家笑，回到家却觉得有些孤单。热闹的场合里，你想说的话也许一直没找到合适的听众。', '如果把下一次聚会换成两个人散步，你想约谁？']
+    '3 Cốc': [
+      ['Sum vầy · Chia vui', 'Một số tin vui kể cho người thân quen nghe lại nhân đôi niềm hạnh phúc. Thật lòng chúc mừng khi nhau thành công chính là điều quý giá của tình bạn.', 'Gần đây có tin vui nhỏ nào đáng để rủ bạn bè cùng ăn mừng không?'],
+      ['Gượng gạo · Lạc nhịp', 'Trong tiệc vẫn cười theo mọi người nhưng về nhà lại thấy cô đơn. Giữa nơi ồn ào, điều bạn muốn nói có lẽ chưa gặp đúng người lắng nghe.', 'Nếu đổi buổi tụ tập tới thành cuộc đi dạo hai người, bạn muốn rủ ai?']
     ],
-    '圣杯四': [
-      ['倦意 · 暂停接收', '以往很期待的邀约，如今看着也提不起劲。暂时放下应酬，或许更容易听见自己究竟还对什么感兴趣。', '最近你推掉的一次邀约里，哪部分让你觉得累？'],
-      ['回神 · 新兴趣', '沉寂了一阵之后，某个旧提议听起来忽然多了几分吸引力。这点好奇心，值得用一次短暂的尝试去了解。', '翻翻搁置的计划，哪一项你今天愿意花十分钟试试？']
+    '4 Cốc': [
+      ['Chán nản · Tạm ngưng tiếp nhận', 'Những lời mời trước đây từng háo hức nay nhìn lại thấy chẳng còn hứng thú. Tạm gác các cuộc xã giao lại có khi giúp bạn nghe rõ điều mình thực sự còn quan tâm.', 'Trong lời mời bạn vừa từ chối gần đây, phần nào khiến bạn thấy mệt?'],
+      ['Bừng tỉnh · Hứng thú mới', 'Sau một quãng lặng, một đề nghị cũ chợt nghe có sức hút trở lại. Chút tò mò ấy rất đáng để tìm hiểu bằng một phép thử ngắn.', 'Mở lại các kế hoạch từng gác lại, việc nào hôm nay bạn sẵn sàng dành 10 phút thử?']
     ],
-    '圣杯五': [
-      ['失落 · 惋惜', '事情没能如愿，连曾经一起想象的将来也跟着落了空。给这份遗憾一点时间，心疼过的东西值得被记住。', '这次落空的期待里，你最舍不得的是哪个具体画面？'],
-      ['释怀 · 重拾联系', '难过偶尔还会回来，你也开始有余力看看身边留下了什么。一次迟来的回信，或许就能接续一段温暖。', '这段日子里，谁的哪一句关心你现在想回应了？']
+    '5 Cốc': [
+      ['Mất mát · Tiếc nuối', 'Chuyện không thành như ý kéo theo cả tương lai từng cùng hình dung cũng tan biến. Hãy cho nỗi tiếc nuối một khoảng thời gian; điều từng làm ta đau lòng xứng đáng được ghi nhận.', 'Trong kỳ vọng vừa hụt hẫng, khung cảnh cụ thể nào khiến bạn luyến tiếc nhất?'],
+      ['Nguôi ngoai · Nối lại kết nối', 'Nỗi buồn thỉnh thoảng vẫn quay về, nhưng bạn đã bắt đầu có sức nhìn xem bên cạnh còn lại gì. Một hồi âm muộn màng có thể nối lại một hơi ấm.', 'Thời gian qua, lời hỏi thăm của ai khiến bạn giờ muốn nhắn trả lời lại?']
     ],
-    '圣杯六': [
-      ['旧日温情 · 童心', '熟悉的味道勾起一段旧时光，也提醒你曾经怎样轻易地感到快乐。那些简单的乐趣，今天依然可以有一席之地。', '小时候能让你玩一整个下午的事，哪件现在还能做？'],
-      ['美化往昔 · 长大', '记忆常把温柔的片段留得格外清楚。把当年受过的委屈也放回故事里，眼前的选择或许会更清晰。', '如果真能回到那段日子，你最不想重复哪件事？']
+    '6 Cốc': [
+      ['Ký ức ấm áp · Hồn nhiên', 'Một mùi hương quen gợi lại quãng thời gian cũ và nhắc bạn từng dễ dàng thấy vui đến thế nào. Những niềm vui giản đơn ấy hôm nay vẫn có thể giữ một chỗ.', 'Trò gì hồi nhỏ khiến bạn chơi say sưa cả buổi chiều mà giờ vẫn làm được?'],
+      ['Tô hồng quá khứ · Trưởng thành', 'Ký ức thường giữ lại những mảnh dịu dàng thật rõ nét. Đặt cả những ấm ức năm xưa trở lại câu chuyện, lựa chọn hiện tại có thể sẽ sáng rõ hơn.', 'Nếu thực sự quay lại quãng thời gian đó, chuyện gì bạn không muốn lặp lại nhất?']
     ],
-    '圣杯七': [
-      ['想象 · 多种可能', '每个选项都像一段精彩的预告片，日常的细节还藏在画面外。想象一个普通的周二，或许更能看出偏好。', '最吸引你的那种生活里，周二早上你会在哪里醒来？'],
-      ['取舍 · 看清代价', '当时间、精力和需要放弃的东西逐渐明朗，几个愿望之间也就有了先后。此刻可以先选一件来试。', '如果本月只能为一个愿望腾出周末，你会留给哪一个？']
+    '7 Cốc': [
+      ['Tưởng tượng · Nhiều khả năng', 'Mỗi lựa chọn đều hấp dẫn như một đoạn giới thiệu phim, còn chi tiết đời thường thì giấu ngoài khung hình. Nghĩ về một ngày thứ Ba bình thường sẽ dễ thấy gu thật của bạn hơn.', 'Trong kiểu cuộc sống thu hút bạn nhất, sáng thứ Ba bạn sẽ thức dậy ở đâu?'],
+      ['Chọn lọc · Thấy rõ cái giá', 'Khi thời gian, công sức và điều phải đánh đổi dần rõ ràng, các mong muốn sẽ tự xếp thứ tự trước sau. Lúc này có thể chọn một việc để thử trước.', 'Nếu tháng này chỉ dành cuối tuần cho một mong muốn duy nhất, bạn chọn điều nào?']
     ],
-    '圣杯八': [
-      ['告别 · 追寻', '曾经珍惜的一切仍有分量，心里却有一处始终空着。承认这份缺憾，也是在认真听取自己变化了的需要。', '即使眼前的一切都能保留，你仍然想出去寻找什么？'],
-      ['去留难定 · 回望', '每次打算转身，又想起曾为此付出的心血。分辨牵挂来自今天的感受还是过去的投入，可能需要一点时间。', '如果今天第一次遇见这件事，你还愿意投入多少时间？']
+    '8 Cốc': [
+      ['Tạm biệt · Tìm kiếm', 'Những gì từng trân quý vẫn còn giá trị, nhưng trong lòng luôn có một khoảng trống. Thừa nhận sự thiếu hụt đó là cách bạn lắng nghe nhu cầu đã đổi thay của mình.', 'Dù giữ lại được tất cả những gì đang có, bạn vẫn muốn ra đi tìm điều gì?'],
+      ['Đi ở phân vân · Ngoái lại', 'Mỗi lần định quay lưng lại nhớ công sức đã bỏ ra. Phân biệt xem sự quyến luyến đến từ cảm xúc hôm nay hay vốn liếng quá khứ có thể cần thêm chút thời gian.', 'Nếu hôm nay mới gặp việc này lần đầu, bạn có còn sẵn lòng bỏ từng ấy thời gian không?']
     ],
-    '圣杯九': [
-      ['如愿 · 享受', '一件期待了很久的事终于有了眉目，光是想起来就让人嘴角上扬。赶往下一个目标之前，也可以慢慢品尝这份满足。', '最近哪件事让你觉得，即使没人夸奖也已经很开心？'],
-      ['愿望落差 · 追问满足', '真拿到手才发现，兴奋比想象中短得多。也许你一直盼望的，还有随之而来的认可、陪伴或安心。', '当初想要它时，你期待生活里的哪一部分跟着改变？']
+    '9 Cốc': [
+      ['Toại nguyện · Tận hưởng', 'Một việc mong đợi bấy lâu cuối cùng đã có kết quả, chỉ nghĩ tới thôi đã thấy mỉm cười. Trước khi chạy sang mục tiêu tiếp theo, cứ thong thả nếm trải sự hài lòng này.', 'Gần đây việc gì khiến bạn dù chẳng ai khen vẫn tự thấy rất vui?'],
+      ['Hụt kỳ vọng · Hỏi lại sự đủ đầy', 'Cầm được trong tay mới nhận ra niềm vui ngắn hơn tưởng tượng. Có lẽ điều bạn mong đợi còn bao gồm cả sự công nhận, đồng hành hay bình yên đi kèm.', 'Khi ban đầu muốn có nó, bạn đã kỳ vọng phần nào trong cuộc sống sẽ đổi khác?']
     ],
-    '圣杯十': [
-      ['归属 · 共同愿景', '有人记得留一盏灯，也有人愿意坐下来商量明年的打算。归属感藏在这些细节里，慢慢长成共同的生活。', '和哪些人在一起时，你最愿意把他们写进未来的计划？'],
-      ['表面和睦 · 期待分歧', '为了维持大家都满意的样子，有些愿望可能被悄悄省略了。每个人心里那幅幸福的图景，值得分别听一听。', '谈到理想的家，你有哪一点想法一直没好意思说？']
+    '10 Cốc': [
+      ['Gắn bó · Tầm nhìn chung', 'Có người nhớ để sẵn ngọn đèn, có người sẵn lòng ngồi bàn kế hoạch năm sau. Cảm giác thuộc về ẩn trong những chi tiết nhỏ như thế, lớn dần thành cuộc sống chung.', 'Ở cạnh những ai, bạn thấy sẵn lòng viết họ vào kế hoạch tương lai nhất?'],
+      ['Hòa thuận bề ngoài · Lệch kỳ vọng', 'Để giữ vẻ ngoài ai cũng hài lòng, vài mong muốn có thể đã bị lặng lẽ bỏ qua. Bức tranh hạnh phúc trong lòng mỗi người đều đáng được nghe riêng.', 'Khi nói về tổ ấm lý tưởng, có ý nghĩ nào bạn vẫn ngại chưa nói ra không?']
     ],
-    '圣杯侍从': [
-      ['好奇 · 柔软的表达', '一句有点笨拙的喜欢，或是随手画下的奇妙念头，都有新鲜的生命力。表达还很生涩的时候，也可以很动人。', '如果不怕被笑幼稚，你会把哪句藏在草稿里的话写完？'],
-      ['羞怯 · 敏感', '担心自己的心意被误解，反复措辞之后又把消息删掉。先写给自己看，也许能让那份感受有个安放的地方。', '删掉消息前的那一刻，你最担心收到怎样的回复？']
+    'Tiểu Đồng Cốc': [
+      ['Tò mò · Bày tỏ dịu dàng', 'Một lời tỏ tình hơi vụng về hay một ý tưởng ngộ nghĩnh vẽ vội đều mang sức sống tươi mới. Ngay cả khi cách diễn đạt còn non nớt, nó vẫn có thể rất chạm.', 'Nếu không sợ bị chê trẻ con, bạn sẽ viết nốt câu nào còn giấu trong bản nháp?'],
+      ['Ngại ngùng · Nhạy cảm', 'Lo tấm lòng mình bị hiểu lầm nên sửa đi sửa lại rồi lại xóa tin nhắn. Hãy thử viết cho riêng mình đọc trước để cảm xúc ấy có nơi đặt xuống.', 'Khoảnh khắc trước khi bấm xóa tin nhắn, bạn sợ nhận lại câu trả lời thế nào nhất?']
     ],
-    '圣杯骑士': [
-      ['浪漫 · 主动邀约', '心里的向往渐渐有了具体的形状。一封认真写的信、一次用心安排的见面，都能让对方感受到你的诚意。', '如果要把这份心意变成一次邀请，你会怎样开口？'],
-      ['理想化 · 承诺落差', '动听的话很容易让人提前爱上一个未来。把那些承诺放回日常，看看哪些已经兑现，哪些还停在想象里。', '最近一件让你心动的承诺，后来有了什么实际进展？']
+    'Kỵ Sĩ Cốc': [
+      ['Lãng mạn · Chủ động mời gọi', 'Niềm mong mỏi trong lòng đang dần có hình hài cụ thể. Một bức thư viết nghiêm túc hay một buổi hẹn được chuẩn bị chu đáo sẽ giúp đối phương cảm nhận rõ thành ý.', 'Nếu biến tâm ý này thành một lời mời, bạn sẽ mở lời thế nào?'],
+      ['Lý tưởng hóa · Lời hứa hụt', 'Lời ngọt ngào dễ khiến người ta yêu trước một tương lai tưởng tượng. Đưa những lời hứa về lại đời thường xem điều nào đã thành hiện thực, điều nào vẫn nằm trên mây.', 'Lời hứa gần đây khiến bạn xao xuyến nay đã có tiến triển thực tế nào chưa?']
     ],
-    '圣杯皇后': [
-      ['共情 · 倾听', '你可能听出了对方话里的迟疑。给那一小段沉默留些空间，让对方自己说出感受，也能让关心更贴切。', '下次想替对方解围时，你愿意先问一句什么？'],
-      ['情绪牵连 · 界限', '别人心情不好，你的整晚也跟着悬起来了。关心一个人的同时，你也可以保留自己的安排和休息时间。', '最近一次安慰别人时，你搁下了自己的哪件事？']
+    'Hoàng Hậu Cốc': [
+      ['Thấu cảm · Lắng nghe', 'Có thể bạn đã nghe ra sự ngập ngừng trong lời đối phương. Hãy chừa chút không gian cho khoảng lặng đó để họ tự nói ra cảm xúc, sự quan tâm sẽ chạm đúng chỗ hơn.', 'Lần tới khi muốn gỡ rối giúp đối phương, bạn sẵn sàng hỏi trước câu gì?'],
+      ['Cuốn theo cảm xúc · Ranh giới', 'Người khác buồn khiến cả buổi tối của bạn cũng nặng trĩu theo. Quan tâm một ai đó không có nghĩa là bạn phải bỏ hết lịch trình và thời gian nghỉ của mình.', 'Lần gần nhất an ủi người khác, bạn đã gác lại việc nào của chính mình?']
     ],
-    '圣杯国王': [
-      ['情绪沉着 · 体谅', '即使心里有波澜，也能给自己一点时间选择怎样回应。温和地说出分歧，能让一场困难的谈话继续下去。', '最近一次争执中，哪句话换个时机说会更容易被听见？'],
-      ['压抑 · 间接表达', '习惯了把场面照顾得体，委屈有时会从冷淡的语气里漏出来。把那份失望说清楚，能少一些彼此猜测。', '上一次你说「没事」的时候，其实希望对方知道什么？']
+    'Quốc Vương Cốc': [
+      ['Điềm tĩnh · Cảm thông', 'Dù trong lòng có sóng gió, bạn vẫn có thể tự cho mình một nhịp để chọn cách đáp lại. Nói ra bất đồng bằng giọng ôn hòa giúp một cuộc trò chuyện khó tiếp tục được.', 'Trong lần tranh cãi gần nhất, câu nào đổi thời điểm nói sẽ dễ được lắng nghe hơn?'],
+      ['Kìm nén · Nói vòng vo', 'Quen giữ hòa khí khiến nỗi ấm ức đôi khi rò rỉ ra qua giọng điệu lạnh nhạt. Nói thẳng nỗi thất vọng ấy sẽ bớt đi những màn đoán ý mệt mỏi.', 'Lần trước khi bạn nói "không sao đâu", thực ra bạn mong đối phương hiểu điều gì?']
     ]
   };
 }
+
 function pentacles() {
   return {
-    '星币Ace': [
-      ['契机 · 扎根', '一次试做、一小笔预算，或一块能安心做事的地方，都可能让一个想了很久的念头有了起点。', '手头现成的哪样东西，够你做出第一版？'],
-      ['条件未齐 · 落差', '听来很诱人的机会，或许还缺少兑现的条件。时间、报酬和对方能提供的支持，值得一项项问清。', '对方许诺的条件里，哪一条还没有明确的说法？']
+    'Át Tiền': [
+      ['Cơ hội · Bén rễ', 'Một lần làm thử, một khoản ngân sách nhỏ hay một góc làm việc yên ổn đều có thể giúp ý tưởng ấp ủ bấy lâu có điểm bắt đầu.', 'Thứ gì có sẵn trong tay hiện tại đủ để bạn làm ra phiên bản đầu tiên?'],
+      ['Chưa đủ điều kiện · Khoảng trống', 'Cơ hội nghe hấp dẫn có thể vẫn thiếu điều kiện để thành hiện thực. Thời gian, thù lao và sự hỗ trợ từ phía kia đều đáng được hỏi rõ từng mục.', 'Trong những điều đối phương hứa hẹn, mục nào vẫn chưa có câu trả lời cụ thể?']
     ],
-    '星币二': [
-      ['调度 · 弹性', '两件事轮流需要你照看。允许它们在不同日子各占一点上风，或许比每天对半分更轻松。', '看看这周的日历，哪两件事可以错开来做？'],
-      ['超负荷 · 顾此失彼', '一边赶工一边回消息，每件事似乎都在推进，来回切换花掉的力气却很容易被低估。', '今天能把哪一类琐事集中到同一个时段处理？']
+    '2 Tiền': [
+      ['Điều phối · Linh hoạt', 'Hai việc luân phiên cần bạn để mắt. Cho phép mỗi việc chiếm ưu thế vào những ngày khác nhau có khi nhẹ nhàng hơn là ngày nào cũng chia đôi đều chằn chặn.', 'Nhìn lịch tuần này, hai việc nào có thể xếp lệch ngày nhau ra?'],
+      ['Quá tải · Rối nhịp', 'Vừa chạy việc vừa trả lời tin nhắn, chuyện nào cũng tưởng đang tiến triển nhưng công sức tiêu hao cho việc chuyển qua chuyển lại thường bị đánh giá thấp.', 'Hôm nay bạn có thể gom nhóm việc lặt vặt nào vào xử lý trong một khung giờ cố định?']
     ],
-    '星币三': [
-      ['协作 · 手艺', '各自擅长的部分拼在一起，成果才渐渐成形。让同伴早一点看到半成品，也给彼此留出了调整的余地。', '你最想请谁来看哪一处细节？'],
-      ['分工模糊 · 返工', '几个人都很卖力，做出来的东西却接不上。也许大家心里各有一套关于「做好了」的标准。', '如果拿一份样例当参照，大家会在哪个细节上意见不同？']
+    '3 Tiền': [
+      ['Hợp tác · Tay nghề', 'Mỗi người góp phần mình giỏi nhất, thành quả mới dần thành hình. Cho đồng đội xem bản dở dang sớm hơn cũng là chừa khoảng trống để cùng chỉnh sửa.', 'Bạn muốn nhờ ai xem giúp chi tiết nào nhất?'],
+      ['Phân vai mờ · Làm lại', 'Ai cũng rất chăm chỉ nhưng sản phẩm ghép lại không khớp. Có lẽ mỗi người đang giữ trong đầu một tiêu chuẩn khác nhau về thế nào là "xong tốt".', 'Nếu lấy một bản mẫu làm chuẩn, mọi người sẽ bất đồng ở chi tiết nào?']
     ],
-    '星币四': [
-      ['积蓄 · 守成', '好不容易攒下来的余地，值得好好守护。给自己留一点可以说「不」的底气，也是一种安稳。', '你想留住的这份积蓄，能让你拒绝什么？'],
-      ['松手 · 流动', '攒下的资源也有派上用场的时候。一直舍不得动用的东西，或许正好能替今天的你分担一点辛苦。', '哪件闲置已久的东西，现在拿出来就能帮上忙？']
+    '4 Tiền': [
+      ['Tích lũy · Giữ vững', 'Khoản dự phòng vất vả mới dành dụm được rất đáng gìn giữ. Giữ cho mình chút vốn để có thể nói "không" cũng là một dạng bình yên.', 'Khoản tích lũy bạn muốn giữ này giúp bạn có quyền từ chối điều gì?'],
+      ['Nới tay · Lưu thông', 'Tài nguyên tích cóp cũng có lúc cần đem ra dùng. Thứ bạn cứ tiếc mãi không nỡ đụng tới biết đâu lại giúp bạn hôm nay đỡ vất vả hơn.', 'Món đồ hay nguồn lực nào để không đã lâu, giờ lấy ra dùng sẽ giúp ích ngay?']
     ],
-    '星币五': [
-      ['匮乏 · 孤立', '手头紧的时候，连向人开口都格外费力。眼前的难处已经够重，独自扛着又多了一层辛苦。', '如果只请人帮一个很小的忙，你最需要什么？'],
-      ['缓解 · 重获支持', '有人愿意搭把手，或一项开销终于减轻，日子便多了一点喘息的空间。小小的缓解也值得被看见。', '最近哪一件难事，已经比上个月容易了一点？']
+    '5 Tiền': [
+      ['Thiếu thốn · Đơn độc', 'Lúc túng thiếu, ngay cả việc mở lời nhờ giúp cũng trở nên nặng nề. Khó khăn trước mắt đã đủ nhiều, gồng một mình lại thêm một tầng mệt mỏi.', 'Nếu chỉ nhờ ai đó giúp một việc rất nhỏ, bạn cần gì nhất?'],
+      ['Dịu bớt · Nhận lại hỗ trợ', 'Có người sẵn lòng phụ một tay hoặc một khoản chi cuối cùng cũng giảm bớt, cuộc sống liền có thêm chút không gian thở. Một cải thiện nhỏ cũng đáng được nhìn thấy.', 'Việc khó nào gần đây đã dễ thở hơn tháng trước một chút?']
     ],
-    '星币六': [
-      ['互助 · 慷慨', '帮得上忙和愿意受助都很珍贵。问清对方真正需要什么，能让有限的时间和心力用在合适的地方。', '最近一次伸手帮忙前，你听到对方表达了什么需要？'],
-      ['人情债 · 不对等', '一份好意如果总伴着额外要求，接受的人也许很难自在。把回报的期待说开，彼此才知道能否答应。', '这份帮助里，哪一项隐含的交换让你有些为难？']
+    '6 Tiền': [
+      ['Tương trợ · Hào phóng', 'Giúp được người và sẵn sàng nhận giúp đều đáng quý. Hỏi rõ đối phương thực sự cần gì để thời gian và sức lực có hạn của bạn đặt đúng chỗ.', 'Lần gần nhất đưa tay giúp đỡ, bạn nghe thấy đối phương bày tỏ nhu cầu gì?'],
+      ['Nợ ân tình · Không cân xứng', 'Một lòng tốt nếu luôn đi kèm đòi hỏi ngầm thì người nhận sẽ khó lòng thoải mái. Nói rõ kỳ vọng trao đổi để hai bên biết có đáp ứng nổi không.', 'Trong sự giúp đỡ này, điều kiện ngầm nào khiến bạn thấy khó xử?']
     ],
-    '星币七': [
-      ['耕耘 · 评估', '花了不少时间的事，也需要停下来看看长势。有些进展藏在细小的变化里，有些投入则迟迟不见回音。', '和刚开始时相比，你能指出哪一个具体变化？'],
-      ['焦急 · 回报落差', '等得越久，越容易因为已经付出太多而继续加码。剩下的时间还值得花在哪里，可以重新算一算。', '如果今天才第一次遇见这件事，你还愿意给它多少时间？']
+    '7 Tiền': [
+      ['Vun trồng · Đánh giá', 'Việc đã bỏ nhiều thời gian cũng cần dừng lại xem cây lớn ra sao. Có tiến triển ẩn trong thay đổi nhỏ, cũng có đầu tư mãi chưa thấy hồi đáp.', 'So với lúc mới bắt đầu, bạn chỉ ra được thay đổi cụ thể nào?'],
+      ['Sốt ruột · Lệch kỳ vọng', 'Chờ càng lâu càng dễ vì tiếc công đã bỏ mà tiếp tục đổ thêm vào. Thời gian còn lại nên đặt ở đâu, bạn hoàn toàn có thể tính lại từ đầu.', 'Nếu hôm nay mới gặp việc này lần đầu, bạn sẵn sàng dành cho nó bao lâu?']
     ],
-    '星币八': [
-      ['精进 · 练习', '手艺常在一遍遍细微的修改里长出来。每次只挑一个细节认真练，进步就更容易被自己察觉。', '下一遍练习，你想专门打磨哪个动作？'],
-      ['重复 · 苛求', '反复修改同一处，有时会让人忘了最初想解决的问题。换双眼睛看看，也许就能分清哪里值得再改。', '这一次修改，使用它的人能感受到什么不同？']
+    '8 Tiền': [
+      ['Tinh thông · Rèn luyện', 'Tay nghề thường lớn lên từ những lần chỉnh sửa nhỏ lặp đi lặp lại. Mỗi lần chỉ chọn một chi tiết để tập kỹ, bạn sẽ dễ tự thấy tiến bộ của mình hơn.', 'Lần tập tới, bạn muốn mài giũa riêng động tác hay chi tiết nào?'],
+      ['Lặp lại · Khắt khe quá mức', 'Sửa đi sửa lại mãi một chỗ đôi khi khiến bạn quên mất vấn đề ban đầu cần giải quyết. Nhờ một đôi mắt khác nhìn giúp sẽ phân rõ đâu mới là chỗ đáng sửa.', 'Lần chỉnh sửa này, người dùng cuối có cảm nhận được khác biệt gì không?']
     ],
-    '星币九': [
-      ['自立 · 享受成果', '亲手经营出的生活，最动人的地方或许是能按自己的心意度过一个下午。你也可以慢慢享用这份自在。', '最近哪段可以自己支配的时间让你特别满足？'],
-      ['体面 · 隐形代价', '旁人看见的从容，背后也许有许多无人知晓的付出。维持一种生活的代价，也包括你失去的闲暇。', '如果没人会看到，你还愿意为哪项日常开销加班？']
+    '9 Tiền': [
+      ['Độc lập · Tận hưởng thành quả', 'Điều đẹp nhất của cuộc sống tự tay gây dựng có lẽ là được trải qua một buổi chiều đúng theo ý mình. Bạn cứ thong thả tận hưởng sự tự tại ấy.', 'Gần đây khoảng thời gian nào hoàn toàn do mình tự quyết khiến bạn hài lòng nhất?'],
+      ['Thể diện · Cái giá ẩn', 'Vẻ ung dung người ngoài nhìn thấy có thể đánh đổi bằng nhiều nỗ lực không ai hay. Chi phí để duy trì một lối sống còn tính cả những giờ nghỉ bạn đã mất.', 'Nếu không ai nhìn thấy, bạn có còn sẵn lòng làm thêm giờ vì khoản chi nào không?']
     ],
-    '星币十': [
-      ['传承 · 长久安稳', '几代人、一群伙伴或一个家庭慢慢积累的东西，可以成为后来者的依靠。一门手艺也能这样传下去。', '你从前辈那里学到的哪件事，也想教给别人？'],
-      ['家族期待 · 分配分歧', '家里人对安稳的理解可能相差很远。谈到共同的资源和责任时，老规矩有时也需要重新商量。', '家里哪一项默认由你承担的责任，你想和谁再谈一次？']
+    '10 Tiền': [
+      ['Kế thừa · Bền vững lâu dài', 'Những gì nhiều thế hệ, một nhóm cộng sự hay một gia đình vun đắp dần sẽ trở thành điểm tựa cho người đi sau. Một nghề hay một thói quen tốt cũng truyền lại theo cách đó.', 'Điều gì bạn học được từ người đi trước mà cũng muốn dạy lại cho người khác?'],
+      ['Kỳ vọng gia đình · Bất đồng phân chia', 'Cách hiểu về sự ổn định giữa các thành viên có thể rất khác nhau. Khi bàn tới tài nguyên và trách nhiệm chung, luật cũ đôi khi cũng cần ngồi lại thương lượng.', 'Trách nhiệm mặc định nào trong gia đình bạn muốn ngồi nói chuyện lại với ai?']
     ],
-    '星币侍从': [
-      ['求知 · 实践', '好奇心遇到一件可以亲手试的小事，就有了长成技能的机会。第一份练习可以很简单，也可以很生涩。', '最近学到的哪个方法，今天就有机会试用一次？'],
-      ['拖延 · 浅尝辄止', '教程收藏了很多，真正动手的时刻却一拖再拖。也许第一步定得太大，让人很难找到合适的开头。', '打开最近收藏的一份教程，前十分钟能跟着做出什么？']
+    'Tiểu Đồng Tiền': [
+      ['Ham học · Thực hành', 'Sự tò mò gặp đúng một việc nhỏ có thể tự tay thử sẽ có cơ hội lớn thành kỹ năng. Bài thực hành đầu tiên cứ việc đơn giản và còn chút vụng về.', 'Phương pháp nào mới học gần đây mà hôm nay bạn có dịp thử ngay một lần?'],
+      ['Trì hoãn · Học nửa vời', 'Hướng dẫn lưu về rất nhiều nhưng lúc bắt tay làm lại cứ lần lữa mãi. Có thể bước đầu tiên đặt ra quá lớn nên khó tìm được điểm mở màn.', 'Mở một hướng dẫn bạn mới lưu gần đây, 10 phút đầu tiên có thể làm theo ra được gì?']
     ],
-    '星币骑士': [
-      ['可靠 · 恒心', '每天做一点寻常的小事，到了约定的日子就能交出成果。这种稳定的节奏，也在慢慢积累他人的信任。', '即使这周很忙，你也有把握兑现哪一个小约定？'],
-      ['僵化 · 倦怠', '一套曾经省力的流程，用久了也可能变得笨重。最让人提不起劲的环节，或许早就有了别的做法。', '日常流程里，哪一步只是因为一直如此才保留着？']
+    'Kỵ Sĩ Tiền': [
+      ['Đáng tin · Bền chí', 'Mỗi ngày làm một việc nhỏ đều đặn, đến hẹn sẽ có thành quả bàn giao. Nhịp độ ổn định ấy cũng âm thầm xây dựng lòng tin nơi người khác.', 'Dù tuần này rất bận, lời hẹn nhỏ nào bạn vẫn chắc chắn giữ được?'],
+      ['Cứng nhắc · Mỏi mòn', 'Một quy trình từng rất tiện lợi, dùng lâu cũng có thể trở nên cồng kềnh. Khâu khiến bạn chán nản nhất có lẽ từ lâu đã có cách làm khác.', 'Trong quy trình hằng ngày, bước nào chỉ còn giữ lại vì "trước giờ vẫn thế"?']
     ],
-    '星币皇后': [
-      ['照料 · 丰足', '一顿热饭、干净的床单、有人记得你怕冷，都是关心落到实处的样子。舒服的日常也值得花心思。', '今天回家后，你最希望自己得到哪一种照顾？'],
-      ['操劳 · 忽略自己', '把身边人的需要都安顿好，留给自己的时间也许所剩无几。照料大家的那个人，同样需要有人接手。', '今晚哪一件家务可以具体交给另一个人？']
+    'Hoàng Hậu Tiền': [
+      ['Chăm sóc · Đủ đầy', 'Một bữa cơm nóng, ga giường sạch sẽ, có người nhớ bạn sợ lạnh—đó là hình hài cụ thể của sự quan tâm. Đời sống thường nhật dễ chịu rất đáng bỏ tâm sức.', 'Tối nay về nhà, bạn mong mình nhận được sự chăm sóc nào nhất?'],
+      ['Vất vả · Quên bản thân', 'Lo chu toàn hết nhu cầu của mọi người xung quanh, thời gian dành cho mình chẳng còn bao nhiêu. Người chăm lo cho cả nhà cũng cần có người đỡ đần.', 'Tối nay việc nhà nào có thể giao cụ thể cho một người khác làm?']
     ],
-    '星币国王': [
-      ['经营 · 稳健', '熟悉手里的资源，知道哪些能用、哪些要留，才有余力把事情做得长久，也让一起做事的人安心。', '你手里哪项资源，安排得当就能让大家少担心一件事？'],
-      ['占有 · 过度掌控', '当资源和决定权都握在一个人手里，照顾与控制的界线容易变得模糊。共同生活的人也需要发言的空间。', '最近哪一笔共同开销，值得让每个出力的人都说说看法？']
+    'Quốc Vương Tiền': [
+      ['Vận hành · Vững vàng', 'Nắm rõ nguồn lực trong tay, biết khoản nào nên dùng và khoản nào cần giữ, bạn mới đủ sức làm việc đường dài và giúp người đi cùng thấy yên tâm.', 'Nguồn lực nào trong tay bạn nếu sắp xếp ổn sẽ giúp mọi người bớt lo một việc?'],
+      ['Chiếm hữu · Kiểm soát quá mức', 'Khi tài nguyên và quyền quyết định đều nằm trong tay một người, ranh giới giữa chăm lo và kiểm soát dễ mờ nhạt. Người sống cùng cũng cần có tiếng nói.', 'Khoản chi chung nào gần đây xứng đáng để mọi người cùng góp sức được nêu ý kiến?']
     ]
   };
 }
+
 // A card offers a way to reflect, never a prediction. Upright first, reversed second.
 export function meaning(card, orientation) {
   const pair = meanings[card];
-  if (!Array.isArray(pair) || !['正位', '逆位'].includes(orientation)) {
-    return {keywords: '自由联想', text: '看看画面里最先吸引你的细节。它也许能帮你说出一个平时很少有机会谈起的念头。', question: '这个细节让你想起了最近的哪件事？'};
+  if (!Array.isArray(pair) || !['Xuôi', 'Ngược'].includes(orientation)) {
+    return {
+      keywords: 'Liên tưởng tự do',
+      text: 'Hãy nhìn chi tiết đầu tiên thu hút ánh mắt bạn trong bức tranh. Nó có thể giúp bạn gọi tên một suy nghĩ thường ngày ít có dịp nhắc tới.',
+      question: 'Chi tiết đó khiến bạn nhớ đến chuyện nào gần đây?'
+    };
   }
-  const [keywords, text, question] = pair[orientation === '逆位' ? 1 : 0];
+  const [keywords, text, question] = pair[orientation === 'Ngược' ? 1 : 0];
   return {keywords, text, question};
 }
 
 function majorArcana() {
   return {
-    愚者: [
-      ['好奇 · 出发', '对未知的好奇，有时比一份周密的计划更能带你走出第一步。试一小回，也能看见路上的风景。', '如果只用一个下午去尝试，你最想做什么？'],
-      ['冒进 · 犹豫', '有人急着上路，忘了看看脚下，也有人因为摸不清前路，迟迟没能动身。你更接近哪一种？', '动身前，你最值得花十分钟确认的细节是什么？'],
+    'Kẻ Khờ': [
+      ['Tò mò · Khởi hành', 'Sự tò mò trước điều chưa biết đôi khi đưa bạn bước ra bước đầu tiên dễ hơn cả một kế hoạch hoàn hảo. Thử một chặng ngắn cũng đủ thấy cảnh sắc trên đường.', 'Nếu chỉ dành một buổi chiều để thử nghiệm, bạn muốn làm gì nhất?'],
+      ['Liều lĩnh · Do dự', 'Có người vội lên đường mà quên nhìn dưới chân, cũng có người vì chưa rõ phía trước nên mãi chẳng bước đi. Bạn đang gần với trạng thái nào hơn?', 'Trước khi bắt đầu, chi tiết nào đáng để bạn bỏ 10 phút kiểm tra lại nhất?'],
     ],
-    魔术师: [
-      ['专注 · 实践', '一个念头有了落脚之处。手头的技能、工具和人脉，换一种组合，就能让别人看到你想做的东西。', '用你现成的东西，今天能做出怎样的初稿？'],
-      ['分心 · 空谈', '精力可能耗在了展示和解释上，真正想做的事反而搁在一旁。回看一遍承诺与进展，会更清楚。', '最近答应过的事里，哪一件还缺一个实际动作？'],
+    'Pháp Sư': [
+      ['Tập trung · Thực hành', 'Một ý tưởng đã có chỗ đặt chân. Kỹ năng, công cụ và mối quan hệ sẵn có trong tay nếu ghép theo cách mới sẽ giúp người khác nhìn thấy điều bạn muốn làm.', 'Với những gì đang có sẵn, hôm nay bạn có thể làm ra bản nháp đầu tiên thế nào?'],
+      ['Phân tâm · Nói suông', 'Năng lượng có thể đang dồn quá nhiều vào việc trình bày và giải thích, còn việc thực sự muốn làm lại bị gác sang bên. So lại lời hứa với tiến độ thực tế sẽ rõ hơn.', 'Trong những việc vừa hứa gần đây, việc nào vẫn thiếu một hành động cụ thể?'],
     ],
-    女祭司: [
-      ['直觉 · 静观', '有些细微的感受还没来得及变成语言。给它一点安静的时间，也给尚未浮现的事实留个位置。', '上次你嘴上说没事时，心里掠过的第一个念头是什么？'],
-      ['杂音 · 自我怀疑', '听过太多解释，自己的感受反倒越来越模糊。暂时放下别人的答案，留意那个反复出现的念头。', '听到别人给建议之前，你原本想怎么做？'],
+    'Nữ Tư Tế': [
+      ['Trực giác · Lặng quan sát', 'Vài cảm nhận tinh tế vẫn chưa kịp thành lời. Hãy cho nó một khoảng yên tĩnh, và chừa chỗ cho những sự thật chưa kịp lộ diện.', 'Lần trước miệng bạn nói "không sao", ý nghĩ đầu tiên thoáng qua trong đầu là gì?'],
+      ['Nhiễu động · Tự nghi ngờ', 'Nghe quá nhiều lời giải thích khiến cảm nhận của chính bạn ngày càng mờ nhạt. Tạm gác đáp án của người khác lại và chú ý ý nghĩ cứ lặp đi lặp lại trong lòng.', 'Trước khi nghe người khác góp ý, ban đầu bạn định làm thế nào?'],
     ],
-    女皇: [
-      ['滋养 · 丰盛', '一件有生命力的事，往往在细致的照顾里长大。睡足一觉、吃顿好饭，也能给创造力腾出余地。', '你正在用心培养的东西，眼下最需要哪种照顾？'],
-      ['付出过量 · 忽略自己', '对别人的需要太过敏锐，自己的消耗就容易被推到最后。留一份照顾给自己，也能让关心持续得更久。', '你常为别人做的哪件小事，也想有人为你做一次？'],
+    'Nữ Hoàng': [
+      ['Nuôi dưỡng · Trù phú', 'Một điều có sức sống thường lớn lên nhờ sự chăm chút tỉ mỉ. Ngủ đủ giấc, ăn một bữa ngon cũng là cách chừa không gian cho sự sáng tạo.', 'Điều bạn đang dồn tâm huyết vun đắp hiện cần loại chăm sóc nào nhất?'],
+      ['Cho đi quá mức · Quên mình', 'Quá nhạy với nhu cầu của người khác dễ đẩy sự hao mòn của bản thân xuống cuối danh sách. Chừa phần chăm sóc cho mình cũng giúp sự quan tâm bền lâu hơn.', 'Việc nhỏ nào bạn hay làm cho người khác mà cũng mong có người làm cho mình một lần?'],
     ],
-    皇帝: [
-      ['秩序 · 担当', '分清谁能决定什么、出了问题由谁承担，能让一件悬着的事稳下来。清晰的边界也保护着彼此。', '眼下最需要说清楚的是谁的哪一份责任？'],
-      ['僵化 · 控制', '当每个细节都得由一个人决定，安全感可能变成了负担。原先有用的规矩，也有重新商量的余地。', '哪条不能例外的规矩，已经很久没人问过原因了？'],
+    'Hoàng Đế': [
+      ['Trật tự · Trách nhiệm', 'Phân rõ ai quyết định việc gì và khi có sự cố ai chịu trách nhiệm sẽ giúp việc đang lơ lửng ổn định lại. Ranh giới rõ ràng cũng bảo vệ cả hai phía.', 'Lúc này trách nhiệm nào của ai cần được nói rõ nhất?'],
+      ['Cứng nhắc · Kiểm soát', 'Khi mọi chi tiết đều phải qua tay một người quyết định, cảm giác an toàn dễ biến thành gánh nặng. Quy tắc từng hữu ích vẫn có chỗ để ngồi bàn lại.', 'Quy tắc "không ngoại lệ" nào đã lâu lắm rồi chưa ai hỏi lại lý do tồn tại của nó?'],
     ],
-    教皇: [
-      ['传承 · 求教', '面对陌生的路，前人的经验可以给你一个起点。有人愿意讲讲自己踩过的坑，常比抽象的原则更有用。', '谁走过相似的路，你最想请教哪一个具体问题？'],
-      ['质疑 · 自立', '沿用已久的标准可能和当下的你有了距离。看清它最初要解决什么，才好决定哪些部分值得保留。', '如果不用向谁交代，你会怎样定义这件事的成功？'],
+    'Giáo Hoàng': [
+      ['Truyền thống · Học hỏi', 'Trước con đường lạ, kinh nghiệm của người đi trước cho bạn một điểm tựa. Nghe ai đó kể lại chỗ họ từng vấp thường hữu ích hơn các nguyên tắc trừu tượng.', 'Ai từng đi qua con đường tương tự mà bạn muốn hỏi một câu hỏi thật cụ thể?'],
+      ['Chất vấn · Tự lập', 'Tiêu chuẩn quen dùng bấy lâu có thể đã cách xa con người bạn hôm nay. Hiểu rõ ban đầu nó giải quyết vấn đề gì sẽ giúp bạn chọn được phần nào đáng giữ lại.', 'Nếu không cần giải trình với ai, bạn sẽ định nghĩa thành công của việc này ra sao?'],
     ],
-    恋人: [
-      ['契合 · 选择', '靠近一个人或一种生活，也意味着承认自己看重什么。把彼此的期待说清楚，才能看见真正的交集。', '面对这个选择，你最不愿意牺牲的一件事是什么？'],
-      ['分歧 · 违心', '表面达成的共识里，也许藏着还没说出口的保留。勉强答应之后的迟疑，值得被认真听见。', '上次你说「都可以」时，心里其实偏向哪边？'],
+    'Tình Nhân': [
+      ['Hòa hợp · Lựa chọn', 'Tiến gần một người hay một lối sống cũng có nghĩa là thừa nhận mình thực sự coi trọng điều gì. Nói rõ kỳ vọng của nhau mới thấy được điểm giao thực sự.', 'Trước lựa chọn này, điều duy nhất bạn không muốn đánh đổi là gì?'],
+      ['Bất đồng · Miễn cưỡng', 'Bên dưới sự đồng thuận bề ngoài có thể vẫn giấu những điều chưa nói hết. Sự chần chừ sau khi gượng ép gật đầu rất đáng được lắng nghe nghiêm túc.', 'Lần trước khi bạn nói "sao cũng được", trong lòng bạn thực ra nghiêng về bên nào?'],
     ],
-    战车: [
-      ['方向 · 意志', '不同的愿望同时拉着你往前走。选定一个眼下最重要的目标，才容易判断力气该往哪儿使。', '接下来一周，哪件事取得进展就能让你觉得走对了方向？'],
-      ['失速 · 拉扯', '忙碌可能遮住了方向上的分歧。若两件事一直争抢同一段时间，单靠加速很难照顾好两边。', '你的日程里，哪两件事最近总在相互挤占？'],
+    'Chiến Xa': [
+      ['Phương hướng · Ý chí', 'Nhiều mong muốn khác nhau đang cùng kéo bạn đi. Chốt một mục tiêu quan trọng nhất lúc này sẽ dễ biết nên dồn sức vào đâu.', 'Trong tuần tới, việc nào có tiến triển sẽ khiến bạn thấy mình đang đi đúng hướng?'],
+      ['Mất đà · Giằng co', 'Sự bận rộn có thể đang che khuất mâu thuẫn về phương hướng. Nếu hai việc cứ tranh nhau cùng một khung giờ, chỉ cố chạy nhanh hơn khó mà giữ được cả hai.', 'Trên lịch của bạn, hai việc nào gần đây cứ liên tục chèn ép nhau?'],
     ],
-    力量: [
-      ['温柔 · 勇气', '承认自己的愤怒、害怕或渴望，依然可以选择怎样回应。能带着这些感受把话说完，本身就需要勇气。', '哪句难说的话，你想试着用平静的语气讲出来？'],
-      ['疲惫 · 自我苛责', '长久忍耐容易让人误以为，一旦松手就是软弱。现在的力气有多少，也值得像目标一样被认真考虑。', '如果允许自己少撑一会儿，你会向谁提出什么请求？'],
+    'Sức Mạnh': [
+      ['Dịu dàng · Can đảm', 'Thừa nhận cơn giận, nỗi sợ hay khao khát của mình mà vẫn tự chọn được cách đáp lại—mang theo cảm xúc ấy để nói trọn câu đã là một dạng dũng cảm.', 'Câu khó nói nào bạn muốn thử diễn đạt bằng giọng điệu bình tĩnh?'],
+      ['Mệt mỏi · Tự khắt khe', 'Cố chịu đựng quá lâu dễ khiến ta lầm tưởng buông lỏng một chút là yếu đuối. Sức lực hiện có của bạn cũng đáng được tính đến nghiêm túc như mục tiêu vậy.', 'Nếu cho phép mình bớt gồng lại một lát, bạn sẽ nhờ ai điều gì?'],
     ],
-    隐士: [
-      ['独处 · 探索', '暂时从热闹里退开，才能听清自己的疑问。此刻能照亮脚下的一小段路，也足够你辨认下一步。', '留半小时不看消息，你最想独自想清楚什么？'],
-      ['疏离 · 反刍', '独处久了，同一个疑问可能在心里来回打转。一双熟悉你的眼睛，有时能看见你遗漏的线索。', '你愿意把最近反复琢磨的哪段经历讲给谁听？'],
+    'Ẩn Sĩ': [
+      ['Tĩnh lặng · Khám phá', 'Tạm lùi khỏi ồn ào mới nghe rõ câu hỏi của chính mình. Lúc này chỉ cần ánh đèn soi sáng một đoạn ngắn dưới chân cũng đủ để nhận ra bước kế tiếp.', 'Dành nửa tiếng không xem tin nhắn, bạn muốn tự nghĩ thông điều gì nhất?'],
+      ['Xa cách · Quẩn quanh', 'Ở một mình quá lâu, cùng một băn khoăn dễ xoay vòng mãi trong đầu. Một người hiểu bạn đôi khi lại nhìn thấy manh mối bạn bỏ sót.', 'Bạn sẵn sàng kể cho ai nghe đoạn trải nghiệm gần đây khiến bạn nghĩ mãi không ra?'],
     ],
-    命运之轮: [
-      ['转机 · 周期', '外部条件不断变化，一度行不通的办法也许有了新的入口。辨认已经发生的变化，有助于把握时机。', '和上次尝试相比，眼下哪一个条件已经不同了？'],
-      ['反复 · 受阻', '熟悉的困境再次出现，可能有它固定的节奏。找出每次转折前发生的小事，能帮你辨认干预的时机。', '上两次事情走向相同结果前，你都做了什么？'],
+    'Bánh Xe Số Phận': [
+      ['Bước ngoặt · Chu kỳ', 'Hoàn cảnh bên ngoài luôn biến đổi; cách làm từng bế tắc nay có thể đã mở ra một lối vào mới. Nhận diện điều vừa đổi thay sẽ giúp bạn nắm đúng nhịp.', 'So với lần thử trước, điều kiện nào hiện tại đã khác đi rồi?'],
+      ['Lặp lại · Vướng mắc', 'Tình huống khó quen thuộc lặp lại thường có nhịp riêng của nó. Tìm ra việc nhỏ xảy ra ngay trước mỗi lần rẽ hướng sẽ giúp bạn biết lúc nào nên can thiệp.', 'Hai lần trước khi chuyện đi tới cùng một kết cục, bạn đã làm gì ngay trước đó?'],
     ],
-    正义: [
-      ['公平 · 因果', '把约定、实际付出和得到的结果摆在一起，能帮你判断哪里需要调整，也看清自己愿意承担的后果。', '如果你和对方交换位置，哪项安排依然显得公平？'],
-      ['偏见 · 失衡', '对自己和别人采用了不同的尺度，或者判断时漏掉了关键一面。暂缓下结论，给另一种说法留点空间。', '这次判断里，你还没听到谁的说法？'],
+    'Công Lý': [
+      ['Công bằng · Nhân quả', 'Đặt lời hứa, công sức thực bỏ ra và kết quả nhận về cạnh nhau sẽ giúp bạn thấy chỗ cần điều chỉnh và hệ quả mình sẵn sàng gánh vác.', 'Nếu bạn và đối phương đổi vị trí cho nhau, sắp xếp nào vẫn thấy công bằng?'],
+      ['Thiên kiến · Lệch cân', 'Áp dụng hai thước đo khác nhau cho mình và người khác, hoặc bỏ sót một mặt quan trọng khi đánh giá. Khoan vội kết luận, hãy chừa chỗ cho một góc nhìn khác.', 'Trong nhận định lần này, bạn vẫn chưa nghe lời kể từ phía ai?'],
     ],
-    倒吊人: [
-      ['暂停 · 换位', '事情停住的时候，惯用的办法也可以先放一放。换个位置看，或许能理解这段等待让你看见了什么。', '假如今天不用推进进度，你会停下来重新观察哪里？'],
-      ['空等 · 牺牲', '等待如果没有期限，就很难分辨自己是在耐心观察，还是一直在为一份模糊的承诺让步。', '你愿意等到哪一天，再根据什么迹象重新评估？'],
+    'Người Treo Ngược': [
+      ['Tạm dừng · Đổi góc nhìn', 'Khi mọi việc chững lại, cách làm quen thuộc cũng có thể tạm đặt xuống. Đổi chỗ đứng nhìn lại, biết đâu bạn sẽ hiểu quãng chờ này giúp mình thấy ra điều gì.', 'Nếu hôm nay không cần thúc tiến độ, bạn sẽ dừng lại quan sát kỹ chỗ nào?'],
+      ['Chờ vô vọng · Hy sinh', 'Sự chờ đợi nếu không có thời hạn rất khó phân biệt là đang kiên nhẫn quan sát hay chỉ liên tục nhượng bộ một lời hứa mơ hồ.', 'Bạn sẵn sàng đợi đến ngày nào, và sẽ dựa vào dấu hiệu gì để đánh giá lại?'],
     ],
-    死神: [
-      ['告别 · 更新', '这张牌谈的是一个阶段的结束。承认有些事已经走完，也是在给新的生活习惯和关系留出空间。', '哪件曾经很有意义的事，如今你想好好为它收尾？'],
-      ['留恋 · 过渡', '熟悉的方式渐渐失去作用，人却还舍不得离开。慢一点也可以，先认出你真正想留住的部分。', '告别旧安排后，里面哪一部分你仍想带在身边？'],
+    'Thần Chết': [
+      ['Khép lại · Đổi mới', 'Lá bài này nói về sự kết thúc của một chặng đường. Thừa nhận điều gì đã đi hết vòng đời cũng là nhường chỗ cho thói quen và mối quan hệ mới.', 'Việc nào từng rất ý nghĩa mà nay bạn muốn khép lại cho trọn vẹn?'],
+      ['Lưu luyến · Chuyển giao', 'Cách làm cũ dần hết tác dụng nhưng lòng vẫn chưa nỡ rời bỏ. Chậm một chút cũng được, hãy nhận diện phần cốt lõi bạn thực sự muốn giữ lại.', 'Sau khi tạm biệt sắp xếp cũ, phần nào bên trong bạn vẫn muốn mang theo?'],
     ],
-    节制: [
-      ['调和 · 耐心', '两种需求可以通过一点点调整找到合适的比例。观察每次改变后的感受，比一次定下长久的方案更容易。', '把哪件事挪动半小时，能让这周过得更从容？'],
-      ['过度 · 失调', '有些日子忙到透支，另一些日子只能用来恢复。极端之间的来回摆动，也许正在消耗你。', '回看最近一周，哪天的安排最让第二天的你吃力？'],
+    'Tiết Độ': [
+      ['Điều hòa · Kiên nhẫn', 'Hai nhu cầu khác nhau có thể tìm ra tỷ lệ hài hòa qua từng chỉnh sửa nhỏ. Quan sát cảm giác sau mỗi thay đổi dễ hơn là chốt ngay một kế hoạch dài hạn.', 'Dời việc nào lệch đi nửa tiếng sẽ giúp tuần này của bạn thong thả hơn?'],
+      ['Thái quá · Mất nhịp', 'Có những ngày làm tới kiệt sức rồi những ngày sau chỉ đủ để hồi phục. Con lắc dao động giữa hai thái cực có lẽ đang âm thầm bào mòn bạn.', 'Nhìn lại tuần qua, lịch trình ngày nào khiến bạn sang hôm sau mệt mỏi nhất?'],
     ],
-    恶魔: [
-      ['依赖 · 诱惑', '有些东西同时带来满足和束缚。看清每一次选择的即时回报与长期代价，有助于找回主动权。', '最近哪件事让你当下轻松，过后却有些后悔？'],
-      ['松绑 · 觉察', '察觉到自己可以拒绝，习惯的牵引力就有了松动的余地。小小的一次例外，也能让你记住这种自由。', '最近你在哪个瞬间发现，自己其实可以不照旧做？'],
+    'Ác Quỷ': [
+      ['Phụ thuộc · Cám dỗ', 'Có những thứ vừa đem lại thỏa mãn vừa trói buộc ta. Nhìn rõ phần thưởng tức thì và cái giá dài hạn của mỗi lựa chọn sẽ giúp bạn lấy lại quyền chủ động.', 'Gần đây việc gì giúp bạn thấy nhẹ ngay lúc đó nhưng sau lại hơi hối tiếc?'],
+      ['Gỡ trói · Tỉnh thức', 'Khi nhận ra mình có quyền từ chối, lực kéo của thói quen liền bắt đầu lỏng ra. Chỉ một ngoại lệ nhỏ cũng đủ nhắc bạn nhớ cảm giác tự do ấy.', 'Gần đây có khoảnh khắc nào bạn nhận ra mình thực ra không cần làm theo lối cũ?'],
     ],
-    高塔: [
-      ['震动 · 真相', '意外常让一直被忽略的裂缝变得清楚。面对动摇，先辨认眼下还站得住的部分，能帮你找到落脚处。', '原先的设想被打乱后，你还能依靠哪一件确定的事？'],
-      ['回避 · 余震', '明知某处需要改变，却担心一动就牵连太多。趁还有余地时处理一处小问题，或许能减少后续的负担。', '哪一处你已经反复修补，却一直没有仔细检查过？'],
+    'Tòa Tháp': [
+      ['Chấn động · Sự thật', 'Biến cố bất ngờ thường làm lộ rõ vết nứt vốn bị lờ đi bấy lâu. Giữa lúc chao đảo, hãy nhận diện phần nào hiện vẫn đứng vững để tìm chỗ đặt chân.', 'Khi dự tính ban đầu bị xáo trộn, điều chắc chắn nào bạn vẫn có thể bám vào?'],
+      ['Né tránh · Dư chấn', 'Biết rõ một chỗ cần sửa nhưng sợ đụng vào sẽ kéo theo nhiều thứ. Nhân lúc còn dư địa, xử lý trước một lỗi nhỏ có thể giảm bớt gánh nặng về sau.', 'Chỗ nào bạn đã vá víu nhiều lần mà vẫn chưa từng kiểm tra kỹ từ gốc?'],
     ],
-    星星: [
-      ['希望 · 修复', '累过一阵之后，重新对某件小事产生期待，是值得留意的变化。那点兴趣可以有自己的生长速度。', '最近哪件小事，让你开始盼着明天早点到来？'],
-      ['灰心 · 失去信心', '期待落空太多次，连想象好结果都可能变得费力。先照看眼前一点点真实的改善，允许信心慢慢回来。', '和最难熬的那天相比，有哪件事已经容易了一点？'],
+    'Ngôi Sao': [
+      ['Hy vọng · Chữa lành', 'Sau một quãng mệt mỏi, việc bỗng thấy mong chờ lại một chuyện nhỏ là thay đổi rất đáng quý. Hãy để chút hứng thú ấy lớn lên theo tốc độ riêng của nó.', 'Chuyện nhỏ nào gần đây khiến bạn bắt đầu mong ngày mai mau tới?'],
+      ['Nản lòng · Mất niềm tin', 'Kỳ vọng hụt quá nhiều lần khiến ngay cả việc tưởng tượng kết quả tốt cũng thấy tốn sức. Hãy chăm chút những cải thiện nhỏ có thật trước mắt để niềm tin quay về từ từ.', 'So với ngày khó khăn nhất, có việc gì nay đã nhẹ nhàng hơn một chút rồi?'],
     ],
-    月亮: [
-      ['朦胧 · 想象', '信息不完整时，期待和担忧都会替空白补上故事。你的感受值得听，故事里的细节还可以再核实。', '你最担心的那个场景里，哪一部分是亲眼看见的？'],
-      ['澄清 · 辨认', '原本模糊的不安渐渐有了名字。顺着新出现的线索回看，或许能分清当时的直觉和事后的猜测。', '哪条新消息让你重新理解了之前的一次沉默？'],
+    'Mặt Trăng': [
+      ['Mơ hồ · Tưởng tượng', 'Khi thông tin chưa đủ, kỳ vọng và nỗi lo sẽ tự viết nốt câu chuyện vào chỗ trống. Cảm xúc của bạn đáng được lắng nghe, còn chi tiết trong câu chuyện thì nên kiểm chứng lại.', 'Trong viễn cảnh bạn lo lắng nhất, phần nào là điều bạn tận mắt chứng kiến?'],
+      ['Sáng tỏ · Nhận diện', 'Nỗi bất an vốn mập mờ đang dần có tên gọi rõ ràng. Lần theo manh mối mới xuất hiện để nhìn lại, bạn sẽ phân biệt được đâu là trực giác và đâu là suy diễn.', 'Thông tin mới nào khiến bạn hiểu khác đi về một khoảng im lặng trước đó?'],
     ],
-    太阳: [
-      ['明朗 · 喜悦', '当你能放松地表达自己，又能得到坦率的回应，快乐就有了具体的样子。这样的时刻值得多停留一会儿。', '最近和谁在一起做什么时，你笑得最自在？'],
-      ['喜悦受阻 · 期待过高', '事情已有可喜的进展，心里却还惦记着没有做到的部分。过高的标准可能让你错过庆祝的机会。', '暂时放下下一个目标，你愿意为哪件事庆祝一次？'],
+    'Mặt Trời': [
+      ['Rạng rỡ · Niềm vui', 'Khi bạn thoải mái là chính mình và nhận lại sự đáp hồi chân thành, niềm vui sẽ có hình hài rõ rệt. Những khoảnh khắc như thế rất đáng nán lại lâu hơn một chút.', 'Gần đây khi ở bên ai và làm gì, bạn cười thoải mái nhất?'],
+      ['Vui chưa trọn · Kỳ vọng quá cao', 'Mọi việc đã có tiến triển đáng mừng nhưng trong lòng vẫn canh cánh phần chưa làm được. Tiêu chuẩn quá cao có thể khiến bạn bỏ lỡ dịp tự chúc mừng.', 'Tạm đặt mục tiêu kế tiếp sang một bên, bạn sẵn sàng ăn mừng vì việc nào?'],
     ],
-    审判: [
-      ['回望 · 觉醒', '重新听见内心长久的愿望，过去的经历也有了新的意义。你可以依据今天的理解，重新回应当时的选择。', '有哪件曾经放弃的事，如今你想给它一次新的回应？'],
-      ['自责 · 迟疑', '反复给过去的自己打分，可能让你忽略当时能掌握的信息。理解那时的局限，也能帮助你承担今天的责任。', '如果只用当时已知的信息，你会怎样评价那次选择？'],
+    'Phán Xét': [
+      ['Nhìn lại · Thức tỉnh', 'Nghe lại mong muốn bền bỉ từ lâu trong lòng, những trải nghiệm đã qua cũng mang ý nghĩa mới. Bạn có thể dựa vào hiểu biết hôm nay để đáp lại lựa chọn năm xưa.', 'Có việc nào từng bỏ dở mà nay bạn muốn trao cho nó một câu trả lời mới?'],
+      ['Tự trách · Ngần ngại', 'Cứ chấm điểm lại bản thân trong quá khứ dễ khiến bạn quên mất lượng thông tin ít ỏi mình có lúc đó. Hiểu cho giới hạn ngày ấy cũng giúp bạn gánh vác hôm nay nhẹ hơn.', 'Nếu chỉ dựa trên những gì bạn biết ở thời điểm đó, bạn sẽ đánh giá lựa chọn ấy ra sao?'],
     ],
-    世界: [
-      ['完成 · 整合', '一路学到的东西逐渐连成整体。回头认领这段经历带来的能力和改变，能让一个阶段真正告一段落。', '这一路走来，你现在能轻松做到哪件曾经很难的事？'],
-      ['未竟 · 收尾', '一段经历已经接近终点，可能还差一个交代，或是你对完成的要求又往前挪了一步。', '哪一个具体动作做完，你就愿意说这件事结束了？'],
+    'Thế Giới': [
+      ['Trọn vẹn · Hợp nhất', 'Những gì học được dọc đường đang dần nối thành một tổng thể. Nhìn nhận lại năng lực và đổi thay mà hành trình này mang lại sẽ giúp một chặng đường thực sự khép lại.', 'Đi qua chặng này, việc gì từng rất khó mà nay bạn làm được khá nhẹ nhàng?'],
+      ['Dang dở · Khép sổ', 'Một trải nghiệm đã rất gần vạch đích, có thể chỉ còn thiếu một lời kết hoặc chính bạn lại vừa dời vạch hoàn thành ra xa thêm một bước.', 'Làm xong hành động cụ thể nào thì bạn sẵn sàng nói rằng chuyện này đã khép lại?'],
     ],
   };
 }
 
 function swords() {
   return {
-    宝剑Ace: [
-      ['清晰 · 洞察', '一句准确的话，有时就能把缠在一起的困惑分开。先为眼前的问题取个恰当的名字，再去寻找答案。', '如果只能用一句话，你会怎样说出这次真正的难题？'],
-      ['混淆 · 误解', '双方可能用了相同的词，却各自想象着不同的结果。补上一个例子，往往比重复原来的解释更管用。', '你和对方说的「尽快」，各自指的是哪一天？'],
+    'Át Kiếm': [
+      ['Sáng rõ · Thấu suốt', 'Một câu nói chính xác đôi khi đủ gỡ rối cả mớ băn khoăn. Hãy đặt đúng tên cho vấn đề trước mắt rồi mới đi tìm lời giải.', 'Nếu chỉ được dùng một câu, bạn sẽ gọi tên bài toán thật sự lần này thế nào?'],
+      ['Mơ hồ · Hiểu lầm', 'Hai bên có thể dùng cùng một từ nhưng lại hình dung ra hai kết quả khác nhau. Thêm một ví dụ cụ thể thường hiệu quả hơn lặp lại lời giải thích cũ.', 'Từ "sớm nhất có thể" mà bạn và đối phương nói, mỗi người đang hiểu là ngày nào?'],
     ],
-    宝剑二: [
-      ['僵持 · 权衡', '两个选择各有代价，你也许想先保留眼下的平静。分辨哪些信息还缺失，能让暂停变得更有用。', '如果能先向其中一方确认一件事，你会问什么？'],
-      ['摇摆 · 信息过载', '收集的意见越来越多，判断反倒越来越难。先选出一条真正重要的标准，再看看哪些意见与它有关。', '如果只能保留一个选择标准，你会留下哪一个？'],
+    '2 Kiếm': [
+      ['Giằng co · Cân nhắc', 'Hai lựa chọn đều có cái giá riêng, có lẽ bạn muốn giữ tạm sự yên bình hiện tại. Xác định rõ còn thiếu thông tin gì sẽ khiến khoảng dừng này có ích hơn.', 'Nếu có thể hỏi xác nhận một điều từ một trong hai phía trước, bạn sẽ hỏi gì?'],
+      ['Dao động · Quá tải thông tin', 'Thu thập càng nhiều ý kiến, quyết định lại càng khó hơn. Hãy chọn ra một tiêu chí thực sự quan trọng trước rồi lọc xem ý kiến nào liên quan tới nó.', 'Nếu chỉ được giữ lại duy nhất một tiêu chí lựa chọn, bạn chọn điều gì?'],
     ],
-    宝剑三: [
-      ['心痛 · 诚实', '有些话说出口，会让原本隐约的伤心一下子变得真切。给失落一点位置，暂时不急着替谁解释。', '那次谈话中，最让你难受的究竟是哪一句？'],
-      ['释怀 · 旧伤', '伤心的事也许已经能讲出来，某些细节仍会让你停顿。恢复有快有慢，可以按自己的节奏靠近它。', '再次提起这件事时，你希望听的人怎样回应？'],
+    '3 Kiếm': [
+      ['Đau lòng · Thành thật', 'Có những câu nói thốt ra khiến nỗi buồn vốn mơ hồ bỗng trở nên thật đến nhói lòng. Hãy chừa chỗ cho sự hụt hẫng, khoan vội thanh minh thay cho ai.', 'Trong cuộc trò chuyện đó, chính xác câu nào khiến bạn tổn thương nhất?'],
+      ['Nguôi ngoai · Vết thương cũ', 'Chuyện buồn có thể nay đã kể ra được nhưng vài chi tiết vẫn làm bạn chững lại. Quá trình hồi phục có lúc nhanh lúc chậm, cứ đi theo nhịp của riêng mình.', 'Khi nhắc lại chuyện này lần nữa, bạn mong người nghe đáp lại thế nào?'],
     ],
-    宝剑四: [
-      ['休整 · 沉静', '持续思考也需要间歇。让一个问题暂时停在纸上，留一段无人打扰的时间，等头脑清醒些再看。', '今天哪段时间可以关掉通知，安心歇一会儿？'],
-      ['躁动 · 倦怠', '身体已经停下，脑海里还在重演那些没解决的事。休息被切成一小块一小块，可能比想象中更累。', '睡前反复冒出来的那件事，明天几点再处理合适？'],
+    '4 Kiếm': [
+      ['Nghỉ ngơi · Tĩnh lặng', 'Suy nghĩ liên tục cũng cần khoảng nghỉ. Tạm đặt vấn đề lên mặt giấy, dành một quãng không bị làm phiền rồi đợi đầu óc tỉnh táo hẳn hãy xem lại.', 'Khung giờ nào hôm nay bạn có thể tắt thông báo để nghỉ ngơi trọn vẹn?'],
+      ['Bồn chồn · Kiệt sức', 'Cơ thể đã dừng nhưng trong đầu vẫn phát đi phát lại những việc chưa xong. Giấc nghỉ bị cắt vụn thành từng mẩu nhỏ đôi khi còn mệt hơn ta tưởng.', 'Chuyện cứ hiện lên trước khi ngủ đó, mấy giờ ngày mai xử lý sẽ hợp lý hơn?'],
     ],
-    宝剑五: [
-      ['争胜 · 代价', '赢下一场争论，彼此的距离也可能更远。想一想争论结束后的相处，会帮你认清最想守住的东西。', '即使对方承认你是对的，还有哪个问题需要一起解决？'],
-      ['休战 · 余怨', '争吵停下以后，心里的委屈有时还在。重新开口前，可以想清楚自己需要的是道歉、修补还是一点距离。', '哪一个具体的改变，能让你安心结束这场争执？'],
+    '5 Kiếm': [
+      ['Thắng thua · Cái giá', 'Thắng một cuộc tranh cãi đôi khi lại đẩy hai người ra xa nhau hơn. Nghĩ xem sau khi cãi xong hai người sẽ cư xử thế nào để biết điều gì mới đáng giữ.', 'Ngay cả khi đối phương thừa nhận bạn đúng, vẫn còn vấn đề nào cả hai cần cùng giải quyết?'],
+      ['Hạ hỏa · Dư âm ấm ức', 'Cuộc cãi vã đã lắng nhưng nỗi tủi thân có thể vẫn còn đó. Trước khi mở lời lại, hãy nghĩ rõ mình cần một lời xin lỗi, sự sửa sai hay chút khoảng cách.', 'Thay đổi cụ thể nào sẽ giúp bạn yên lòng khép lại cuộc tranh cãi này?'],
     ],
-    宝剑六: [
-      ['过渡 · 远离纷扰', '从一段混乱中慢慢走开，记忆或许仍会同行。给自己一个稍微安稳些的环境，才有余力整理经历。', '离开原来的节奏后，你最想先恢复哪项日常习惯？'],
-      ['牵绊 · 旧事重现', '环境换了，熟悉的难题却又跟了过来。有一段未说完的话，或一份责任，可能还在牵动你。', '下一次改变环境前，你想先处理哪件遗留的事？'],
+    '6 Kiếm': [
+      ['Chuyển tiếp · Rời xa ồn ào', 'Chậm rãi rời khỏi một quãng rối ren, ký ức có thể vẫn đi cùng. Tự cho mình một môi trường bình ổn hơn một chút mới đủ sức sắp xếp lại trải nghiệm.', 'Sau khi rời khỏi nhịp cũ, thói quen thường ngày nào bạn muốn khôi phục đầu tiên?'],
+      ['Vướng bận · Chuyện cũ theo sau', 'Đổi môi trường rồi nhưng bài toán quen thuộc vẫn đi theo. Có thể một câu nói dở hoặc một trách nhiệm cũ vẫn đang níu giữ bạn.', 'Trước khi đổi môi trường lần nữa, bạn muốn giải quyết dứt điểm việc tồn đọng nào trước?'],
     ],
-    宝剑七: [
-      ['策略 · 保留', '有些计划需要独自斟酌，也有些决定会影响同行的人。选择说多少时，可以一并考虑彼此的约定。', '眼下的计划里，有谁需要提前知道哪部分变化？'],
-      ['坦白 · 修正', '为了绕开一次尴尬而留下的空白，可能要花更多力气才能维持。补齐一个细节，能让后续的沟通简单些。', '上一次你含糊带过的哪件事，现在愿意说清楚了？'],
+    '7 Kiếm': [
+      ['Chiến lược · Giữ kín', 'Có kế hoạch cần tự cân nhắc riêng, cũng có quyết định ảnh hưởng đến người đồng hành. Khi chọn nói ra bao nhiêu, hãy tính luôn cả thỏa thuận giữa hai bên.', 'Trong kế hoạch hiện tại, ai cần được biết trước phần thay đổi nào?'],
+      ['Thẳng thắn · Chỉnh sửa', 'Khoảng trống cố chừa ra để né một lần ngượng ngùng có khi lại tốn nhiều sức hơn để duy trì. Bổ sung một chi tiết còn thiếu sẽ giúp trao đổi về sau nhẹ nhàng hơn.', 'Chuyện nào lần trước bạn nói lướt qua mà giờ đã sẵn sàng nói cho rõ?'],
     ],
-    宝剑八: [
-      ['受限 · 固定想法', '困住你的条件里，可能既有现实限制，也有沿用已久的假设。把两者分开看，才容易找到能活动的空间。', '你认定行不通的那条路，最近一次亲自确认是什么时候？'],
-      ['松动 · 重获选择', '有一条曾经看起来牢固的限制，开始出现例外。借着这点余地做次小尝试，能让新的选择变得具体。', '哪件以前总要等人点头的事，现在你可以自己做主了？'],
+    '8 Kiếm': [
+      ['Bị bó buộc · Lối mòn suy nghĩ', 'Trong những điều đang trói chân bạn, có cả giới hạn thực tế lẫn giả định cũ rích. Tách hai thứ đó ra mới dễ thấy khoảng trống mình có thể xoay xở.', 'Con đường bạn tin chắc là không đi được, lần gần nhất bạn tự kiểm chứng là khi nào?'],
+      ['Nới lỏng · Lấy lại quyền chọn', 'Một giới hạn từng tưởng bất di bất dịch nay bắt đầu có ngoại lệ. Nhân chút dư địa ấy làm một phép thử nhỏ, lựa chọn mới sẽ hiện rõ hình hài.', 'Việc nào trước đây luôn phải chờ người khác gật đầu mà giờ bạn có thể tự quyết?'],
     ],
-    宝剑九: [
-      ['忧虑 · 反复思量', '夜深时，尚未发生的事情也可能在脑海里格外真实。把最难放下的担忧写出来，看看其中有多少已经确定。', '哪一个反复困扰你的猜想，明天可以向人求证？'],
-      ['倾诉 · 缓解', '把担忧讲给可信赖的人听，有机会分担独自反复揣摩的辛苦。你可以只说一点，也可以先请对方听一听。', '如果今晚能和一个人聊十分钟，你想从哪件事说起？'],
+    '9 Kiếm': [
+      ['Lo âu · Suy nghĩ quẩn quanh', 'Về đêm, những chuyện chưa xảy ra cũng trở nên sống động lạ thường trong đầu. Viết nỗi lo nặng nhất ra giấy để xem có bao nhiêu phần đã thực sự xảy ra.', 'Phỏng đoán nào cứ quấy rầy bạn mãi mà ngày mai có thể hỏi xác nhận trực tiếp?'],
+      ['Chia sẻ · Nhẹ lòng', 'Kể nỗi lo cho một người đáng tin nghe giúp san bớt sự mệt mỏi khi tự suy diễn một mình. Bạn có thể chỉ kể một phần hoặc chỉ nhờ họ ngồi nghe trước.', 'Nếu tối nay được trò chuyện với một người trong 10 phút, bạn muốn bắt đầu từ chuyện gì?'],
     ],
-    宝剑十: [
-      ['耗尽 · 终点', '一条路走到难以继续时，承认力气已经耗尽也需要勇气。给这段经历画一个句点，能为恢复留出地方。', '哪件已经尽力的事，你愿意暂时停止反复补救？'],
-      ['复原 · 重新站稳', '困难过后，能重新完成一件寻常的小事，就值得珍惜。给恢复留些时间，也给往后的安排留点弹性。', '哪件最近重新做得到的小事，让你感到踏实了一点？'],
+    '10 Kiếm': [
+      ['Cạn kiệt · Điểm dừng', 'Khi một con đường đã khó đi tiếp, thừa nhận mình đã cạn sức cũng cần dũng khí. Đặt dấu chấm hết cho chặng này sẽ chừa chỗ cho sự hồi phục.', 'Việc nào bạn đã cố hết sức và nay sẵn sàng tạm dừng việc cứ cố cứu vãn mãi?'],
+      ['Hồi phục · Đứng vững lại', 'Sau khó khăn, làm lại được một việc nhỏ bình thường thôi cũng rất đáng trân trọng. Hãy chừa thời gian hồi sức và để lịch sắp tới có thêm độ co giãn.', 'Việc nhỏ nào bạn vừa làm lại được gần đây khiến mình thấy vững tâm hơn chút?'],
     ],
-    宝剑侍从: [
-      ['求知 · 警觉', '一个新线索唤起了追问的兴趣。趁着好奇心还在，试着找到最初的说法，看看它经过了多少次转述。', '你最近听到的哪条消息，值得回到原文再读一遍？'],
-      ['猜测 · 口快', '只听到一部分消息，就容易顺手补全剩下的故事。转述之前多核对一句，可以少让别人承担误会。', '你正准备发出的消息里，哪句话还没有得到证实？'],
+    'Tiểu Đồng Kiếm': [
+      ['Tìm hiểu · Tỉnh táo', 'Một manh mối mới khơi dậy sự tò mò muốn truy tới cùng. Nhân lúc còn hứng thú, hãy tìm về nguồn gốc ban đầu xem thông tin đã qua bao nhiêu lần truyền miệng.', 'Tin tức nào bạn nghe gần đây đáng để quay về đọc lại bản gốc một lần?'],
+      ['Đoán mò · Nhanh miệng', 'Mới nghe một nửa câu chuyện rất dễ tiện tay tự điền nốt phần còn lại. Kiểm chứng thêm một câu trước khi kể lại sẽ tránh gây hiểu lầm cho người khác.', 'Trong tin nhắn bạn sắp gửi đi, câu nào thực ra vẫn chưa được kiểm chứng?'],
     ],
-    宝剑骑士: [
-      ['果断 · 直言', '一旦想清楚关键所在，你可能很愿意率先开口。直奔主题的同时，给对方留一句完整回答的时间。', '下次谈话一开始，你最想直接提出哪项诉求？'],
-      ['急进 · 尖锐', '急于把道理讲明白时，语气可能比本意更尖锐。慢一点说，也更容易听见对方真正担心的事。', '刚才那句脱口而出的话，换一种说法会是什么样？'],
+    'Kỵ Sĩ Kiếm': [
+      ['Quyết đoán · Nói thẳng', 'Khi đã nhìn rõ mấu chốt, bạn dễ muốn lên tiếng ngay lập tức. Đi thẳng vào trọng tâm nhưng nhớ chừa thời gian để đối phương trả lời trọn vẹn.', 'Mở đầu cuộc nói chuyện tới, yêu cầu nào bạn muốn đặt thẳng lên bàn nhất?'],
+      ['Nóng vội · Sắc cạnh', 'Lúc vội chứng minh lẽ phải, giọng điệu dễ sắc lạnh hơn ý định ban đầu. Nói chậm lại một nhịp cũng dễ nghe thấy điều đối phương thực sự lo ngại.', 'Câu vừa bật miệng nói ra lúc nãy, nếu đổi cách diễn đạt khác sẽ nghe thế nào?'],
     ],
-    宝剑皇后: [
-      ['明辨 · 界限', '你可以理解对方的处境，同时清楚说明自己能做到哪里。让事实和感受各有位置，话会更容易讲明白。', '面对下一次请求，你愿意答应到哪一步？'],
-      ['防备 · 严苛', '曾经吃过亏的人，往往更早看见风险。若判断来得太快，也可能错过这一次情形中不同的细节。', '对方最近做过哪件事，和你原先的印象有出入？'],
+    'Hoàng Hậu Kiếm': [
+      ['Sáng suốt · Ranh giới', 'Bạn hoàn toàn có thể hiểu hoàn cảnh của đối phương đồng thời nói rõ giới hạn mình làm được tới đâu. Tách bạch sự việc và cảm xúc sẽ giúp lời nói rõ ràng hơn.', 'Trước yêu cầu tiếp theo, bạn sẵn sàng đồng ý đến mức nào?'],
+      ['Phòng thủ · Khắt khe', 'Người từng chịu thiệt thường nhìn thấy rủi ro sớm hơn. Nhưng nếu kết luận quá nhanh, bạn cũng có thể bỏ lỡ chi tiết khác biệt trong tình huống lần này.', 'Đối phương gần đây có làm điều gì khác với ấn tượng ban đầu của bạn không?'],
     ],
-    宝剑国王: [
-      ['理性 · 准则', '面对互相矛盾的说法，一套说得清也经得起追问的标准，能帮助你作出更一致的判断。', '你会用哪两条可以核对的事实，向别人解释这次判断？'],
-      ['武断 · 话语权', '当一个人总能给出最有说服力的解释，其他人的经验容易被盖过去。判断的依据也需要经得起质疑。', '在这次讨论里，谁的不同意见还没机会讲完？'],
+    'Quốc Vương Kiếm': [
+      ['Lý trí · Chuẩn mực', 'Trước những lời kể trái ngược nhau, một bộ tiêu chuẩn rõ ràng và chịu được chất vấn sẽ giúp bạn đưa ra nhận định nhất quán hơn.', 'Bạn sẽ dùng hai dữ kiện kiểm chứng được nào để giải thích cho quyết định lần này?'],
+      ['Độc đoán · Quyền phát ngôn', 'Khi một người luôn đưa ra lập luận sắc bén nhất, trải nghiệm của người khác dễ bị lấn át. Cơ sở của phán đoán cũng cần chịu được sự phản biện.', 'Trong cuộc thảo luận này, ý kiến trái chiều của ai vẫn chưa có dịp nói hết?'],
     ],
   };
 }

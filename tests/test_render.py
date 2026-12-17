@@ -31,7 +31,7 @@ class RenderTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 render.render(receipt, out)
             result = self_draw.reveal("single", 123, "night", receipt["commitment"], [1])
-            result["cards"][0]["orientation"] = "逆位"
+            result["cards"][0]["orientation"] = "Ngược"
             draw.attach_card_images(result)
             render.render(result, out)
             with Image.open(out) as sheet:

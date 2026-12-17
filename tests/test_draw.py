@@ -18,15 +18,15 @@ SPEC.loader.exec_module(draw)
 
 class DrawTests(unittest.TestCase):
     def test_draw_contract(self):
-        a = draw.draw_cards("three", "事业", 123, "night")
-        self.assertEqual(a, draw.draw_cards("three", "事业", 123, "night"))
-        self.assertEqual([c["card"] for c in a["cards"]], ["女皇", "太阳", "星币七"])
+        a = draw.draw_cards("three", "Sự nghiệp", 123, "night")
+        self.assertEqual(a, draw.draw_cards("three", "Sự nghiệp", 123, "night"))
+        self.assertEqual([c["card"] for c in a["cards"]], ["Nữ Hoàng", "Mặt Trời", "7 Tiền"])
         h = draw.draw_cards("horseshoe", seed=7, time_factor="morning")
         cards = [c["card"] for c in h["cards"]]
         self.assertEqual(len(cards), 7)
         self.assertEqual(len(cards), len(set(cards)))
-        self.assertEqual(h["cards"][0]["position"], "远期过去")
-        self.assertEqual(h["cards"][-1]["position"], "结果")
+        self.assertEqual(h["cards"][0]["position"], "Quá khứ xa")
+        self.assertEqual(h["cards"][-1]["position"], "Kết quả")
 
     def test_all_hours_and_override(self):
         expected = ["night", "morning", "afternoon", "night"]
@@ -43,21 +43,21 @@ class DrawTests(unittest.TestCase):
         for spread in sorted(draw.SPREADS):
             for factor in sorted(draw.TIME):
                 for seed in (0, 7, 123, 2**64 - 1):
-                    old = draw.draw_cards(spread, "事业", seed, factor)
+                    old = draw.draw_cards(spread, "Sự nghiệp", seed, factor)
                     rows.append(old)
-                    explicit = draw.draw_cards(spread, "事业", seed, factor, mode="legacy")
+                    explicit = draw.draw_cards(spread, "Sự nghiệp", seed, factor, mode="legacy")
                     self.assertEqual(explicit.pop("mode"), "legacy")
                     self.assertEqual(explicit, old)
         digest = hashlib.sha256(json.dumps(rows, sort_keys=True).encode()).hexdigest()
-        self.assertEqual(digest, "bb6d2beac98883e8950a69db0af095a532d3281c8cc35e33f6da0f4d5929813f")
+        self.assertEqual(digest, "375704a17f3d7b5d4d85eafccaf5eb5c9d52be58a8fcc2bd74b60287a0f2d9fe")
 
     def test_all_modes_replay_and_no_replacement(self):
         for spread, (_, raw) in draw.SPREADS.items():
             for mode in draw.MODES:
                 for factor in draw.TIME:
-                    result = draw.draw_cards(spread, "问题", time_factor=factor, mode=mode)
+                    result = draw.draw_cards(spread, "Câu hỏi", time_factor=factor, mode=mode)
                     self.assertEqual(result["mode"], mode)
-                    self.assertEqual(result, draw.draw_cards(spread, "问题", result["seed"], factor, mode=mode))
+                    self.assertEqual(result, draw.draw_cards(spread, "Câu hỏi", result["seed"], factor, mode=mode))
                     cards = result["cards"]
                     self.assertEqual([c["position"] for c in cards], [p.split(",")[0] for p in raw.split("|")])
                     self.assertEqual(len({c["card"] for c in cards}), len(cards))
@@ -119,7 +119,7 @@ class DistributionTests(unittest.TestCase):
                 high += 2 * sum(c["is_major"] for c in cards) > n
                 for j, c in enumerate(cards):
                     major[j] += c["is_major"]
-                    up[j] += c["orientation"] == "正位"
+                    up[j] += c["orientation"] == "Xuôi"
             for j, slot in enumerate(slots):
                 with self.subTest(spread=spread, position=j + 1):
                     self.check_rate(major[j], trials, 22 / 78)

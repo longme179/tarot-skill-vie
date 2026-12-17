@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="vi">
   <head>
     <meta charset="utf-8" />
     <meta
@@ -9,11 +9,11 @@
     <meta name="theme-color" content="#c6d0cc" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/touch.png" />
-    <meta name="apple-mobile-web-app-title" content="塔罗手记" />
-    <title>塔罗手记 · Tarot Notes</title>
+    <meta name="apple-mobile-web-app-title" content="Nhật Ký Tarot" />
+    <title>Nhật Ký Tarot · Tarot Notes</title>
     <meta
       name="description"
-      content="在雾湖边洗牌，亲手翻开你的塔罗。78 张插画、六种牌阵，支持数字选牌、牌义手记、海报保存和 ChatGPT 解读。"
+      content="Xáo bài bên hồ sương và tự tay lật mở lá Tarot của bạn. 78 lá minh họa, 6 trải bài, hỗ trợ chọn số, xem nghĩa bài, lưu poster và gửi AI giải bài."
     />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link rel="preload" as="image" href="back.webp" />
@@ -91,18 +91,18 @@
       <div class="glint"></div>
     </div>
     <header>
-      <button class="brand" data-do="home" aria-label="塔罗手记首页">
-        <svg><use href="#moon" /></svg>塔罗手记<span>TAROT NOTES</span>
+      <button class="brand" data-do="home" aria-label="Trang chủ Nhật Ký Tarot">
+        <svg><use href="#moon" /></svg>Nhật Ký Tarot<span>TAROT NOTES</span>
       </button>
-      <nav aria-label="工具">
-        <button data-do="audio" aria-label="音效" aria-pressed="false">
-          <svg><use href="#wave" /></svg><span>声音</span><small>off</small>
+      <nav aria-label="Công cụ">
+        <button data-do="audio" aria-label="Âm thanh" aria-pressed="false">
+          <svg><use href="#wave" /></svg><span>Âm thanh</span><small>off</small>
         </button>
         <i></i>
-        <button data-do="history" aria-label="抽牌记录">
-          <svg><use href="#clock" /></svg><span>抽牌记录</span>
+        <button data-do="history" aria-label="Lịch sử rút bài">
+          <svg><use href="#clock" /></svg><span>Lịch sử</span>
         </button>
-        <button data-do="help" aria-label="使用帮助">
+        <button data-do="help" aria-label="Hướng dẫn">
           <svg><use href="#help" /></svg>
         </button>
       </nav>
@@ -113,17 +113,17 @@
     <main>
       <section id="home">
         <div class="intro">
-          <h1>心中所问，牌中所见</h1>
-          <p>静下心来，想一件你在意的事</p>
+          <h1>Điều lòng thắc mắc, hiện trên mặt bài</h1>
+          <p>Hãy tĩnh tâm lại và nghĩ về một điều bạn đang bận lòng</p>
           <label class="input"
             ><svg><use href="#pencil" /></svg
             ><input
               id="question"
               type="text"
               maxlength="180"
-              placeholder="写下你的问题（选填）"
+              placeholder="Viết câu hỏi của bạn (không bắt buộc)"
               autocomplete="off"
-              aria-label="写下你的问题（选填）"
+              aria-label="Viết câu hỏi của bạn (không bắt buộc)"
           /></label>
         </div>
         <div class="stage">
@@ -154,7 +154,7 @@
           <div class="water" aria-hidden="true">
             <i></i><i></i><i></i><i></i><i></i>
           </div>
-          <button class="fan" aria-label="选择牌阵" data-do="spreads">
+          <button class="fan" aria-label="Chọn trải bài" data-do="spreads">
             <img alt="" src="back.webp" /><img alt="" src="back.webp" /><img
               alt=""
               src="back.webp"
@@ -163,47 +163,47 @@
         </div>
         <div class="select">
           <div class="chooser">
-            <button data-do="prev" aria-label="上一个牌阵">
+            <button data-do="prev" aria-label="Trải bài trước">
               <svg><use href="#prev" /></svg></button
-            ><button data-do="spreads" id="spread">三牌阵</button
-            ><button data-do="next" aria-label="下一个牌阵">
+            ><button data-do="spreads" id="spread">Ba Lá</button
+            ><button data-do="next" aria-label="Trải bài tiếp theo">
               <svg><use href="#next" /></svg>
             </button>
           </div>
-          <p id="positions" aria-live="polite">过去　·　现在　·　未来</p>
+          <p id="positions" aria-live="polite">Quá khứ · Hiện tại · Tương lai</p>
         </div>
         <div class="home-actions">
           <button class="cta" data-do="prepare">
-            <svg><use href="#star" /></svg><span>开始洗牌</span
+            <svg><use href="#star" /></svg><span>Bắt đầu xáo bài</span
             ><svg><use href="#star" /></svg>
           </button>
-          <button class="link" data-do="auto">帮我代抽</button>
+          <button class="link" data-do="auto">Rút giúp tôi</button>
         </div>
       </section>
       <section id="choose" class="screen" hidden>
         <button class="back" data-do="home">
-          <svg><use href="#prev" /></svg>返回
+          <svg><use href="#prev" /></svg>Quay lại
         </button>
         <h1 id="select-title"></h1>
         <p id="step" aria-live="polite"></p>
         <div class="choice-row">
           <button data-do="manual" class="manual">
-            <svg><use href="#pencil" /></svg>输入数字
+            <svg><use href="#pencil" /></svg>Nhập số
           </button>
         </div>
         <div id="slots"></div>
         <div class="rule" aria-hidden="true">
           <svg><use href="#star" /></svg>
         </div>
-        <div id="numbers" aria-label="从 1 到 78 选牌"></div>
+        <div id="numbers" aria-label="Chọn bài từ 1 đến 78"></div>
         <div class="pick-footer">
-          <button class="cta" data-do="reveal" disabled>确认选牌</button
+          <button class="cta" data-do="reveal" disabled>Xác nhận chọn bài</button
           ><button data-do="proof" class="check"></button>
         </div>
       </section>
       <section id="result" class="screen" hidden>
         <button class="back" data-do="home">
-          <svg><use href="#prev" /></svg>首页
+          <svg><use href="#prev" /></svg>Trang chủ
         </button>
         <h1></h1>
         <p id="topic"></p>
@@ -215,25 +215,25 @@
         <div id="after" hidden>
           <div class="row">
             <button class="cta" data-do="prompt">
-              <svg><use href="#star" /></svg>交给 ChatGPT 解读
+              <svg><use href="#star" /></svg>Nhờ AI giải bài
             </button>
             <button class="outline" data-do="poster">
-              <svg><use href="#download" /></svg>保存牌阵
+              <svg><use href="#download" /></svg>Lưu ảnh bài
             </button>
-            <button class="outline" data-do="save">收藏到记录</button>
+            <button class="outline" data-do="save">Lưu vào lịch sử</button>
           </div>
           <div class="row muted">
-            <button data-do="link">复制牌阵链接</button>·<button data-do="proof">抽牌凭证</button>·<button data-do="reset">
-              再抽一次
+            <button data-do="link">Sao chép liên kết</button>·<button data-do="proof">Chứng thực rút bài</button>·<button data-do="reset">
+              Rút lại lần nữa
             </button>
           </div>
         </div>
-        <button id="flipall" data-do="flipall" class="cta">全部翻开</button>
+        <button id="flipall" data-do="flipall" class="cta">Lật tất cả</button>
       </section>
     </main>
     <dialog aria-labelledby="dialog-title">
       <div class="panel">
-        <button aria-label="关闭" data-do="close" class="close">
+        <button aria-label="Đóng" data-do="close" class="close">
           <svg><use href="#close" /></svg>
         </button>
         <h2 id="dialog-title"></h2>
@@ -244,6 +244,6 @@
       </div>
     </dialog>
     <div id="toast" role="status" aria-live="polite"></div>
-    <noscript>请启用 JavaScript 后再洗牌。</noscript>
+    <noscript>Vui lòng bật JavaScript để xáo bài.</noscript>
   </body>
 </html>

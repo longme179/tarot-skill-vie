@@ -1,7 +1,7 @@
 {
-  "name": "塔罗手记 · Tarot Notes",
-  "short_name": "塔罗手记",
-  "lang": "zh-CN",
+  "name": "Nhật Ký Tarot · Tarot Notes",
+  "short_name": "Nhật Ký Tarot",
+  "lang": "vi",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

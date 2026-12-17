@@ -1,3 +1,3 @@
-# 经典组合
+# Tổ hợp kinh điển
 
-死神+星星=结束后的疗愈；高塔+星星=崩塌后重建；死神+审判=方向重估；月亮+太阳=幻象被照亮；恶魔+力量=驯化阴影；女祭司+魔术师=直觉与行动校时；隐士+恋人=独处影响连接；皇帝+命运之轮=控制被变化测试；正义+命运之轮=选择遇到时机回响；高塔+宝剑十=旧结构彻底结束。
+Thần Chết + Ngôi Sao = chữa lành sau khi kết thúc; Tòa Tháp + Ngôi Sao = tái thiết sau đổ vỡ; Thần Chết + Phán Xét = đánh giá lại phương hướng; Mặt Trăng + Mặt Trời = ảo ảnh được soi sáng; Ác Quỷ + Sức Mạnh = thuần hóa bóng tối; Nữ Tư Tế + Pháp Sư = đồng bộ trực giác và hành động; Ẩn Sĩ + Tình Nhân = sự cô độc ảnh hưởng đến kết nối; Hoàng Đế + Bánh Xe Số Phận = sự kiểm soát bị thử thách bởi biến cố; Công Lý + Bánh Xe Số Phận = lựa chọn gặp hồi đáp của thời điểm; Tòa Tháp + 10 Kiếm = cấu trúc cũ chấm dứt hoàn toàn.

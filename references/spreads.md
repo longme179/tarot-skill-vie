@@ -1,3 +1,3 @@
-# 牌阵
+# Các trải bài
 
-`single` 当前指引。`three` 过去/现在/未来，可改读你/对方/关系或情况/行动/结果。`diamond` 核心/根源/阻力/潜力/建议。`moon` 新月意图、上弦行动、满月觉察、下弦释放。`horseshoe` 远期过去/近期过去/当前/近期未来/外部影响/建议/结果。`celtic` 核心/交叉/意识目标/根基过去/近期过去/近期未来/自我/环境/希望与恐惧/结果。
+`single` Chỉ dẫn hiện tại. `three` Quá khứ / Hiện tại / Tương lai (có thể đọc theo Bạn / Đối phương / Mối quan hệ hoặc Tình huống / Hành động / Kết quả). `diamond` Cốt lõi / Gốc rễ / Trở lực / Tiềm năng / Lời khuyên. `moon` Trăng non (ý định) / Thượng huyền (hành động) / Trăng tròn (nhận thức) / Hạ huyền (buông bỏ). `horseshoe` Quá khứ xa / Quá khứ gần / Hiện tại / Tương lai gần / Tác động ngoài / Lời khuyên / Kết quả. `celtic` Cốt lõi / Giao cắt / Mục tiêu ý thức / Nền tảng quá khứ / Quá khứ gần / Tương lai gần / Bản thân / Môi trường / Hy vọng & Nỗi sợ / Kết quả.

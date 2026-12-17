@@ -59,7 +59,7 @@ for (const local of [true, false]) {
     }
     if (!local) {
       globalThis.fetch = offline;
-      await assert.rejects(reveal(a, picks), /重试/);
+      await assert.rejects(reveal(a, picks), /thử lại/);
       globalThis.fetch = api;
     }
   }
@@ -69,16 +69,16 @@ const { cards } = JSON.parse(
 );
 assert.equal(cards.length, 78);
 for (const { engine_key } of cards) {
-  const pair = ["正位", "逆位"].map((o) => meaning(engine_key, o));
+  const pair = ["Xuôi", "Ngược"].map((o) => meaning(engine_key, o));
   for (const entry of pair) {
-    assert.notEqual(entry.keywords, "自由联想");
+    assert.notEqual(entry.keywords, "Liên tưởng tự do");
     assert(entry.text && entry.question);
   }
   assert.notEqual(pair[0].text, pair[1].text);
 }
 for (const r of tests) {
-  const prompt = readingPrompt(r, "测试问题");
-  assert(prompt.includes("测试问题"));
+  const prompt = readingPrompt(r, "Câu hỏi thử nghiệm");
+  assert(prompt.includes("Câu hỏi thử nghiệm"));
   for (const c of r.cards)
     assert(prompt.includes(c.card + "（" + c.orientation + "）"));
 }

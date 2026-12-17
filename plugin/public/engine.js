@@ -61,413 +61,413 @@ function pythonRandom(seed) {
   };
 }
 const CARDS = [
-  "愚者",
-  "魔术师",
-  "女祭司",
-  "女皇",
-  "皇帝",
-  "教皇",
-  "恋人",
-  "战车",
-  "力量",
-  "隐士",
-  "命运之轮",
-  "正义",
-  "倒吊人",
-  "死神",
-  "节制",
-  "恶魔",
-  "高塔",
-  "星星",
-  "月亮",
-  "太阳",
-  "审判",
-  "世界",
-  "权杖Ace",
-  "权杖二",
-  "权杖三",
-  "权杖四",
-  "权杖五",
-  "权杖六",
-  "权杖七",
-  "权杖八",
-  "权杖九",
-  "权杖十",
-  "权杖侍从",
-  "权杖骑士",
-  "权杖皇后",
-  "权杖国王",
-  "圣杯Ace",
-  "圣杯二",
-  "圣杯三",
-  "圣杯四",
-  "圣杯五",
-  "圣杯六",
-  "圣杯七",
-  "圣杯八",
-  "圣杯九",
-  "圣杯十",
-  "圣杯侍从",
-  "圣杯骑士",
-  "圣杯皇后",
-  "圣杯国王",
-  "宝剑Ace",
-  "宝剑二",
-  "宝剑三",
-  "宝剑四",
-  "宝剑五",
-  "宝剑六",
-  "宝剑七",
-  "宝剑八",
-  "宝剑九",
-  "宝剑十",
-  "宝剑侍从",
-  "宝剑骑士",
-  "宝剑皇后",
-  "宝剑国王",
-  "星币Ace",
-  "星币二",
-  "星币三",
-  "星币四",
-  "星币五",
-  "星币六",
-  "星币七",
-  "星币八",
-  "星币九",
-  "星币十",
-  "星币侍从",
-  "星币骑士",
-  "星币皇后",
-  "星币国王",
+  "Kẻ Khờ",
+  "Pháp Sư",
+  "Nữ Tư Tế",
+  "Nữ Hoàng",
+  "Hoàng Đế",
+  "Giáo Hoàng",
+  "Tình Nhân",
+  "Chiến Xa",
+  "Sức Mạnh",
+  "Ẩn Sĩ",
+  "Bánh Xe Số Phận",
+  "Công Lý",
+  "Người Treo Ngược",
+  "Thần Chết",
+  "Tiết Độ",
+  "Ác Quỷ",
+  "Tòa Tháp",
+  "Ngôi Sao",
+  "Mặt Trăng",
+  "Mặt Trời",
+  "Phán Xét",
+  "Thế Giới",
+  "Át Gậy",
+  "2 Gậy",
+  "3 Gậy",
+  "4 Gậy",
+  "5 Gậy",
+  "6 Gậy",
+  "7 Gậy",
+  "8 Gậy",
+  "9 Gậy",
+  "10 Gậy",
+  "Tiểu Đồng Gậy",
+  "Kỵ Sĩ Gậy",
+  "Hoàng Hậu Gậy",
+  "Quốc Vương Gậy",
+  "Át Cốc",
+  "2 Cốc",
+  "3 Cốc",
+  "4 Cốc",
+  "5 Cốc",
+  "6 Cốc",
+  "7 Cốc",
+  "8 Cốc",
+  "9 Cốc",
+  "10 Cốc",
+  "Tiểu Đồng Cốc",
+  "Kỵ Sĩ Cốc",
+  "Hoàng Hậu Cốc",
+  "Quốc Vương Cốc",
+  "Át Kiếm",
+  "2 Kiếm",
+  "3 Kiếm",
+  "4 Kiếm",
+  "5 Kiếm",
+  "6 Kiếm",
+  "7 Kiếm",
+  "8 Kiếm",
+  "9 Kiếm",
+  "10 Kiếm",
+  "Tiểu Đồng Kiếm",
+  "Kỵ Sĩ Kiếm",
+  "Hoàng Hậu Kiếm",
+  "Quốc Vương Kiếm",
+  "Át Tiền",
+  "2 Tiền",
+  "3 Tiền",
+  "4 Tiền",
+  "5 Tiền",
+  "6 Tiền",
+  "7 Tiền",
+  "8 Tiền",
+  "9 Tiền",
+  "10 Tiền",
+  "Tiểu Đồng Tiền",
+  "Kỵ Sĩ Tiền",
+  "Hoàng Hậu Tiền",
+  "Quốc Vương Tiền",
 ];
 
 const SPREADS = {
-  single: ["单张牌", "当前指引,1,0"],
-  three: ["三牌阵", "过去,0,0|现在,1,0|未来,0,1"],
-  diamond: ["五牌阵", "核心,1,0|根源,0,0|阻力,0,0|潜力,0,0|建议,1,1"],
-  moon: ["月亮牌阵", "新月,1,0|上弦,0,0|满月,1,0|下弦,0,0"],
+  single: ["Một Lá", "Chỉ dẫn hiện tại,1,0"],
+  three: ["Ba Lá", "Quá khứ,0,0|Hiện tại,1,0|Tương lai,0,1"],
+  diamond: ["Năm Lá", "Cốt lõi,1,0|Gốc rễ,0,0|Trở lực,0,0|Tiềm năng,0,0|Lời khuyên,1,1"],
+  moon: ["Trăng Khuyết", "Trăng non,1,0|Thượng huyền,0,0|Trăng tròn,1,0|Hạ huyền,0,0"],
   horseshoe: [
-    "马蹄形",
-    "远期过去,0,0|近期过去,0,0|当前,1,0|近期未来,0,0|外部影响,1,0|建议,0,1|结果,1,1",
+    "Móng Ngựa",
+    "Quá khứ xa,0,0|Quá khứ gần,0,0|Hiện tại,1,0|Tương lai gần,0,0|Tác động ngoài,1,0|Lời khuyên,0,1|Kết quả,1,1",
   ],
   celtic: [
-    "凯尔特十字",
-    "核心,1,0|交叉,0,0|意识目标,0,0|根基过去,0,0|近期过去,1,0|近期未来,0,0|自我,0,0|环境,0,0|希望与恐惧,0,0|结果,1,1",
+    "Celtic Cross",
+    "Cốt lõi,1,0|Giao cắt,0,0|Mục tiêu ý thức,0,0|Nền tảng quá khứ,0,0|Quá khứ gần,1,0|Tương lai gần,0,0|Bản thân,0,0|Môi trường,0,0|Hy vọng & Nỗi sợ,0,0|Kết quả,1,1",
   ],
 };
 
 const ART = {
-  愚者: [
+  "Kẻ Khờ": [
     "major-00.jpg",
-    "白衣人站在云海上方的崖边，肩上的木棍挑着一个红布包，脚边的白狗仰起了头。",
+    "Người mặc áo trắng đứng bên mép vực trên biển mây, vai vác gậy gỗ treo tay nải vải đỏ, chú chó trắng dưới chân ngước đầu nhìn lên.",
   ],
-  魔术师: [
+  "Pháp Sư": [
     "major-01.jpg",
-    "白衣人一手指天，一手指向石台上的五角星圆盘，头顶悬着一道横放的八字形光带。",
+    "Người mặc áo trắng một tay chỉ lên trời, một tay chỉ xuống chiếc đĩa ngôi sao năm cánh trên bàn đá, trên đầu lơ lửng dải sáng hình số tám nằm ngang.",
   ],
-  女祭司: [
+  "Nữ Tư Tế": [
     "major-02.jpg",
-    "黑白两根石柱之间，披着薄纱的人双手扶着膝上的卷轴，脚边立着一弯亮白的新月。",
+    "Giữa hai cột đá đen trắng, người khoác khăn voan mỏng đặt hai tay giữ cuộn giấy trên đầu gối, dưới chân là vầng trăng non trắng sáng.",
   ],
-  女皇: [
+  "Nữ Hoàng": [
     "major-03.jpg",
-    "坐在石座上的人怀抱金色麦穗，长长的白纱沿台阶垂落，身旁的河流蜿蜒伸向远山。",
+    "Người ngồi trên ngai đá ôm bó lúa mạch vàng, dải voan trắng dài buông xuống theo bậc thềm, dòng sông bên cạnh uốn lượn về phía núi xa.",
   ],
-  皇帝: [
+  "Hoàng Đế": [
     "major-04.jpg",
-    "红色披风从石座两侧铺到台阶上，椅背上雕着两个朝向相反的羊头。",
+    "Chiếc áo choàng đỏ phủ từ hai bên ngai đá trải xuống bậc thềm, lưng ghế chạm khắc hai đầu cừu quay về hai hướng ngược nhau.",
   ],
-  教皇: [
+  "Giáo Hoàng": [
     "major-05.jpg",
-    "白袍人手握长杖坐在两根石柱之间，台阶下跪着两个人，中间交叠着一红一白两把钥匙。",
+    "Người mặc áo choàng trắng cầm quyền trượng ngồi giữa hai cột đá, hai người quỳ dưới bậc thềm, ở giữa đặt chéo hai chiếc chìa khóa một đỏ một trắng.",
   ],
-  恋人: [
+  "Tình Nhân": [
     "major-06.jpg",
-    "一黑一白两个人影隔着崖间的窄缝相向而立，左侧开满红花的枝条伸到两人上方。",
+    "Hai bóng người một đen một trắng đứng đối diện nhau qua khe nứt hẹp giữa vách đá, cành cây nở đầy hoa đỏ từ bên trái vươn qua phía trên họ.",
   ],
-  战车: [
+  "Chiến Xa": [
     "major-07.jpg",
-    "车前一黑一白两只狮身兽并排踏出水花，车上人肩头的蓝布向画面右侧飘起。",
+    "Phía trước cỗ xe, hai con nhân sư một đen một trắng sóng vai đạp tung bọt nước, dải vải xanh trên vai người lái xe bay về phía phải bức tranh.",
   ],
-  力量: [
+  "Sức Mạnh": [
     "major-08.jpg",
-    "白狮伏在草丛里，闭着眼仰起头，白袍人一手托着它的下巴，一手轻覆在鼻梁上。",
+    "Con sư tử trắng nằm rạp trong bụi cỏ, nhắm mắt ngẩng đầu; người mặc áo choàng trắng một tay nâng cằm nó, một tay đặt nhẹ lên sống mũi.",
   ],
-  隐士: [
+  "Ẩn Sĩ": [
     "major-09.jpg",
-    "拄着木杖的人站在崖边，把一盏印着六角星的灯伸向云海，暖光映亮了袖口。",
+    "Người chống gậy gỗ đứng bên mép vực, giơ chiếc đèn in ngôi sao sáu cánh hướng về biển mây, ánh sáng ấm áp hắt lên ống tay áo.",
   ],
-  命运之轮: [
+  "Bánh Xe Số Phận": [
     "major-10.jpg",
-    "一尊人面狮身像伏在巨轮顶端，轮下一条白蛇从云雾里探出头，蛇身弯成弧线。",
+    "Một bức tượng nhân sư nằm trên đỉnh bánh xe khổng lồ, phía dưới một con rắn trắng trồi đầu ra từ làn mây, thân uốn thành hình vòng cung.",
   ],
-  正义: [
+  "Công Lý": [
     "major-11.jpg",
-    "披着红布的人一手竖起长剑，另一手提着天平，两只空托盘悬在同一高度。",
+    "Người khoác vải đỏ một tay dựng thẳng thanh kiếm dài, tay kia xách chiếc cân với hai đĩa cân trống treo ngang bằng nhau.",
   ],
-  倒吊人: [
+  "Người Treo Ngược": [
     "major-12.jpg",
-    "白衣人的一只脚踝被绳索系在横梁上，另一条腿屈起，倒垂的头后正好有一圈金光。",
+    "Người mặc áo trắng bị buộc một cổ chân vào thanh ngang bằng dây thừng, chân kia co lại, ngay phía sau đầu treo ngược là một quầng sáng vàng.",
   ],
-  死神: [
+  "Thần Chết": [
     "major-13.jpg",
-    "白马上的人举着一面印有白玫瑰的黑旗，前景的岩石上搁着一顶王冠，旁边散落着白色花瓣。",
+    "Người cưỡi ngựa trắng giơ cao lá cờ đen in bông hồng trắng, trên tảng đá tiền cảnh đặt một chiếc vương miện, xung quanh vương vãi cánh hoa trắng.",
   ],
-  节制: [
+  "Tiết Độ": [
     "major-14.jpg",
-    "长着白翼的人一脚踩着岩石，一脚踏进水中，壶口倾出一线金光，落入另一只手托着的碗里。",
+    "Người có đôi cánh trắng một chân đặt trên đá, một chân nhúng xuống nước, từ miệng bình rót ra một dòng ánh sáng vàng chảy vào chiếc bát trên tay kia.",
   ],
-  恶魔: [
+  "Ác Quỷ": [
     "major-15.jpg",
-    "头生双角的黑袍人摊开双手，垂下的铁链连着两个跪地者的颈环，中段松松地垂到地面。",
+    "Người mặc áo choàng đen mọc hai sừng dang rộng hai tay, dây xích rủ xuống nối cổ hai người đang quỳ, đoạn giữa buông chùng chạm đất.",
   ],
-  高塔: [
+  "Tòa Tháp": [
     "major-16.jpg",
-    "一道闪电劈中海上的石塔，圆形塔顶在火光里向右翻飞，两个白色人影从塔身两侧坠落。",
+    "Một tia sét đánh trúng tháp đá giữa biển, chóp tháp tròn văng sang phải trong ánh lửa, hai bóng người mặc đồ trắng rơi xuống từ hai bên thân tháp.",
   ],
-  星星: [
+  "Ngôi Sao": [
     "major-17.jpg",
-    "星光下的人倾斜手里的两只陶罐，一股水在湖面激起涟漪，另一股沿着岸边的青苔流下。",
+    "Dưới ánh sao, người ngồi nghiêng hai chiếc bình gốm trên tay: một dòng nước tạo gợn sóng trên mặt hồ, dòng kia chảy dọc theo lớp rêu xanh bên bờ.",
   ],
-  月亮: [
+  "Mặt Trăng": [
     "major-18.jpg",
-    "两道石壁之间悬着一轮满月，下方的白袍人背向观者，手边的红灯笼在雾里发亮。",
+    "Vầng trăng tròn treo giữa hai vách đá, phía dưới người mặc áo choàng trắng quay lưng về phía người xem, chiếc đèn lồng đỏ bên tay tỏa sáng trong sương.",
   ],
-  太阳: [
+  "Mặt Trời": [
     "major-19.jpg",
-    "白马在向日葵丛中抬起前蹄，马背上的人仰头张开双臂，手里的长红旗向左飘展。",
+    "Con ngựa trắng nhấc chân trước giữa bụi hoa hướng dương, người trên lưng ngựa ngẩng đầu dang rộng hai tay, lá cờ đỏ dài trên tay bay sang trái.",
   ],
-  审判: [
+  "Phán Xét": [
     "major-20.jpg",
-    "空中的白衣人吹着系有红布的号角，水面上五个人从各自的石框里探出身子，仰头朝天。",
+    "Người mặc áo trắng trên không thổi chiếc kèn buộc vải đỏ, trên mặt nước năm người nhô mình ra khỏi khung đá riêng của mình, ngẩng mặt lên trời.",
   ],
-  世界: [
+  "Thế Giới": [
     "major-21.jpg",
-    "点缀着白花和红果的椭圆藤环里，一个人悬空张开双臂，两手各握一根竖直的细杖。",
+    "Trong vòng dây leo hình bầu dục điểm hoa trắng và quả đỏ, một người lơ lửng dang rộng hai tay, mỗi tay cầm một cây gậy mảnh dựng thẳng.",
   ],
-  权杖Ace: [
+  "Át Gậy": [
     "wands-01.jpg",
-    "一根木枝从发亮的云层中直直伸出，顶端的红芽映在一轮淡橙色的圆日里。",
+    "Một cành gỗ vươn thẳng ra từ tầng mây sáng, chồi đỏ trên ngọn nổi bật trên nền vầng mặt trời tròn màu cam nhạt.",
   ],
-  权杖二: [
+  "2 Gậy": [
     "wands-02.jpg",
-    "白袍人站在两根系着红绸的木杖之间，掌心托着一颗绘有陆地轮廓的球。",
+    "Người mặc áo choàng trắng đứng giữa hai cây gậy gỗ buộc lụa đỏ, lòng bàn tay nâng một quả cầu vẽ đường viền các lục địa.",
   ],
-  权杖三: [
+  "3 Gậy": [
     "wands-03.jpg",
-    "白袍人立在崖边，手握三根木杖中最高的一根，远处水面上散着几艘红帆船。",
+    "Người mặc áo choàng trắng đứng bên mép vực, tay nắm cây gậy cao nhất trong ba cây gậy gỗ, ngoài mặt nước xa xăm rải rác vài chiếc thuyền buồm đỏ.",
   ],
-  权杖四: [
+  "4 Gậy": [
     "wands-04.jpg",
-    "白花和红果串成的两道花链一前一后垂在木杖间，两个白衣人各自高举一只手。",
+    "Hai dây hoa trắng và quả đỏ giăng trước sau giữa những cây gậy gỗ, hai người mặc đồ trắng mỗi người giơ cao một cánh tay.",
   ],
-  权杖五: [
+  "5 Gậy": [
     "wands-05.jpg",
-    "五个白衣人从不同方向探身伸出木杖，杖身在画面中央交错成网。",
+    "Năm người mặc đồ trắng từ các hướng khác nhau rướn người đưa gậy gỗ ra, thân gậy đan chéo thành mạng lưới ở giữa bức tranh.",
   ],
-  权杖六: [
+  "6 Gậy": [
     "wands-06.jpg",
-    "白马抬起一只前蹄，骑马人高举的木杖顶端系着一圈绿叶和两条飘向身后的红带。",
+    "Con ngựa trắng nhấc một chân trước, trên đỉnh cây gậy người cưỡi giơ cao buộc một vòng lá xanh và hai dải ruy băng đỏ bay về phía sau.",
   ],
-  权杖七: [
+  "7 Gậy": [
     "wands-07.jpg",
-    "白袍人站在高处，双手斜握一根系着红带的长杖，下方六根木杖从雾里斜指向上。",
+    "Người mặc áo choàng trắng đứng trên cao, hai tay cầm chéo cây gậy dài buộc dải đỏ, phía dưới sáu cây gậy gỗ từ trong sương chĩa xiên lên.",
   ],
-  权杖八: [
+  "8 Gậy": [
     "wands-08.jpg",
-    "八根开着小红花的枝条在河谷上空平行斜指右下方，尾端的红纱向左飘开。",
+    "Tám cành cây nở hoa đỏ nhỏ bay song song chéo xuống phía dưới bên phải trên thung lũng sông, dải voan đỏ ở đuôi cành bay về bên trái.",
   ],
-  权杖九: [
+  "9 Gậy": [
     "wands-09.jpg",
-    "白袍人双手扶着木杖，上臂的布条染着一抹红，身旁八根木杖等距排开。",
+    "Người mặc áo choàng trắng hai tay vịn gậy gỗ, dải băng trên cánh tay nhuốm một vệt đỏ, bên cạnh có tám cây gậy xếp cách đều nhau.",
   ],
-  权杖十: [
+  "10 Gậy": [
     "wands-10.jpg",
-    "白袍人弯腰背着两捆用红绳扎紧的木杖，远处一条窄路蜿蜒通向雾中的城门。",
+    "Người mặc áo choàng trắng khom lưng vác hai bó gậy gỗ buộc chặt bằng dây đỏ, phía xa con đường hẹp uốn lượn dẫn về cổng thành trong sương.",
   ],
-  权杖侍从: [
+  "Tiểu Đồng Gậy": [
     "wands-11.jpg",
-    "挎着布包的白衣人仰起脸，手里细枝顶端的几片橙色嫩叶正对着淡淡的日光。",
+    "Người mặc áo trắng đeo túi vải ngẩng mặt lên, vài chiếc lá non màu cam trên ngọn cành nhỏ trong tay hướng về ánh nắng nhạt.",
   ],
-  权杖骑士: [
+  "Kỵ Sĩ Gậy": [
     "wands-12.jpg",
-    "白马向右腾跃，两只前蹄悬在空中，骑马人的红披风向左铺展开来。",
+    "Con ngựa trắng chồm nhảy sang phải với hai chân trước lơ lửng trên không, áo choàng đỏ của người cưỡi tung rộng về phía bên trái.",
   ],
-  权杖皇后: [
+  "Hoàng Hậu Gậy": [
     "wands-13.jpg",
-    "白衣人端坐在石座上，手中的向日葵开在肩头，一只黑猫蹲在脚边仰着头。",
+    "Người mặc áo trắng ngồi ngay ngắn trên ngai đá, bông hướng dương trên tay nở ngang vai, một con mèo đen ngồi dưới chân ngước đầu lên.",
   ],
-  权杖国王: [
+  "Quốc Vương Gậy": [
     "wands-14.jpg",
-    "白狮卧在石座右侧，另一侧的小蜥蜴在长着红叶的木杖旁抬起了头。",
+    "Con sư tử trắng nằm bên phải ngai đá, ở phía bên kia một con thằn lằn nhỏ ngẩng đầu cạnh cây gậy gỗ mọc lá đỏ.",
   ],
-  圣杯Ace: [
+  "Át Cốc": [
     "cups-01.jpg",
-    "白鸽在石杯上方展开双翼，五股清水从杯沿落下，在水面漾开一圈圈涟漪。",
+    "Chim bồ câu trắng dang đôi cánh phía trên chiếc cốc đá, năm dòng nước trong tràn từ miệng cốc rơi xuống làm mặt nước gợn từng vòng sóng.",
   ],
-  圣杯二: [
+  "2 Cốc": [
     "cups-02.jpg",
-    "两个披着浅色长袍的人隔水相对，手中托起的两只银色杯子之间留着一道窄缝。",
+    "Hai người khoác áo choàng sáng màu đứng đối diện qua mặt nước, giữa hai chiếc cốc bạc họ nâng trên tay còn một khe hở hẹp.",
   ],
-  圣杯三: [
+  "3 Cốc": [
     "cups-03.jpg",
-    "三个白袍人朝淡粉色的光轮高高举杯，脚边的白花丛里垂着紫葡萄。",
+    "Ba người mặc áo choàng trắng nâng cao cốc hướng về vầng sáng hồng nhạt, trong bụi hoa trắng dưới chân rủ xuống những chùm nho tím.",
   ],
-  圣杯四: [
+  "4 Cốc": [
     "cups-04.jpg",
-    "树下的人托腮坐在三只杯子后方，一只手从右侧雾中伸出，托着第四只杯子。",
+    "Người ngồi chống cằm dưới gốc cây phía sau ba chiếc cốc, một bàn tay vươn ra từ làn sương bên phải nâng chiếc cốc thứ tư.",
   ],
-  圣杯五: [
+  "5 Cốc": [
     "cups-05.jpg",
-    "披深灰斗篷的人低头面向岸边倒着的三只杯子，身后还有两只直立在草坡上。",
+    "Người khoác áo choàng xám đậm cúi đầu nhìn ba chiếc cốc đổ bên bờ nước, sau lưng vẫn còn hai chiếc cốc dựng đứng trên triền cỏ.",
   ],
-  圣杯六: [
+  "6 Cốc": [
     "cups-06.jpg",
-    "圆形门洞前，站着的人递出一只盛着白花的杯子，跪坐的人伸手去接。",
+    "Trước khung cửa vòm tròn, người đứng chìa ra một chiếc cốc đầy hoa trắng, người quỳ ngồi phía trước đưa tay đón nhận.",
   ],
-  圣杯七: [
+  "7 Cốc": [
     "cups-07.jpg",
-    "七只杯子悬在云层间，中间一排的两只杯子里，一边探出白龙，一边耸立着城堡。",
+    "Bảy chiếc cốc lơ lửng giữa tầng mây; ở hàng giữa, một chiếc cốc có rồng trắng chui ra, chiếc bên cạnh sừng sững một tòa lâu đài.",
   ],
-  圣杯八: [
+  "8 Cốc": [
     "cups-08.jpg",
-    "八只杯子在浅水里排成两行，白袍人背对杯子，肩挑红色包袱拄杖前行。",
+    "Tám chiếc cốc xếp thành hai hàng dưới làn nước nông, người mặc áo choàng trắng quay lưng lại, vai vác tay nải đỏ chống gậy bước đi.",
   ],
-  圣杯九: [
+  "9 Cốc": [
     "cups-09.jpg",
-    "白袍人仰面靠坐，双手垂在扶手外侧，身后九只杯子沿弧形墙顶依次排开。",
+    "Người mặc áo choàng trắng ngả lưng ngồi thư thái, hai tay buông ngoài tay vịn, phía sau chín chiếc cốc xếp lần lượt dọc bờ tường cong.",
   ],
-  圣杯十: [
+  "10 Cốc": [
     "cups-10.jpg",
-    "十只银色杯子在空中排成拱形，岸边四人面向湖水，其中一人高高举起双臂。",
+    "Mười chiếc cốc bạc xếp thành hình vòng cung trên không, bốn người bên bờ hướng ra mặt hồ, trong đó một người giơ cao hai cánh tay.",
   ],
-  圣杯侍从: [
+  "Tiểu Đồng Cốc": [
     "cups-11.jpg",
-    "一条小鱼带着水珠跃出杯口，端杯的人俯身向前，另一只手抬到嘴边。",
+    "Một chú cá nhỏ cùng những giọt nước nhảy vọt khỏi miệng cốc, người cầm cốc cúi người về phía trước, tay kia đưa lên gần miệng.",
   ],
-  圣杯骑士: [
+  "Kỵ Sĩ Cốc": [
     "cups-12.jpg",
-    "白马抬起前蹄踏过浅水，马背上的人摊开手掌，掌心端端正正托着一只杯子。",
+    "Con ngựa trắng nhấc chân trước lội qua nước nông, người trên lưng ngựa xòe bàn tay nâng ngay ngắn một chiếc cốc trong lòng bàn tay.",
   ],
-  圣杯皇后: [
+  "Hoàng Hậu Cốc": [
     "cups-13.jpg",
-    "戴冠的人低头捧着带盖的杯子，杯身和石椅侧面都刻着扇贝纹。",
+    "Người đội vương miện cúi đầu nâng niu chiếc cốc có nắp đậy, thân cốc và cạnh ghế đá đều chạm khắc hoa văn vỏ sò.",
   ],
-  圣杯国王: [
+  "Quốc Vương Cốc": [
     "cups-14.jpg",
-    "白浪拍打着石座的底部，端坐的人一手举杯，另一手握着顶端形似花苞的长杖。",
+    "Sóng trắng vỗ vào chân ngai đá, người ngồi ngay ngắn một tay nâng cốc, tay kia cầm quyền trượng có phần đỉnh hình nụ hoa.",
   ],
-  宝剑Ace: [
+  "Át Kiếm": [
     "swords-01.jpg",
-    "一顶银冠悬在云间的剑尖上方，冠沿右侧垂下一根挂着青果的枝条。",
+    "Một chiếc vương miện bạc lơ lửng trên mũi kiếm giữa tầng mây, từ vành miện bên phải rủ xuống một cành cây mang trái xanh.",
   ],
-  宝剑二: [
+  "2 Kiếm": [
     "swords-02.jpg",
-    "白衣人蒙眼坐在水边，双臂交叠在胸前，两把剑向两侧分开，右上方悬着一弯月。",
+    "Người mặc áo trắng bịt mắt ngồi bên bờ nước, hai tay bắt chéo trước ngực giữ hai thanh kiếm tách sang hai bên, góc trên bên phải có vầng trăng khuyết.",
   ],
-  宝剑三: [
+  "3 Kiếm": [
     "swords-03.jpg",
-    "灰蓝色的雨幕里，一颗红心悬在远山上方，几道裂纹从红心中央向两边分岔。",
+    "Trong màn mưa xám xanh, một trái tim đỏ treo lơ lửng trên dãy núi xa, vài vết nứt từ tâm trái tim rẽ nhánh sang hai bên.",
   ],
-  宝剑四: [
+  "4 Kiếm": [
     "swords-04.jpg",
-    "白衣人双手交叠仰卧在石台上，三把剑悬在上方，另一把横在石台侧面。",
+    "Người mặc áo trắng chắp tay nằm ngửa trên phiến đá, ba thanh kiếm treo lơ lửng phía trên, thanh còn lại đặt ngang bên cạnh phiến đá.",
   ],
-  宝剑五: [
+  "5 Kiếm": [
     "swords-05.jpg",
-    "近处的白衣人俯身伸手，左后方两个人背对画面走向浓雾，脚下映着淡淡的倒影。",
+    "Người mặc áo trắng ở gần cúi người vươn tay, phía sau bên trái hai người quay lưng bước vào màn sương dày, dưới chân in bóng mờ nhạt.",
   ],
-  宝剑六: [
+  "6 Kiếm": [
     "swords-06.jpg",
-    "小船上一人站着划桨，一人低头坐着，船头六把剑的倒影随水波起伏。",
+    "Trên con thuyền nhỏ, một người đứng chèo lái, một người ngồi cúi đầu, bóng sáu thanh kiếm nơi mũi thuyền chao đảo theo sóng nước.",
   ],
-  宝剑七: [
+  "7 Kiếm": [
     "swords-07.jpg",
-    "白衣人赤脚向左迈步，衣摆向右飘起，身后的帐篷前有一缕烟从火堆里升起。",
+    "Người mặc áo trắng đi chân trần bước sang trái, vạt áo bay sang phải, trước lều vải phía sau có một làn khói bốc lên từ đống lửa.",
   ],
-  宝剑八: [
+  "8 Kiếm": [
     "swords-08.jpg",
-    "蒙眼的人仰头朝向右上方的淡橙色日轮，前方两把剑之间的水面映着一道亮光。",
+    "Người bịt mắt ngẩng đầu hướng về vầng mặt trời cam nhạt góc trên bên phải, mặt nước giữa hai thanh kiếm phía trước phản chiếu một vệt sáng.",
   ],
-  宝剑九: [
+  "9 Kiếm": [
     "swords-09.jpg",
-    "床上的人低头捧着脸，背后九把剑在暗墙上从上到下排开，窗外月亮正圆。",
+    "Người trên giường cúi đầu ôm mặt, phía sau chín thanh kiếm xếp dọc từ trên xuống trên bức tường tối, ngoài khung cửa sổ trăng đang tròn.",
   ],
-  宝剑十: [
+  "10 Kiếm": [
     "swords-10.jpg",
-    "深色衣袍裹着伏在地上的人影，远山间露出半轮橙红色的太阳，微光映在近处的积水里。",
+    "Tấm áo choàng tối màu trùm lên bóng người nằm gục trên mặt đất, giữa núi xa ló ra nửa vầng mặt trời đỏ cam, ánh sáng yếu ớt hắt xuống vũng nước gần đó.",
   ],
-  宝剑侍从: [
+  "Tiểu Đồng Kiếm": [
     "swords-11.jpg",
-    "白衣人站在悬崖边面向右侧，身前的剑竖直向上，层层薄纱向左飘展。",
+    "Người mặc áo trắng đứng bên mép vực hướng về bên phải, thanh kiếm trước mặt dựng thẳng lên, những lớp voan mỏng bay phấp phới sang trái.",
   ],
-  宝剑骑士: [
+  "Kỵ Sĩ Kiếm": [
     "swords-12.jpg",
-    "白马迎面奔来，前蹄腾空，骑马人的白色披风随风向画面右侧展开。",
+    "Con ngựa trắng lao thẳng về phía trước với hai chân trước chồm cao, áo choàng trắng của người cưỡi tung bay sang phía bên phải bức tranh.",
   ],
-  宝剑皇后: [
+  "Hoàng Hậu Kiếm": [
     "swords-13.jpg",
-    "石椅上的人侧脸朝向画面左侧，另一侧的手掌向上摊开，头纱也朝那边飘去。",
+    "Người ngồi trên ghế đá nghiêng mặt nhìn sang trái, bàn tay bên kia xòe ngửa lên trời, khăn trùm đầu cũng bay về hướng ấy.",
   ],
-  宝剑国王: [
+  "Quốc Vương Kiếm": [
     "swords-14.jpg",
-    "戴冠的人正面端坐在石椅上，竖直的剑正好遮住面部中央，肩上的白纱向右飘起。",
+    "Người đội vương miện ngồi chính diện ngay ngắn trên ghế đá, thanh kiếm dựng thẳng che ngay giữa khuôn mặt, dải voan trắng trên vai bay sang phải.",
   ],
-  星币Ace: [
+  "Át Tiền": [
     "pentacles-01.jpg",
-    "白袍人掌心托起一枚金色圆币，下方的月洞门框住了雾中层层起伏的田垄。",
+    "Người mặc áo choàng trắng nâng một đồng tiền vàng trong lòng bàn tay, khung cửa vòm tròn phía dưới đóng khung những luống ruộng nhấp nhô trong sương.",
   ],
-  星币二: [
+  "2 Tiền": [
     "pentacles-02.jpg",
-    "白袍人单脚立在圆石上，白色飘带绕着一高一低的两枚圆币，交叠成横躺的八字。",
+    "Người mặc áo choàng trắng đứng một chân trên tảng đá tròn, dải lụa trắng quấn quanh hai đồng tiền một cao một thấp đan thành hình số tám nằm ngang.",
   ],
-  星币三: [
+  "3 Tiền": [
     "pentacles-03.jpg",
-    "石拱门下，三人围着摊开的图纸，一人执笔，一人伸手指向图面，另一人捧着纸卷。",
+    "Dưới vòm đá, ba người vây quanh bản vẽ trải rộng: một người cầm bút, một người chỉ tay vào bản vẽ, người còn lại ôm cuộn giấy.",
   ],
-  星币四: [
+  "4 Tiền": [
     "pentacles-04.jpg",
-    "石座上的人双臂交叉，把一枚圆币抱在胸前，两只赤脚各压着一枚竖立的圆币。",
+    "Người ngồi trên ngai đá khoanh tay ôm chặt một đồng tiền trước ngực, hai bàn chân trần mỗi chân đè lên một đồng tiền dựng đứng.",
   ],
-  星币五: [
+  "5 Tiền": [
     "pentacles-05.jpg",
-    "两人低头走过雪地，身旁高高的尖拱窗里，五枚星形图案透出暖黄的光。",
+    "Hai người cúi đầu bước đi giữa nền tuyết, khung cửa sổ vòm nhọn cao vút bên cạnh có năm họa tiết ngôi sao tỏa ánh sáng vàng ấm.",
   ],
-  星币六: [
+  "6 Tiền": [
     "pentacles-06.jpg",
-    "白袍人一手提着两盘齐平的天平，另一只手指尖下，两枚小圆币正落向左边摊开的手掌。",
+    "Người mặc áo choàng trắng một tay cầm chiếc cân hai đĩa ngang bằng, dưới đầu ngón tay kia hai đồng tiền nhỏ đang rơi xuống lòng bàn tay xòe ra bên trái.",
   ],
-  星币七: [
+  "7 Tiền": [
     "pentacles-07.jpg",
-    "白袍人双手交叠撑在锄柄上，低头朝向藤蔓间的七枚圆币。",
+    "Người mặc áo choàng trắng chắp hai tay tựa lên cán cuốc, cúi đầu nhìn bảy đồng tiền nằm giữa giàn dây leo.",
   ],
-  星币八: [
+  "8 Tiền": [
     "pentacles-08.jpg",
-    "石台前的人举起小锤，凿尖抵着圆币中央，右边的木柱上竖排着七枚圆币。",
+    "Người trước bàn đá giơ chiếc búa nhỏ, mũi đục đặt vào tâm đồng tiền, trên cột gỗ bên phải xếp dọc bảy đồng tiền.",
   ],
-  星币九: [
+  "9 Tiền": [
     "pentacles-09.jpg",
-    "白袍人一手扶着缠满葡萄藤的石柱，另一只手上立着一只弯喙的鸟。",
+    "Người mặc áo choàng trắng một tay vịn cột đá quấn đầy dây nho, trên bàn tay kia đậu một chú chim mỏ cong.",
   ],
-  星币十: [
+  "10 Tiền": [
     "pentacles-10.jpg",
-    "月洞门前，孩子伸手碰到一只白狗的鼻尖，另一只白狗蜷在衣摆旁。",
+    "Trước khung cửa vòm tròn, đứa trẻ đưa tay chạm mũi một chú chó trắng, chú chó trắng khác cuộn mình bên vạt áo.",
   ],
-  星币侍从: [
+  "Tiểu Đồng Tiền": [
     "pentacles-11.jpg",
-    "背着布包的人把圆币举到眼前，脚边成行的绿苗一直延伸到雾里。",
+    "Người đeo túi vải giơ đồng tiền lên ngang tầm mắt, dưới chân những hàng mầm xanh trải dài tít tắp vào màn sương.",
   ],
-  星币骑士: [
+  "Kỵ Sĩ Tiền": [
     "pentacles-12.jpg",
-    "黑马四蹄落在翻过的田地里，马背上的人面朝右方，单手托着一枚圆币。",
+    "Con ngựa đen đặt bốn vó trên mảnh đất mới cày, người trên lưng ngựa hướng mặt sang phải, một tay nâng một đồng tiền.",
   ],
-  星币皇后: [
+  "Hoàng Hậu Tiền": [
     "pentacles-13.jpg",
-    "戴着叶冠的人双手扶着膝上的圆币，一只白兔蹲在衣摆旁，仰起头来。",
+    "Người đội vòng lá đặt hai tay giữ đồng tiền trên đầu gối, một chú thỏ trắng ngồi cạnh vạt áo ngước đầu nhìn lên.",
   ],
-  星币国王: [
+  "Quốc Vương Tiền": [
     "pentacles-14.jpg",
-    "葡萄藤沿着石椅两侧垂下，戴冠的人一手握着圆头长杖，一手搭在圆币上。",
+    "Dây nho buông dọc hai bên ghế đá, người đội vương miện một tay nắm quyền trượng đầu tròn, tay kia đặt lên đồng tiền.",
   ],
 };
 
@@ -475,12 +475,12 @@ const ART = {
 // the seed accompanies the public commitment sent back to the UI by prepare().
 let localKey;
 let requestId = 0;
-const checkFailed = () => Error("牌局校验未通过，已保留原来的选牌。");
-const expired = () => Error("这副牌已超过一小时，请重新洗牌。");
+const checkFailed = () => Error("Xác thực ván bài thất bại, các số bạn chọn vẫn được giữ nguyên.");
+const expired = () => Error("Bộ bài này đã quá 1 giờ, vui lòng xáo lại.");
 
 function layout(spread) {
   if (typeof spread !== "string" || !Object.hasOwn(SPREADS, spread)) {
-    throw Error("请选择一个有效的牌阵。");
+    throw Error("Vui lòng chọn một trải bài hợp lệ.");
   }
   const [spread_name, raw] = SPREADS[spread];
   const rows = raw.split("|").map((s) => s.split(","));
@@ -493,7 +493,7 @@ function timeFactor(stamp) {
 }
 
 async function localSeed(session) {
-  if (!crypto.subtle) throw Error("请在安全连接或 localhost 上洗牌。");
+  if (!crypto.subtle) throw Error("Vui lòng xáo bài qua kết nối an toàn (HTTPS) hoặc localhost.");
   localKey ??= crypto.subtle.generateKey(
     { name: "HMAC", hash: "SHA-256", length: 256 },
     false,
@@ -514,7 +514,7 @@ async function deal({ spread, spread_name, positions }, seed, time_factor) {
     const j = rng.below(i + 1);
     [deck[i], deck[j]] = [deck[j], deck[i]];
   }
-  const cards = deck.map((c) => [c, rng.float() < 0.5 ? "正位" : "逆位"]);
+  const cards = deck.map((c) => [c, rng.float() < 0.5 ? "Xuôi" : "Ngược"]);
   // Field order matches the original pick-v1 sort_keys=True commitment.
   const receipt = {
     count: positions.length,
@@ -536,7 +536,7 @@ function autoDeal({ rows }, seed) {
     deck = CARDS.slice();
   return rows.map((row) => [
     deck.splice(Math.floor(rng.float() * deck.length), 1)[0],
-    rng.float() < (row[2] === "1" ? 0.7 : 0.6) ? "正位" : "逆位",
+    rng.float() < (row[2] === "1" ? 0.7 : 0.6) ? "Xuôi" : "Ngược",
   ]);
 }
 
@@ -549,7 +549,7 @@ function decorate(positions, chosen) {
     image: {
       original_url: "deck/" + ART[card][0],
       description: ART[card][1],
-      rotation_degrees: orientation === "逆位" ? 180 : 0,
+      rotation_degrees: orientation === "Ngược" ? 180 : 0,
     },
   }));
 }
@@ -599,7 +599,7 @@ async function call(name, args) {
     const message = body.error?.message || body.result.content?.[0]?.text || "";
     if (/expired/i.test(message)) throw expired();
     if (/mismatch|invalid session/i.test(message)) throw checkFailed();
-    throw Error("服务暂时无法处理，请稍后重试。");
+    throw Error("Dịch vụ tạm thời không thể xử lý, vui lòng thử lại sau.");
   }
   const data = body?.result?.structuredContent;
   if (!data) return null;
@@ -675,7 +675,7 @@ export async function reveal(prepared, picks) {
     Array.from(picks).some((n) => !Number.isInteger(n) || n < 1 || n > 78)
   ) {
     throw Error(
-      "请从 1 到 78 选 " + setup.positions.length + " 个不重复的数字。",
+      "Hãy chọn " + setup.positions.length + " số không trùng nhau từ 1 đến 78.",
     );
   }
   const { session, commitment, time_factor, local } = prepared;
@@ -689,7 +689,7 @@ export async function reveal(prepared, picks) {
     ? null
     : await call("reveal", { session, commitment, picks: slots });
   if (!local && !remote)
-    throw Error("暂时无法翻牌。请恢复连接后重试，原来的选牌会保留。");
+    throw Error("Tạm thời không thể lật bài. Hãy khôi phục kết nối rồi thử lại, các số bạn chọn vẫn được giữ nguyên.");
   const seed = local ? await localSeed(session) : remoteSeed(remote);
   const { receipt, cards } = await deal(setup, seed, time_factor);
   if (receipt.commitment !== commitment) throw checkFailed();
@@ -743,26 +743,26 @@ const cardById = new Map(CARDS.map(name => [ART[name][0].slice(0, -4), name]));
 
 export function spreadHash(receipt) {
   const ids = receipt.cards.map(({card, orientation}) =>
-    ART[card][0].slice(0, -4) + (orientation === "逆位" ? "r" : "")
+    ART[card][0].slice(0, -4) + (orientation === "Ngược" ? "r" : "")
   );
   return "#v1/" + receipt.spread + "/" + ids.join(".");
 }
 
 export function readSpread(hash) {
-  if (hash.length > 180) throw Error("牌阵链接过长");
+  if (hash.length > 180) throw Error("Liên kết trải bài quá dài");
   const [version, spread, codes, extra] = hash.split("/");
   if (version !== "#v1" || !codes || extra !== undefined)
-    throw Error("牌阵链接格式不正确");
+    throw Error("Định dạng liên kết trải bài không hợp lệ");
   const { spread_name, positions } = layout(spread);
   const seen = new Set();
   const chosen = codes.split(".").map(code => {
     const reversed = code.endsWith("r");
     const card = cardById.get(reversed ? code.slice(0, -1) : code);
-    if (!card || seen.has(card)) throw Error("牌面无效或重复");
+    if (!card || seen.has(card)) throw Error("Lá bài không hợp lệ hoặc bị trùng lặp");
     seen.add(card);
-    return [card, reversed ? "逆位" : "正位"];
+    return [card, reversed ? "Ngược" : "Xuôi"];
   });
-  if (chosen.length !== positions.length) throw Error("牌数与牌阵不符");
+  if (chosen.length !== positions.length) throw Error("Số lượng lá bài không khớp với trải bài");
   return {spread, spread_name, mode: "snapshot", deck: "deck-v0.1",
           cards: decorate(positions, chosen)};
 }

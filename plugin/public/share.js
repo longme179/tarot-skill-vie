@@ -62,7 +62,7 @@ const layouts = {
   ],
 };
 const serif =
-  '"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif';
+  'Georgia, "Noto Serif", "Times New Roman", "Songti SC", serif';
 const latin = 'Georgia, "Times New Roman", serif';
 const ink = "#263c3d",
   bronze = "#694b35",
@@ -76,7 +76,7 @@ function spreadLayout(receipt) {
     !Array.isArray(spec) ||
     spec[2].length !== receipt.cards.length
   )
-    throw new Error("请先翻开完整的牌阵。");
+    throw new Error("Vui lòng lật hết toàn bộ trải bài trước.");
   return spec;
 }
 
@@ -95,30 +95,30 @@ export function readingPrompt(receipt, question = "") {
     },
   );
   return [
-    "我已经抽好了" +
+    "Mình đã rút xong trải bài " +
       receipt.spread_name +
-      "，请直接用中文解读这一组牌，保留原本的顺序和正逆位，不要重新抽牌。",
+      ", hãy giải trực tiếp bộ bài này bằng tiếng Việt, giữ nguyên thứ tự và chiều Xuôi/Ngược, không rút lại bài.",
     topic
-      ? "我想问的是「" + topic + "」"
-      : "我没有设定具体问题，想先看看牌面中有哪些值得留意的主题。",
+      ? "Câu hỏi của mình là: \"" + topic + "\""
+      : "Mình không đặt câu hỏi cụ thể, muốn xem trước các chủ đề đáng chú ý trên mặt bài.",
     lines.join("\n"),
-    "文字描述的是牌图正放时的画面。请从每张牌的具体细节出发，联系牌位、传统牌义和正逆位，说说你的理解。请区分画面与联想，未提供的细节不要补写。",
-    (lines.length > 1 ? "也请聊聊几张牌之间的呼应与矛盾。" : "") +
-      "把它当作一次自我探索，用可能性来表达，别断言未来或替我做决定。最后给我一个这周可以试的小行动，留一个问题让我自己想想。",
+    "Phần mô tả bằng chữ là bố cục khi tranh đặt xuôi. Hãy xuất phát từ chi tiết cụ thể của từng lá, kết nối vị trí bài, nghĩa truyền thống và chiều Xuôi/Ngược để chia sẻ góc nhìn của bạn. Tách bạch quan sát và liên tưởng, không tự thêm chi tiết không có trong mô tả.",
+    (lines.length > 1 ? "Hãy phân tích thêm sự tương ứng và mâu thuẫn giữa các lá bài. " : "") +
+      "Hãy xem đây là một cuộc tự khám phá, diễn đạt theo hướng gợi mở khả năng, không khẳng định tương lai hay quyết định thay mình. Cuối cùng gợi ý một hành động nhỏ có thể thử trong tuần này và để lại một câu hỏi để mình tự suy ngẫm.",
   ].join("\n\n");
 }
 
 async function cardImage(card) {
   const path = new URL(card.image.original_url, location.href).pathname;
   if (!/^\/deck\/(major|wands|cups|swords|pentacles)-\d\d\.jpg$/.test(path))
-    throw new Error("牌图路径无效，请检查牌阵。");
+    throw new Error("Đường dẫn ảnh bài không hợp lệ, vui lòng kiểm tra lại trải bài.");
   const image = new Image();
   image.referrerPolicy = "no-referrer";
   return new Promise((resolve, reject) => {
     const fail = () => {
       clearTimeout(timer);
       reject(
-        new Error("「" + card.card + "」的牌图没能加载，请稍后重试保存。"),
+        new Error("Không thể tải ảnh của lá \"" + card.card + "\", vui lòng thử lưu lại sau."),
       );
     };
     const timer = setTimeout(fail, 18000);
@@ -134,17 +134,15 @@ async function cardImage(card) {
 function questionLines(ctx, question) {
   const text = String(question).replace(/\s+/gu, " ").trim();
   if (!text) return [];
-  const chars =
-    typeof Intl.Segmenter === "function"
-      ? Array.from(
-          new Intl.Segmenter("zh", { granularity: "grapheme" }).segment(text),
-          (s) => s.segment,
-        )
-      : Array.from(text);
   const lines = [];
   let line = "";
-  for (const char of chars) {
-    if (ctx.measureText(line + char).width > 965) {
+  for (const word of text.split(" ")) {
+    const candidate = line ? line + " " + word : word;
+    if (ctx.measureText(candidate).width <= 965) {
+      line = candidate;
+      continue;
+    }
+    if (line) {
       if (lines.length === 1) {
         lines.push(line + "…");
         return lines;
@@ -152,7 +150,28 @@ function questionLines(ctx, question) {
       lines.push(line);
       line = "";
     }
-    line += char;
+    if (ctx.measureText(word).width <= 965) {
+      line = word;
+      continue;
+    }
+    const chars =
+      typeof Intl.Segmenter === "function"
+        ? Array.from(
+            new Intl.Segmenter("vi", { granularity: "grapheme" }).segment(word),
+            (s) => s.segment,
+          )
+        : Array.from(word);
+    for (const char of chars) {
+      if (ctx.measureText(line + char).width > 965) {
+        if (lines.length === 1) {
+          lines.push(line + "…");
+          return lines;
+        }
+        lines.push(line);
+        line = "";
+      }
+      line += char;
+    }
   }
   if (line) lines.push(line);
   return lines;
@@ -292,7 +311,7 @@ export async function makePoster(receipt, question = "") {
   const images = await Promise.all(receipt.cards.map(cardImage));
   const canvas = document.createElement("canvas");
   const ctx = canvas.getContext("2d", { alpha: false });
-  if (!ctx) throw new Error("当前浏览器不支持生成海报。");
+  if (!ctx) throw new Error("Trình duyệt hiện tại không hỗ trợ tạo ảnh poster.");
   ctx.font = "38px " + serif;
   const q = questionLines(ctx, question);
   const W = 1200,
@@ -324,7 +343,7 @@ export async function makePoster(receipt, question = "") {
     ctx.font = size + "px " + font;
     ctx.fillText(str, x, y, width);
   }
-  const title = Array.from(receipt.spread_name).join(" ");
+  const title = receipt.spread_name;
   ctx.font = "66px " + serif;
   const halfTitle = ctx.measureText(title).width / 2;
   for (const side of [-1, 1]) {
@@ -364,7 +383,7 @@ export async function makePoster(receipt, question = "") {
       y = top + r * row;
     ctx.save();
     ctx.translate(x, y + h * 0.5);
-    if (orientation === "逆位") ctx.rotate(Math.PI);
+    if (orientation === "Ngược") ctx.rotate(Math.PI);
     ctx.strokeStyle = "#76644cba";
     ctx.lineWidth = 1.5;
     ctx.strokeRect(-w * 0.5 - 6, -h * 0.5 - 6, w + 12, h + 12);
@@ -384,7 +403,7 @@ export async function makePoster(receipt, question = "") {
       w,
     );
     label(
-      card.replace(/Ace$/, "首牌") + " · " + orientation,
+      card + " · " + orientation,
       x,
       y + h + 99,
       size,
@@ -393,13 +412,13 @@ export async function makePoster(receipt, question = "") {
       w + 10,
     );
   });
-  label("塔 罗 手 记   ·   T A R O T   N O T E S", mid, H - 94, 33, ink);
+  label("N H Ậ T   K Ý   T A R O T   ·   T A R O T   N O T E S", mid, H - 94, 33, ink);
   label("tarot-notes.pages.dev", mid, H - 49, 28, quiet, latin);
   try {
     return await new Promise((resolve, reject) =>
       canvas.toBlob(
         (blob) =>
-          blob ? resolve(blob) : reject(new Error("生成海报失败，请重试。")),
+          blob ? resolve(blob) : reject(new Error("Tạo ảnh poster thất bại, vui lòng thử lại.")),
         "image/jpeg",
         0.95,
       ),

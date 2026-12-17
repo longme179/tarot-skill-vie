@@ -1,37 +1,39 @@
 #!/usr/bin/env python3
-"""塔罗抽牌：无放回、可选权重、可复现 JSON。"""
+"""Rút bài Tarot: không hoàn lại, tùy chọn trọng số, JSON có thể tái lập."""
 
 import argparse, hashlib, json, os, random, time
 from datetime import datetime
 from pathlib import Path
 
-MAJORS = (
-    "愚者 魔术师 女祭司 女皇 皇帝 教皇 恋人 战车 力量 隐士 命运之轮 正义 "
-    "倒吊人 死神 节制 恶魔 高塔 星星 月亮 太阳 审判 世界"
-).split()
-SUITS = {"权杖": "火", "圣杯": "水", "宝剑": "风", "星币": "土"}
-RANKS = "Ace 二 三 四 五 六 七 八 九 十 侍从 骑士 皇后 国王".split()
-MINORS = [f"{s}{r}" for s in SUITS for r in RANKS]
-ELEMENTS = dict(zip(MAJORS, "风 风 水 土 火 土 风 水 火 土 火 风 水 水 火 土 火 风 水 火 火 土".split()))
-ELEMENTS.update({c: SUITS[c[:2]] for c in MINORS})
+MAJORS = [
+    "Kẻ Khờ", "Pháp Sư", "Nữ Tư Tế", "Nữ Hoàng", "Hoàng Đế", "Giáo Hoàng",
+    "Tình Nhân", "Chiến Xa", "Sức Mạnh", "Ẩn Sĩ", "Bánh Xe Số Phận", "Công Lý",
+    "Người Treo Ngược", "Thần Chết", "Tiết Độ", "Ác Quỷ", "Tòa Tháp", "Ngôi Sao",
+    "Mặt Trăng", "Mặt Trời", "Phán Xét", "Thế Giới",
+]
+SUITS = {"Gậy": "Lửa", "Cốc": "Nước", "Kiếm": "Khí", "Tiền": "Đất"}
+RANKS = ["Át", "2", "3", "4", "5", "6", "7", "8", "9", "10", "Tiểu Đồng", "Kỵ Sĩ", "Hoàng Hậu", "Quốc Vương"]
+MINORS = [f"{r} {s}" for s in SUITS for r in RANKS]
+ELEMENTS = dict(zip(MAJORS, "Khí Khí Nước Đất Lửa Đất Khí Nước Lửa Đất Lửa Khí Nước Nước Lửa Đất Lửa Khí Nước Lửa Lửa Đất".split()))
+ELEMENTS.update({f"{r} {s}": elem for s, elem in SUITS.items() for r in RANKS})
 CARDS = MAJORS + MINORS
 
 SPREADS = {
-    "single": ("单张牌", "当前指引,1,0"),
-    "three": ("三牌阵", "过去,0,0|现在,1,0|未来,0,1"),
-    "diamond": ("五牌阵", "核心,1,0|根源,0,0|阻力,0,0|潜力,0,0|建议,1,1"),
-    "moon": ("月亮牌阵", "新月,1,0|上弦,0,0|满月,1,0|下弦,0,0"),
+    "single": ("Một Lá", "Chỉ dẫn hiện tại,1,0"),
+    "three": ("Ba Lá", "Quá khứ,0,0|Hiện tại,1,0|Tương lai,0,1"),
+    "diamond": ("Năm Lá", "Cốt lõi,1,0|Gốc rễ,0,0|Trở lực,0,0|Tiềm năng,0,0|Lời khuyên,1,1"),
+    "moon": ("Trăng Khuyết", "Trăng non,1,0|Thượng huyền,0,0|Trăng tròn,1,0|Hạ huyền,0,0"),
     "horseshoe": (
-        "马蹄形",
-        "远期过去,0,0|近期过去,0,0|当前,1,0|近期未来,0,0|外部影响,1,0|建议,0,1|结果,1,1",
+        "Móng Ngựa",
+        "Quá khứ xa,0,0|Quá khứ gần,0,0|Hiện tại,1,0|Tương lai gần,0,0|Tác động ngoài,1,0|Lời khuyên,0,1|Kết quả,1,1",
     ),
     "celtic": (
-        "凯尔特十字",
-        "核心,1,0|交叉,0,0|意识目标,0,0|根基过去,0,0|近期过去,1,0|近期未来,0,0|"
-        "自我,0,0|环境,0,0|希望与恐惧,0,0|结果,1,1",
+        "Celtic Cross",
+        "Cốt lõi,1,0|Giao cắt,0,0|Mục tiêu ý thức,0,0|Nền tảng quá khứ,0,0|Quá khứ gần,1,0|Tương lai gần,0,0|"
+        "Bản thân,0,0|Môi trường,0,0|Hy vọng & Nỗi sợ,0,0|Kết quả,1,1",
     ),
 }
-TIME = {"morning": ("火", "风"), "afternoon": ("水", "土"), "night": ("major",)}
+TIME = {"morning": ("Lửa", "Khí"), "afternoon": ("Nước", "Đất"), "night": ("major",)}
 MODES = ("uniform", "limited", "legacy")
 LIMITED_MAJOR_WEIGHT = 1.15
 
@@ -79,7 +81,7 @@ def draw_cards(spread_key, question="", seed=None, time_factor=None, *, mode=Non
         card = {
             "position": name,
             "card": picked,
-            "orientation": "正位" if rng.random() < (0.7 if int(upright) else 0.6) else "逆位",
+            "orientation": "Xuôi" if rng.random() < (0.7 if int(upright) else 0.6) else "Ngược",
             "is_major": picked in MAJORS,
         }
         cards.append(card)
@@ -109,7 +111,7 @@ def _card_image(card, entry, deck_dir):
         "path": str(image_path),
         "original_url": ("https://raw.githubusercontent.com/daman-ovo-0404/"
                          "tarot-skill/v1.1.0/assets/deck-v0.1/" + image_path.name),
-        "rotation_degrees": 180 if card["orientation"] == "逆位" else 0,
+        "rotation_degrees": 180 if card["orientation"] == "Ngược" else 0,
     }
     # Older manifests still provide usable artwork without a description.
     if isinstance(entry.get("description"), str) and entry["description"].strip():
@@ -144,7 +146,7 @@ def attach_card_images(result, deck_dir=DECK_DIR, *, allow_partial=False):
         result["spread_url"] = ("https://tarot-notes.pages.dev/#v1/" +
                                 result["spread"] + "/" + ".".join(codes))
     if missing:
-        result["visual_warning"] = "牌图缺失或校验失败，已保留原结果。涉及 " + "、".join(missing)
+        result["visual_warning"] = "Thiếu ảnh lá bài hoặc lỗi kiểm tra, đã giữ nguyên kết quả rút. Liên quan: " + ", ".join(missing)
     return result
 
 
@@ -154,12 +156,12 @@ def apply_deck(result, deck):
         try:
             attach_card_images(result, allow_partial=True)
         except (OSError, ValueError, KeyError, TypeError, RuntimeError):
-            result["visual_warning"] = "无法读取或校验牌图清单，已保留原抽牌结果。"
+            result["visual_warning"] = "Không thể đọc hoặc kiểm tra danh mục ảnh bài, đã giữ nguyên kết quả rút."
     return result
 
 
 def main():
-    parser = argparse.ArgumentParser(description="塔罗牌抽牌脚本")
+    parser = argparse.ArgumentParser(description="Script rút bài Tarot")
     parser.add_argument("--spread", required=True, choices=SPREADS)
     parser.add_argument("--question", default="")
     parser.add_argument("--seed", type=int)

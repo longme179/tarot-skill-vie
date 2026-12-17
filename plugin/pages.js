@@ -116,14 +116,14 @@ async function run(name, args, env, origin) {
     receipt = { spread, spread_name, time_factor, mode: "uniform" };
     chosen = rows.map((row) => [
       deck.splice(Math.floor(rng.float() * deck.length), 1)[0],
-      rng.float() < (row[2] === "1" ? 0.7 : 0.6) ? "正位" : "逆位",
+      rng.float() < (row[2] === "1" ? 0.7 : 0.6) ? "Xuôi" : "Ngược",
     ]);
   } else {
     for (let i = 77; i > 0; i--) {
       let j = rng.below(i + 1);
       [deck[i], deck[j]] = [deck[j], deck[i]];
     }
-    const cards = deck.map((c) => [c, rng.float() < 0.5 ? "正位" : "逆位"]);
+    const cards = deck.map((c) => [c, rng.float() < 0.5 ? "Xuôi" : "Ngược"]);
     // Field order matches json.dumps(sort_keys=True) for pick-v1.
     receipt = {
       count: rows.length,
@@ -161,11 +161,11 @@ async function run(name, args, env, origin) {
     image: {
       original_url: origin + "/deck/" + ART[card][0],
       description: ART[card][1],
-      rotation_degrees: orientation === "逆位" ? 180 : 0,
+      rotation_degrees: orientation === "Ngược" ? 180 : 0,
     },
   }));
   const codes = receipt.cards.map(({card, orientation}) =>
-    ART[card][0].slice(0, -4) + (orientation === "逆位" ? "r" : "")
+    ART[card][0].slice(0, -4) + (orientation === "Ngược" ? "r" : "")
   );
   receipt.spread_url = origin + "/#v1/" + spread + "/" + codes.join(".");
   return receipt;

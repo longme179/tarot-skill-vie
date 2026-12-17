@@ -18,16 +18,16 @@ LAYOUTS = {
 }
 
 
-def label_font():
+def label_font(size=16):
     from PIL import ImageFont
-    for name in ("NotoSansCJK-Regular.ttc", "NotoSerifCJK-Bold.ttc",
-                 "PingFang.ttc", "msyh.ttc"):
+    for name in ("DejaVuSans.ttf", "NotoSans-Regular.ttf", "NotoSansCJK-Regular.ttc",
+                 "NotoSerifCJK-Bold.ttc", "PingFang.ttc", "msyh.ttc"):
         try:
-            return ImageFont.truetype(name, 23), True
+            return ImageFont.truetype(name, size), True
         except OSError:
             pass
     try:
-        return ImageFont.truetype("DejaVuSans.ttf", 24), False
+        return ImageFont.truetype("LiberationSans-Regular.ttf", size), True
     except OSError:
         return ImageFont.load_default(), False
 
@@ -45,7 +45,8 @@ def render(receipt, output):
     height = 494 * (2 + max(y for x, y in coords)) // 2
     sheet = Image.new("RGB", (width, height), "#1c1920")
     pen = ImageDraw.Draw(sheet)
-    font, chinese = label_font()
+    font_pos, unicode_ok = label_font(15)
+    font_card, _ = label_font(16)
     for i, ((x, y), card, item) in enumerate(zip(coords, cards, checked["cards"]), 1):
         left, top = x * 156 + 12, y * 247 + 10
         info = item.get("image")
@@ -57,10 +58,14 @@ def render(receipt, output):
             sheet.paste(tile, (left, top))
         else:
             pen.rectangle((left, top, left + 287, top + 431), outline="#978975")
-        label = f"{i:02}  {card['position']} · {card['card']} {card['orientation']}"
-        if not chinese:
-            label = f"{i:02}  " + ("REV" if card["orientation"] == "逆位" else "UP")
-        pen.text((left + 144, top + 454), label, font=font, anchor="mm", fill="#f3e3c8")
+        if unicode_ok:
+            pen.text((left + 144, top + 448), f"{i:02} · {card['position']}",
+                     font=font_pos, anchor="mm", fill="#cbb99e")
+            pen.text((left + 144, top + 469), f"{card['card']} · {card['orientation']}",
+                     font=font_card, anchor="mm", fill="#f3e3c8")
+        else:
+            label = f"{i:02}  " + ("REV" if card["orientation"] == "Ngược" else "UP")
+            pen.text((left + 144, top + 454), label, font=font_card, anchor="mm", fill="#f3e3c8")
     sheet.save(output, format="JPEG", quality=86, optimize=True, progressive=False)
 
 

@@ -1,8 +1,8 @@
-# 塔罗手记 · 牌面插画授权
+# Nhật Ký Tarot · Bản quyền minh họa lá bài
 
-本说明适用于本项目的 78 张牌面插画，包括仓库中的 JPEG、高清 PNG 及应用和插件内附的对应图像。
+Thông báo này áp dụng cho toàn bộ 78 bức tranh minh họa lá bài trong dự án, bao gồm bản JPEG trong repo, bản PNG độ phân giải cao và các hình ảnh đi kèm trong ứng dụng và plugin.
 
-牌面插画的版权归原权利人所有。允许将牌面插画作为塔罗手记（Tarot Notes / tarot-skill）的组成部分，随本项目的 Skill、网页应用及插件展示与分发。其他权利保留。项目代码的 MIT 许可不适用于这些插画。
+Bản quyền minh họa thuộc về chủ sở hữu gốc. Bộ tranh được phép hiển thị và phân phối như một phần của Nhật Ký Tarot (Tarot Notes / tarot-skill), bao gồm Skill, ứng dụng web và plugin của dự án. Mọi quyền khác được bảo lưu. Giấy phép MIT của mã nguồn không áp dụng cho các bức tranh này.
 
 ## Artwork notice
 

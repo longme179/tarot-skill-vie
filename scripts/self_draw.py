@@ -23,7 +23,7 @@ def shuffled_deck(seed):
     rng = random.Random(seed)
     deck = list(draw.CARDS)
     rng.shuffle(deck)
-    return [(name, "正位" if rng.random() < 0.5 else "逆位") for name in deck]
+    return [(name, "Xuôi" if rng.random() < 0.5 else "Ngược") for name in deck]
 
 
 def deal(spread, seed, time_factor):
